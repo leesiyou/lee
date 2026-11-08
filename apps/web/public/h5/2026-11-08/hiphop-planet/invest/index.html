@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>融资路演 · 街舞星球 HIPHOP PLANET</title>
+<meta name="description" content="市场、业务、飞轮、壁垒、路线图与本轮融资">
+<meta name="theme-color" content="#080C1A">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+.hp-bar{position:relative;z-index:60;background:#080C1A;color:#F2EDE3;font-family:"Noto Sans SC",system-ui,sans-serif;
+  border-bottom:1px solid rgba(255,255,255,.10)}
+.hp-bar .in{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:14px;
+  padding:0 max(14px,env(safe-area-inset-left,0px)) 0 max(14px,env(safe-area-inset-right,0px));
+  height:46px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+.hp-bar a{color:inherit;text-decoration:none}
+.hp-bar .home{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+  padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;white-space:nowrap;
+  transition:background .18s,border-color .18s}
+.hp-bar .home:hover,.hp-bar .home:focus-visible{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.hp-bar .home:focus-visible{outline:2px solid #F5A428;outline-offset:2px}
+.hp-bar .here{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:#7E8AB0;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hp-bar .here b{color:#F5A428;font-weight:500}
+@media(max-width:520px){.hp-bar .here{display:none}}
+.hp-back{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));
+  z-index:55;display:none;align-items:center;gap:7px;background:rgba(8,12,26,.92);color:#F2EDE3;
+  backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);border-radius:999px;
+  padding:10px 15px;font-size:13px;font-weight:700;text-decoration:none;
+  font-family:"Noto Sans SC",system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hp-back.on{display:inline-flex}
+.hp-back:focus-visible{outline:2px solid #F5A428;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="hp-bar"><div class="in"><a class="home" href="../index.html">← 返回总览</a><span class="here">HIPHOP PLANET · <b>INVESTMENT</b></span></div></div>
+<a class="hp-back" id="hpBack" href="../index.html">↑ 总览</a>
+<title>街舞星球融资路演</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a planet you fly through. A live particle planet opens the page; each business unit is a chapter with its own colour world, pinned label on the left, the case on the right. Single deep-space look, committed. */
+:root{
+  --space:#070B1C; --deep:#0E1633; --panel:#121C40; --line:#22305E; --star:#F4F0E8; --dim:#9AA6CC;
+  --orange:#F5A428; --blue:#4D8DF7; --lime:#D3F02E; --leaf:#93C95A; --red:#E5483C;
+  --f-display:"Archivo","Noto Sans SC",system-ui,sans-serif;
+  --f-cn:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--space);color:var(--star);font-family:var(--f-cn);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--space)}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(72px,11vw,140px);position:relative}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:900;letter-spacing:-.015em}
+p{margin:0}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
+h2{font-size:clamp(34px,5.6vw,66px);line-height:1.1;margin-top:18px}
+.lead{font-size:clamp(17px,2.1vw,20px);color:var(--dim);max-width:36em;margin-top:20px}
+.num{font-family:var(--f-display);font-variation-settings:"wdth" 120;font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.src{font-family:var(--f-mono);font-size:11px;color:var(--dim);opacity:.85}
+.src a{color:var(--dim)}
+
+/* progress + chapter nav */
+.prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:3px;z-index:40;background:transparent}
+.prog i{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--orange),var(--blue))}
+.dots{position:fixed;right:max(14px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:10px}
+.dots a{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--dim);display:block}
+.dots a.on{background:var(--orange);border-color:var(--orange);transform:scale(1.3)}
+.dots a:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+
+/* hero */
+.hero{padding-block:0;min-height:min(860px,100svh);display:flex;align-items:center;overflow:hidden}
+#planet{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:clamp(88px,12vw,140px) 56px}
+.hero h1{font-size:clamp(44px,8.6vw,118px);line-height:1.02;max-width:11em}
+.hero h1 .o{background:linear-gradient(90deg,var(--orange),#FFD27A 50%,var(--orange));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 5s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+.hero .lead{max-width:30em}
+.kpis{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;max-width:880px;border-top:1px solid var(--line)}
+.kpis div{padding:20px 20px 0 0;display:flex;flex-direction:column;gap:4px}
+.kpis .num{font-size:clamp(34px,5vw,58px);line-height:1}
+.kpis span{font-size:13px;color:var(--dim)}
+.scroll{margin-top:44px;font-family:var(--f-mono);font-size:12px;color:var(--dim);display:flex;align-items:center;gap:10px}
+.scroll i{width:1px;height:28px;background:linear-gradient(var(--orange),transparent);animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding-block:16px;background:var(--deep)}
+.mq div{display:inline-block;animation:roll 34s linear infinite;font-family:var(--f-display);font-variation-settings:"wdth" 125;font-weight:850;font-size:clamp(20px,3vw,32px);letter-spacing:.04em;color:#2A3A70}
+.mq b{color:var(--star);font-weight:850}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* market */
+.mk{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.mk .big{font-size:clamp(80px,14vw,176px);line-height:.88;background:linear-gradient(180deg,var(--star),#8B97C2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mk .big small{font-size:.3em;-webkit-text-fill-color:var(--star);margin-left:6px}
+.bars{display:flex;flex-direction:column;gap:16px}
+.bar{display:grid;grid-template-columns:88px 1fr 76px;gap:14px;align-items:center}
+.bar span{font-size:14px;color:var(--dim)}
+.bar .track{height:14px;background:var(--panel);border-radius:2px;overflow:hidden}
+.bar .fill{height:100%;transform-origin:left;transform:scaleX(var(--s,1));background:var(--blue)}
+.bar.ev .fill{background:var(--orange)}
+.bar b{font-family:var(--f-display);font-variant-numeric:tabular-nums;font-size:18px;text-align:right}
+.bar.ev b{color:var(--orange)}
+.stats3{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.st{background:var(--deep);border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.st .num{font-size:clamp(34px,4.6vw,48px);line-height:1}
+.st p{color:var(--dim);font-size:14px}
+
+/* why now */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
+.why div{border-top:2px solid var(--line);padding-top:20px;min-width:0}
+.why .num{font-size:clamp(30px,4vw,44px);line-height:1.05;color:var(--red)}
+.why h3{font-size:18px;margin-top:10px}
+.why p{color:var(--dim);font-size:15px;margin-top:6px}
+.thesis{margin-top:48px;background:linear-gradient(120deg,var(--panel),var(--deep));border:1px solid var(--line);border-radius:8px;padding:clamp(24px,4vw,44px);font-size:clamp(20px,2.8vw,30px);font-weight:700;line-height:1.5}
+.thesis em{font-style:normal;color:var(--orange)}
+
+/* units */
+.unit{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:start;padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
+.unit:first-of-type{border-top:0}
+.unit aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 80px);display:flex;flex-direction:column;gap:16px}
+.unit .idx{font-family:var(--f-display);font-variation-settings:"wdth" 125;font-weight:900;font-size:clamp(64px,10vw,128px);line-height:.85;color:var(--c);opacity:.95}
+.unit .role{align-self:flex-start;font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;padding:5px 12px;border-radius:999px;border:1px solid var(--c);color:var(--c)}
+.unit h3{font-size:clamp(28px,3.6vw,40px);line-height:1.15}
+.unit .logo{height:64px;width:auto;max-width:180px;object-fit:contain;object-position:left}
+.case{display:flex;flex-direction:column;gap:14px;min-width:0}
+.row3{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row3:first-child{border-top:1px solid var(--line)}
+.row3 span{font-family:var(--f-mono);font-size:12px;color:var(--dim);padding-top:4px}
+.row3 p{font-size:16px}
+.row3 p b{color:var(--c)}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:6px;margin-right:6px}
+.pill.ok{background:var(--leaf);color:var(--space)}
+.pill.go{background:var(--orange);color:var(--space)}
+.pill.plan{border:1px solid var(--dim);color:var(--dim);padding:1px 9px}
+.kbig{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.kbig .num{font-size:clamp(48px,7vw,84px);line-height:1;color:var(--c)}
+.kbig span{color:var(--dim);font-size:14px}
+
+/* flywheel */
+.fw{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.fw svg{width:100%;max-width:500px;height:auto;justify-self:center;overflow:visible}
+.fw .spin{transform-origin:250px 250px;animation:rot 26s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.fw .pulse{animation:pl 2.6s ease-in-out infinite}
+@keyframes pl{50%{opacity:.35}}
+.fw ol{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:f}
+.fw li{display:grid;grid-template-columns:36px 1fr;gap:12px;color:var(--dim);counter-increment:f}
+.fw li::before{content:counter(f);font-family:var(--f-display);font-weight:850;font-size:22px;color:var(--orange);line-height:1.3}
+.fw li b{color:var(--star)}
+
+/* moat */
+.moat{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mo{background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:10px;min-width:0;transition:transform .3s,border-color .3s}
+.mo:hover{transform:translateY(-3px);border-color:var(--orange)}
+.mo .num{font-size:15px;color:var(--orange)}
+.mo h3{font-size:22px}
+.mo p{color:var(--dim);font-size:15px}
+
+/* roadmap */
+.rm{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative}
+.rm::before{content:"";position:absolute;top:13px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--orange),var(--blue),var(--line))}
+.ph{padding:44px 24px 0 0;position:relative;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ph::before{content:"";position:absolute;top:4px;left:0;width:20px;height:20px;border-radius:50%;background:var(--space);border:2px solid var(--blue)}
+.ph:first-child::before{background:var(--orange);border-color:var(--orange);box-shadow:0 0 0 7px color-mix(in srgb,var(--orange) 25%,transparent)}
+.ph .num{font-size:15px;color:var(--dim)}
+.ph h3{font-size:22px}
+.ph ul{margin:0;padding-left:18px;color:var(--dim);font-size:15px;display:grid;gap:4px}
+
+/* data room */
+.dr{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.list{display:grid;gap:0;border-top:1px solid var(--line)}
+.li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.li em{font-style:normal;font-family:var(--f-mono);font-size:12px;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.li em.ok{background:color-mix(in srgb,var(--leaf) 20%,transparent);color:var(--leaf)}
+.li em.td{border:1px solid var(--line);color:var(--dim)}
+
+/* ask */
+.ask{background:radial-gradient(70% 90% at 80% 20%,#1E2E6B 0%,transparent 70%),var(--space);border-top:1px solid var(--line)}
+.askgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.askbox{background:var(--orange);color:var(--space);border-radius:10px;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:14px}
+.askbox .num{font-size:clamp(44px,7vw,80px);line-height:1}
+.askbox p{font-size:15px;color:#3A260A}
+.uses{display:grid;gap:10px;margin-top:6px}
+.uses div{display:flex;justify-content:space-between;border-top:1.5px solid var(--space);padding-top:10px;font-weight:700}
+.uses span{font-family:var(--f-mono);font-weight:500}
+.rows{margin-top:32px;display:grid;gap:10px;max-width:560px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:6px;padding:12px 16px;background:var(--deep)}
+.row span{display:block;font-size:12px;color:var(--dim)}
+.row strong{font-family:var(--f-display);font-size:20px;user-select:all}
+.btn{font:inherit;font-size:14px;font-weight:700;background:var(--star);color:var(--space);border:0;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:40px}
+.btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.fine{margin-top:40px;font-size:12px;color:var(--dim);max-width:60em;line-height:1.8}
+.fine a{color:var(--dim)}
+
+.rv{animation:rise linear both}
+@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 80%}}
+@supports not (animation-timeline:view()){.rv{animation:none}}
+@keyframes rise{from{transform:translateY(32px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+@media (max-width:860px){
+  .mk,.fw,.dr,.askgrid,.unit{grid-template-columns:1fr}
+  .unit aside{position:static}
+  .kpis,.stats3,.why,.moat{grid-template-columns:1fr}
+  .kpis div{border-bottom:1px solid var(--line);padding:16px 0}
+  .rm{grid-template-columns:1fr}
+  .rm::before{top:0;bottom:0;left:9px;right:auto;width:2px;height:auto;background:linear-gradient(var(--orange),var(--blue),var(--line))}
+  .ph{padding:0 0 32px 44px}.ph::before{left:0}
+  .dots{display:none}
+  .row3{grid-template-columns:96px 1fr}
+}
+</style>
+
+<div class="prog" aria-hidden="true"><i id="pg"></i></div>
+<nav class="dots" aria-label="章节">
+  <a href="#top" aria-label="开场"></a><a href="#market" aria-label="市场"></a><a href="#why" aria-label="为什么是现在"></a><a href="#units" aria-label="业务"></a><a href="#flywheel" aria-label="飞轮"></a><a href="#moat" aria-label="壁垒"></a><a href="#road" aria-label="路线图"></a><a href="#ask" aria-label="融资"></a>
+</nav>
+
+<main>
+<section class="hero" id="top">
+  <canvas id="planet" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="eyebrow">HIPHOP PLANET · 街舞星球 · 融资路演</span>
+    <h1 style="margin-top:22px">中国街舞人群的<br><span class="o">消费品牌与赛事平台</span></h1>
+    <p class="lead">用一门已经跑通的街舞定制生意做现金流，用赛事、影像、课堂和社群把一千万学街舞的人连到一起。</p>
+    <div class="kpis">
+      <div><b class="num" data-to="110">110</b><span>亿元 · 中国街舞产业规模（2019）</span></div>
+      <div><b class="num" data-to="1000">1000</b><span>万+ 人次 · 每年学街舞</span></div>
+      <div><b class="num" data-to="2000" style="color:var(--orange)">2000</b><span>万元 · 主理人定制业务年销售额</span></div>
+    </div>
+    <p class="scroll"><i></i>向下滑动</p>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div><b>BREAKING</b> · 赛事 · <b>HIPHOP</b> · 定制 · <b>POPPING</b> · 影像 · <b>CYPHER</b> · 课堂 · <b>BATTLE</b> · 社群 · <b>BREAKING</b> · 赛事 · <b>HIPHOP</b> · 定制 · <b>POPPING</b> · 影像 · <b>CYPHER</b> · 课堂 · <b>BATTLE</b> · 社群 · </div></div>
+
+<section id="market"><div class="wrap">
+  <span class="eyebrow">01 · 市场</span>
+  <div class="mk">
+    <div>
+      <h2 class="rv">一个百亿级、<br>还没有赢家的市场。</h2>
+      <p class="lead rv">2019 年中国街舞产业收入约 110 亿元。赛事组织与运营约占四分之一，并被预测会继续扩大占比。行业前十名合计份额不到一成。</p>
+      <p class="num big rv" style="margin-top:32px">110<small>亿元</small></p>
+    </div>
+    <div class="bars rv" role="img" aria-label="2019 年中国街舞产业收入构成：培训约 74.0 亿元，赛事组织与运营约 29.2 亿元，演出约 5.6 亿元，衍生品约 1.0 亿元">
+      <p class="src" style="margin-bottom:6px">2019 年收入构成（亿元）</p>
+      <div class="bar"><span>培训</span><div class="track"><div class="fill" style="--s:1"></div></div><b>74.0</b></div>
+      <div class="bar ev"><span>赛事运营</span><div class="track"><div class="fill" style="--s:.394"></div></div><b>29.2</b></div>
+      <div class="bar"><span>演出</span><div class="track"><div class="fill" style="--s:.076"></div></div><b>5.6</b></div>
+      <div class="bar"><span>衍生品</span><div class="track"><div class="fill" style="--s:.014"></div></div><b>1.0</b></div>
+      <p class="src" style="margin-top:6px">赛事占比：2019 年 26.6% → 2024 年预测 42.4%</p>
+    </div>
+  </div>
+  <div class="stats3">
+    <div class="st rv"><b class="num">1000+</b><p>每年全国街舞赛事活动场次</p></div>
+    <div class="st rv"><b class="num">10,000+</b><p>街舞培训机构</p></div>
+    <div class="st rv"><b class="num">300万</b><p>街舞从业者</p></div>
+  </div>
+  <p class="src" style="margin-top:20px">来源：弗若斯特沙利文（经普普文化上市文件、每日经济新闻转引）；《中国街舞产业研究发展报告》（2023）；中国体育报（2023）。赛事运营金额为按占比推算。</p>
+</div></section>
+
+<section id="why" style="background:var(--deep)"><div class="wrap">
+  <span class="eyebrow">02 · 为什么是现在</span>
+  <h2 class="rv">资本退潮之后，<br>人还在，比赛还在。</h2>
+  <div class="why">
+    <div class="rv"><b class="num">13,300 → 3,620</b><h3>新注册舞蹈培训企业</h3><p>2019 年到 2022 年，降幅超过七成。双减之后资本撤出，预付费模式暴露问题。</p></div>
+    <div class="rv"><b class="num">$6 → $0.34</b><h3>“第一街舞股”的股价</h3><p>2021 年上市的赛事公司普普文化，此后一路下跌。</p></div>
+    <div class="rv"><b class="num">1000万+</b><h3>每年学街舞的人次</h3><p>需求没有消失。舞者还在练，比赛还在办。</p></div>
+  </div>
+  <p class="thesis rv">缺的不是热度，是<em>懂街舞、也管得住钱</em>的运营方。泡沫退去之后，用现金流业务稳住、用社群和赛事获客的公司，会拿走这个市场。</p>
+  <p class="src" style="margin-top:20px">来源：企查查数据、普普文化股价，经每日经济新闻（2023-08-11）报道。</p>
+</div></section>
+
+<section id="units" style="padding-block:clamp(72px,10vw,120px) 0"><div class="wrap">
+  <span class="eyebrow">03 · 我们的业务</span>
+  <h2 class="rv">一个现金流核心，<br>四个增长引擎。</h2>
+  <p class="lead rv">定制业务已经证明这个人群愿意付钱。其余四条线负责把更多舞者带进来，并让他们一次次回来。</p>
+</div>
+<div class="wrap">
+  <article class="unit" style="--c:var(--orange)">
+    <aside><span class="idx">A</span><span class="role">现金流核心</span><h3>街舞定制</h3></aside>
+    <div class="case">
+      <div class="kbig"><b class="num">2,000万</b><span>元年销售额 · 有记录可查</span></div>
+      <div class="row3"><span>状态</span><p><span class="pill ok">已验证</span>主理人是中国第一个做街舞定制的人。</p></div>
+      <div class="row3"><span>卖给谁</span><p>舞团队服、赛事服装与周边、舞蹈机构统一服装、个人定制。</p></div>
+      <div class="row3"><span>怎么赚钱</span><p>按客户需求<b>设计、生产并交付</b>定制服装与周边。</p></div>
+      <div class="row3"><span>和平台的关系</span><p>每一场比赛、每一个舞团、每一家机构，都是潜在的定制订单。</p></div>
+    </div>
+  </article>
+  <article class="unit" style="--c:var(--lime)">
+    <aside><span class="idx">B</span><span class="role">获客引擎 · SaaS</span><img class="logo" src="img/battle.png" alt="BATTLE SUPPORT 标志"><h3>赛事中国 × BATTLE SUPPORT</h3></aside>
+    <div class="case">
+      <div class="kbig"><b class="num">29.2亿</b><span>元 · 2019 年赛事运营市场（推算）</span></div>
+      <div class="row3"><span>状态</span><p><span class="pill go">进行中</span>赛讯整理与推广已在做；小程序与后台界面已设计完成。</p></div>
+      <div class="row3"><span>产品</span><p>舞者端：找比赛、报名、检录码、通知。主办方端：报名检录、裁判打分、企业微信通知。</p></div>
+      <div class="row3"><span>怎么赚钱</span><p>主办方工具订阅、报名服务费、赛事赞助与推广服务。</p></div>
+      <div class="row3"><span>战略价值</span><p>掌握<b>谁在比赛、在哪个城市、跳什么舞种</b>，直接导流到定制和课堂。</p></div>
+    </div>
+  </article>
+  <article class="unit" style="--c:var(--leaf)">
+    <aside><span class="idx">C</span><span class="role">内容 · 品牌收入</span><img class="logo" src="img/inlive.png" alt="inliveTV 标志" style="height:56px;border-radius:8px"><h3>inliveTV 街头纪频道</h3></aside>
+    <div class="case">
+      <div class="row3"><span>状态</span><p><span class="pill go">进行中</span>栏目体系已定：来路纪、人物纪、现场纪、日常纪。</p></div>
+      <div class="row3"><span>做什么</span><p>记录华人街舞的人和现场，也为品牌、赛事和舞室拍宣传片。</p></div>
+      <div class="row3"><span>怎么赚钱</span><p>商业宣传片制作费；内容积累的关注度，转化为品牌合作与赞助。</p></div>
+      <div class="row3"><span>战略价值</span><p>让赛事被看见，让品牌有故事，<b>内容本身就是获客渠道</b>。</p></div>
+    </div>
+  </article>
+  <article class="unit" style="--c:var(--blue)">
+    <aside><span class="idx">D</span><span class="role">企业项目收入</span><img class="logo" src="img/sps.png" alt="街舞加油站 SPS 标志"><h3>街舞加油站 SPS</h3></aside>
+    <div class="case">
+      <div class="kbig"><b class="num">60万</b><span>元 · 年度合作目标（30 城 60 场）</span></div>
+      <div class="row3"><span>状态</span><p><span class="pill go">招商中</span>首期 3 城 6 场方案、成本模型与合作权益已完成。</p></div>
+      <div class="row3"><span>模式</span><p>企业出资支持，学员免费上课。每场 24 人、120 分钟，同一组学员两次课。</p></div>
+      <div class="row3"><span>怎么赚钱</span><p>企业社会责任与品牌项目合作款，<b>每场成本 9,350 元，透明核算</b>。</p></div>
+      <div class="row3"><span>战略价值</span><p>以公益的方式进入各城市，留住认真练舞的年轻人。</p></div>
+    </div>
+  </article>
+  <article class="unit" style="--c:var(--star)">
+    <aside><span class="idx">E</span><span class="role">私域 · 复购</span><h3>全国社群网络 + Skip 骑行中国</h3></aside>
+    <div class="case">
+      <div class="row3"><span>状态</span><p><span class="pill go">运营中</span>企业微信“省份 × 舞种”社群，例如“广东 popping 交流群-1”。</p></div>
+      <div class="row3"><span>做什么</span><p>本地交流、赛事速递、课程通知、约练 Battle。创始人 Skip 骑行全国，走进各地现场。</p></div>
+      <div class="row3"><span>战略价值</span><p>精准到省份和舞种的私域，<b>把一次性的客户变成长期用户</b>。</p></div>
+    </div>
+  </article>
+</div></section>
+
+<section id="flywheel" style="border-top:1px solid var(--line)"><div class="wrap fw">
+  <svg viewBox="0 0 500 500" role="img" aria-label="街舞星球飞轮：赛事带来舞者，影像让赛事被看见，课堂和社群留住舞者，定制把关系变成收入">
+    <defs><radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#F5A428" stop-opacity=".35"/><stop offset="100%" stop-color="#F5A428" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="250" cy="250" r="120" fill="url(#core)" class="pulse"/>
+    <g class="spin"><circle cx="250" cy="250" r="170" fill="none" stroke="#F5A428" stroke-width="2" stroke-dasharray="4 14"/></g>
+    <circle cx="250" cy="250" r="170" fill="none" stroke="#22305E" stroke-width="1"/>
+    <circle cx="250" cy="250" r="74" fill="#0E1633" stroke="#F5A428" stroke-width="2"/>
+    <text x="250" y="244" text-anchor="middle" font-size="20" font-weight="900" fill="#F4F0E8" font-family="Noto Sans SC, sans-serif">定制</text>
+    <text x="250" y="270" text-anchor="middle" font-size="12" fill="#9AA6CC" font-family="IBM Plex Mono, monospace">现金流</text>
+    <circle cx="250" cy="80" r="46" fill="#0E1633" stroke="#D3F02E" stroke-width="2"/><text x="250" y="86" text-anchor="middle" font-size="17" font-weight="700" fill="#F4F0E8" font-family="Noto Sans SC, sans-serif">赛事</text>
+    <circle cx="420" cy="250" r="46" fill="#0E1633" stroke="#93C95A" stroke-width="2"/><text x="420" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#F4F0E8" font-family="Noto Sans SC, sans-serif">影像</text>
+    <circle cx="250" cy="420" r="46" fill="#0E1633" stroke="#4D8DF7" stroke-width="2"/><text x="250" y="426" text-anchor="middle" font-size="17" font-weight="700" fill="#F4F0E8" font-family="Noto Sans SC, sans-serif">课堂</text>
+    <circle cx="80" cy="250" r="46" fill="#0E1633" stroke="#F4F0E8" stroke-width="2"/><text x="80" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#F4F0E8" font-family="Noto Sans SC, sans-serif">社群</text>
+  </svg>
+  <div>
+    <span class="eyebrow">04 · 飞轮</span>
+    <h2 class="rv">每一条线，<br>都在给下一条线供血。</h2>
+    <ol>
+      <li class="rv"><span><b>赛事</b>把各地舞者聚到同一个现场，并留下报名数据。</span></li>
+      <li class="rv"><span><b>影像</b>把现场拍下来，让没到场的人看见，带来下一批报名。</span></li>
+      <li class="rv"><span><b>课堂与社群</b>把被吸引来的年轻人留下，按省份和舞种分好群。</span></li>
+      <li class="rv"><span><b>定制</b>把这些关系变成订单：队服、赛服、周边，回到现金流。</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="moat" style="background:var(--deep)"><div class="wrap">
+  <span class="eyebrow">05 · 壁垒</span>
+  <h2 class="rv">别人很难复制的四件事。</h2>
+  <div class="moat">
+    <div class="mo rv"><span class="num">先发</span><h3>中国第一个街舞定制品牌</h3><p>第一个做街舞定制的行业积累，年销 2,000 万元有记录可查。</p></div>
+    <div class="mo rv"><span class="num">全链路</span><h3>赛事、内容、课堂、社群、消费</h3><p>行业里多数公司只做其中一环，我们把五环连成一个闭环。</p></div>
+    <div class="mo rv"><span class="num">数据</span><h3>省份 × 舞种的精准用户结构</h3><p>赛事报名和社群天然按地区、舞种分层，定制与推送都能做到精准。</p></div>
+    <div class="mo rv"><span class="num">信任</span><h3>扎根圈内的创始人故事</h3><p>Skip 骑行中国、记录各地街舞，在舞者心中是“自己人”，不是外来资本。</p></div>
+  </div>
+</div></section>
+
+<section id="road"><div class="wrap">
+  <span class="eyebrow">06 · 路线图</span>
+  <h2 class="rv">先做实三座城，<br>再走向全国。</h2>
+  <div class="rm">
+    <div class="ph rv"><span class="num">第一阶段</span><h3>验证闭环</h3><ul><li>赛事小助手第一版上线</li><li>街舞加油站首期 3 城 6 场</li><li>赛事与定制打通，跟踪转化</li></ul></div>
+    <div class="ph rv"><span class="num">第二阶段</span><h3>区域复制</h3><ul><li>公益课扩展到 10 城 20 场</li><li>主办方工具开放订阅</li><li>inliveTV 品牌片稳定接单</li></ul></div>
+    <div class="ph rv"><span class="num">第三阶段</span><h3>全国平台</h3><ul><li>年度 30 城 60 场</li><li>办赛全流程工具</li><li>街舞人群消费品牌成型</li></ul></div>
+  </div>
+</div></section>
+
+<section style="background:var(--deep)"><div class="wrap dr">
+  <div>
+    <span class="eyebrow">07 · 尽调资料</span>
+    <h2 class="rv">数据，<br>见面时当面给你看。</h2>
+    <p class="lead rv">我们只写能拿出凭证的数字。右边是可以提供的资料，标“准备中”的会在约见前补齐。</p>
+  </div>
+  <div class="list rv">
+    <div class="li">定制业务年销售额 2,000 万元记录<em class="ok">可提供</em></div>
+    <div class="li">街舞加油站成本模型与合作方案<em class="ok">可提供</em></div>
+    <div class="li">赛事小助手产品设计稿<em class="ok">可提供</em></div>
+    <div class="li">定制业务近三年营收、毛利、复购率<em class="td">准备中</em></div>
+    <div class="li">社群覆盖省份、群数与人数<em class="td">准备中</em></div>
+    <div class="li">内容账号粉丝与播放数据<em class="td">准备中</em></div>
+    <div class="li">已推广赛事清单与参与人数<em class="td">准备中</em></div>
+  </div>
+</div></section>
+
+<section class="ask" id="ask"><div class="wrap askgrid">
+  <div>
+    <span class="eyebrow">08 · 本轮融资</span>
+    <h2>和我们一起，<br>拿下中国街舞这一代人。</h2>
+    <p class="lead">约 30 分钟，我们讲清楚业务、数据和资金用途。</p>
+    <div class="rows">
+      <div class="row"><div><span>电话 · 街舞星球主理人</span><strong id="tel">19068546281</strong></div><button class="btn" type="button" data-copy="tel">复制</button></div>
+      <div class="row"><div><span>微信</span><strong id="wx">gdl52104</strong></div><button class="btn" type="button" data-copy="wx">复制</button></div>
+    </div>
+  </div>
+  <div class="askbox">
+    <span class="eyebrow" style="color:var(--space)">融资金额</span>
+    <b class="num" style="font-size:clamp(26px,4.4vw,40px);letter-spacing:0">约见时面谈</b>
+    <p>金额、估值、出让比例与四项资金用途占比，在约见时当面商量。</p>
+    <div class="uses">
+      <div>赛事小助手研发与上线<span style="opacity:.7">面谈确定</span></div>
+      <div>街舞加油站城市扩展<span style="opacity:.7">面谈确定</span></div>
+      <div>inliveTV 内容团队<span style="opacity:.7">面谈确定</span></div>
+      <div>定制供应链与品牌<span style="opacity:.7">面谈确定</span></div>
+    </div>
+  </div>
+</div>
+<div class="wrap"><p class="fine">市场数据来源：<a href="https://www.sec.gov/Archives/edgar/data/1807389/000121390021018733/ea138687-fwp_popculture.htm" target="_blank" rel="noopener">普普文化上市路演文件（弗若斯特沙利文）</a>；<a href="https://www.nbd.com.cn/articles/2023-08-11/2956451.html" target="_blank" rel="noopener">每日经济新闻 2023-08-11</a>；<a href="https://www.sport.gov.cn/n20001280/n20067608/n20067635/c26569792/content.html" target="_blank" rel="noopener">中国体育报 2023-10-17</a>；<a href="https://www.36kr.com/p/1315073452902914" target="_blank" rel="noopener">36氪</a>。赛事运营 29.2 亿元为 109.6 亿元 × 26.6% 推算。本页为项目介绍，不构成任何投资要约；路线图为计划，不代表已实现的结果。</p></div>
+</section>
+</main>
+<script src="js/invest.js" defer></script>
+</body>
+</html>

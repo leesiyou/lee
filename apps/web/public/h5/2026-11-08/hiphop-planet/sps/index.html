@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>街舞加油站 SPS · 街舞星球 HIPHOP PLANET</title>
+<meta name="description" content="一座城 24 位舞者，两次免费的公益课">
+<meta name="theme-color" content="#080C1A">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+.hp-bar{position:relative;z-index:60;background:#080C1A;color:#F2EDE3;font-family:"Noto Sans SC",system-ui,sans-serif;
+  border-bottom:1px solid rgba(255,255,255,.10)}
+.hp-bar .in{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:14px;
+  padding:0 max(14px,env(safe-area-inset-left,0px)) 0 max(14px,env(safe-area-inset-right,0px));
+  height:46px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+.hp-bar a{color:inherit;text-decoration:none}
+.hp-bar .home{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+  padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;white-space:nowrap;
+  transition:background .18s,border-color .18s}
+.hp-bar .home:hover,.hp-bar .home:focus-visible{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.hp-bar .home:focus-visible{outline:2px solid #F5A428;outline-offset:2px}
+.hp-bar .here{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:#7E8AB0;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hp-bar .here b{color:#F5A428;font-weight:500}
+@media(max-width:520px){.hp-bar .here{display:none}}
+.hp-back{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));
+  z-index:55;display:none;align-items:center;gap:7px;background:rgba(8,12,26,.92);color:#F2EDE3;
+  backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);border-radius:999px;
+  padding:10px 15px;font-size:13px;font-weight:700;text-decoration:none;
+  font-family:"Noto Sans SC",system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hp-back.on{display:inline-flex}
+.hp-back:focus-visible{outline:2px solid #F5A428;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="hp-bar"><div class="in"><a class="home" href="../index.html">← 返回总览</a><span class="here">HIPHOP PLANET · <b>SPS</b></span></div></div>
+<a class="hp-back" id="hpBack" href="../index.html">↑ 总览</a>
+<title>街舞加油站 公益授课</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a class register read like an investor memo — one idea per band, numbers set large, cost shown to scale. Single light look, committed. */
+:root{
+  --paper:#F5F6FA; --sheet:#FFFFFF; --ink:#0D1330; --muted:#525A7A; --line:#DCE0EC;
+  --blue:#1D4ED8; --blue-soft:#E4EBFD; --red:#D92D27;
+  --f-display:"Archivo","Noto Sans SC",system-ui,sans-serif;
+  --f-cn:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-cn);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(64px,10vw,120px);border-top:1px solid var(--line)}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:900;letter-spacing:-.01em}
+p{margin:0}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:34em}
+.num{font-family:var(--f-display);font-variation-settings:"wdth" 118;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+
+/* top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.bar img{height:34px;width:auto}
+.bar a.cta{font-size:14px;font-weight:700;color:var(--sheet);background:var(--ink);padding:9px 16px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.bar a.cta:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+/* hero */
+.hero{border-top:0;padding-block:clamp(56px,9vw,112px) clamp(48px,7vw,88px)}
+.hero .eyebrow{margin-bottom:28px;display:block}
+.hero h1{font-size:clamp(44px,8.4vw,104px);line-height:1.04}
+.hero h1 .k{display:inline-block;animation:up .9s cubic-bezier(.2,.7,.1,1) both}
+.hero h1 .k:nth-child(2){animation-delay:.12s}.hero h1 .k:nth-child(3){animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .lead{margin-top:28px}
+@keyframes up{from{transform:translateY(.35em);opacity:.15}to{transform:none;opacity:1}}
+.facts{margin-top:56px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.facts div{padding:20px 16px 0 0;display:flex;flex-direction:column;gap:6px}
+.facts .num{font-size:clamp(40px,6.4vw,72px);line-height:1}
+.facts .num.red{color:var(--red)}
+.facts span{font-size:14px;color:var(--muted)}
+
+/* class flow */
+.flow{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:28px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.step .tag{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.step h3{font-size:24px}
+.step p{color:var(--muted);font-size:15px}
+.step.mid{background:var(--blue-soft);border-color:transparent}
+.gap{font-family:var(--f-mono);font-size:12px;color:var(--blue);margin-top:14px}
+
+/* cost */
+.costhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
+.costhead .num{font-size:clamp(56px,10vw,120px);line-height:.95}
+.costhead .num small{font-size:.32em;font-weight:600;margin-left:6px}
+.stack{margin-top:40px;display:flex;height:64px;border-radius:4px;overflow:hidden;background:var(--line)}
+.stack i{display:block;height:100%;transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.7,.1,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+.legend{margin-top:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 20px}
+.legend div{display:flex;gap:10px;align-items:flex-start;font-size:14px;min-width:0}
+.legend b{display:block;font-family:var(--f-display);font-variant-numeric:tabular-nums;font-size:18px}
+.legend s{flex:none;width:12px;height:12px;border-radius:2px;margin-top:6px;text-decoration:none}
+.note{margin-top:28px;font-size:14px;color:var(--muted);max-width:44em}
+
+/* roadmap */
+.road{margin-top:48px;position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.road::before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--line)}
+.ph{position:relative;padding-top:40px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.ph::before{content:"";position:absolute;top:2px;left:0;width:20px;height:20px;border-radius:50%;background:var(--paper);border:2px solid var(--muted)}
+.ph.now::before{background:var(--blue);border-color:var(--blue);box-shadow:0 0 0 6px var(--blue-soft)}
+.ph .num{font-size:40px;line-height:1}
+.ph h3{font-size:18px}
+.ph p{font-size:14px;color:var(--muted)}
+
+/* claim */
+.claims{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.claim{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:28px 24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.claim.hi{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+.claim.hi .what,.claim.hi .get{color:#B9C3E6}
+.claim .num{font-size:40px;line-height:1}
+.claim .num small{font-size:16px;font-weight:600;margin-left:4px}
+.claim h3{font-size:20px}
+.claim .what{font-size:15px;color:var(--muted)}
+.claim .get{font-size:13px;color:var(--muted);border-top:1px solid currentColor;padding-top:12px;margin-top:auto;opacity:.9}
+
+/* founder */
+.founder{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end}
+.founder .num{font-size:clamp(64px,12vw,148px);line-height:.9;color:var(--blue)}
+.founder .num small{font-size:.28em;font-weight:700;color:var(--ink);margin-left:8px}
+
+/* contact */
+.contact{background:var(--ink);color:var(--sheet);border-top:0}
+.contact .eyebrow{color:#8FA9FF}
+.contact h2{font-size:clamp(36px,6vw,64px);line-height:1.1}
+.contact .lead{color:#B9C3E6;margin-top:20px}
+.rows{margin-top:40px;display:grid;gap:12px;max-width:560px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #2B3463;border-radius:4px;padding:14px 16px}
+.row span{font-size:13px;color:#B9C3E6;display:block}
+.row strong{font-family:var(--f-display);font-size:20px;font-weight:700;letter-spacing:.02em;user-select:all}
+.btn{font:inherit;font-size:14px;font-weight:700;background:var(--sheet);color:var(--ink);border:0;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:40px}
+.fine{margin-top:40px;font-size:13px;color:#8C95BC;max-width:44em}
+
+h2{font-size:clamp(32px,5.2vw,56px);line-height:1.12;margin-top:16px}
+
+.rv{animation:rise linear both}
+@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 80%}}
+@supports not (animation-timeline:view()){.rv{animation:none}}
+@keyframes rise{from{transform:translateY(28px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@media (max-width:760px){
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+  .flow,.claims,.road,.founder{grid-template-columns:1fr}
+  .road::before{left:10px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .ph{padding:0 0 0 40px}.ph::before{top:4px}
+  .legend{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+
+<header class="bar"><div class="wrap">
+  <img src="img/sps.png" alt="街舞加油站 SPS" style="filter:invert(1) hue-rotate(180deg)">
+  <a class="cta" href="#claim">认领一场课</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <span class="eyebrow">街舞星球 · 街舞加油站 SPS · 公益授课计划</span>
+  <h1><span class="k">一座城，</span><br><span class="k"><em>24 位舞者</em>，</span><br><span class="k">两次免费的课。</span></h1>
+  <p class="lead">我们请有经验的老师进城，给认真练舞的年轻人上两节连在一起的课。学员不花一分钱，课后留下能继续练的方法。</p>
+  <div class="facts">
+    <div><b class="num" data-count="24">24</b><span>位舞者 / 每场</span></div>
+    <div><b class="num" data-count="120">120</b><span>分钟 / 每场</span></div>
+    <div><b class="num" data-count="2">2</b><span>次课，间隔 7–14 天</span></div>
+    <div><b class="num red">¥0</b><span>学员免费参加</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">一节课怎么上</span>
+  <h2 class="rv">一次听懂，下一次练会。</h2>
+  <p class="lead rv" style="margin-top:16px">同一组学员参加两次课。中间留出时间自己练，把卡住的地方带回第二节课。</p>
+  <div class="flow">
+    <div class="step rv"><span class="tag">第一次课 · 120 分钟</span><h3>找到练习方向</h3><p>音乐与文化导入、主题示范、分组练习、具体提问。带走一套能继续尝试的方法。</p></div>
+    <div class="step mid rv"><span class="tag">课间 · 7–14 天</span><h3>留下自己的问题</h3><p>自主复练，用文字或视频记下卡点。分享和出镜全部自愿。</p></div>
+    <div class="step rv"><span class="tag">第二次课 · 120 分钟</span><h3>带着反馈再试</h3><p>回到同一主题，修正方法，得到一份个人的下一步练习建议。</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">钱花在哪里</span>
+  <div class="costhead">
+    <h2 class="rv" style="max-width:12em">每一场课的成本，摊开给你看。</h2>
+    <p class="num rv">9,350<small>元 / 场</small></p>
+  </div>
+  <div class="stack" role="img" aria-label="每场成本 9,350 元的构成：师资与课程 3,000，差旅 1,500，场地 1,200，项目执行 1,000，机动 850，影像 800，物料保障 500，税费预留 500">
+    <i style="width:32.09%;background:#1D4ED8"></i>
+    <i style="width:16.04%;background:#4F79EA;animation-delay:.05s"></i>
+    <i style="width:12.83%;background:#8DA8F2;animation-delay:.1s"></i>
+    <i style="width:10.70%;background:#0D1330;animation-delay:.15s"></i>
+    <i style="width:9.09%;background:#C7CDE0;animation-delay:.2s"></i>
+    <i style="width:8.56%;background:#D92D27;animation-delay:.25s"></i>
+    <i style="width:5.35%;background:#F08B87;animation-delay:.3s"></i>
+    <i style="width:5.35%;background:#8A90A8;animation-delay:.35s"></i>
+  </div>
+  <div class="legend">
+    <div><s style="background:#1D4ED8"></s><span><b>3,000</b>师资与课程</span></div>
+    <div><s style="background:#4F79EA"></s><span><b>1,500</b>差旅（上限）</span></div>
+    <div><s style="background:#8DA8F2"></s><span><b>1,200</b>场地</span></div>
+    <div><s style="background:#0D1330"></s><span><b>1,000</b>项目执行</span></div>
+    <div><s style="background:#C7CDE0"></s><span><b>850</b>机动 10%</span></div>
+    <div><s style="background:#D92D27"></s><span><b>800</b>影像记录</span></div>
+    <div><s style="background:#F08B87"></s><span><b>500</b>物料保障</span></div>
+    <div><s style="background:#8A90A8"></s><span><b>500</b>税费预留</span></div>
+  </div>
+  <p class="note">首期 3 城 6 场，成本合计 56,100 元。场地如能置换，现金成本还能再降。正式采购与签约前会重新核价，每一笔支出都会在成果报告里列明。</p>
+</div></section>
+
+<section><div class="wrap founder">
+  <div>
+    <span class="eyebrow">谁在做这件事</span>
+    <h2 class="rv">主理人是中国第一个做街舞定制的人。</h2>
+    <p class="lead rv" style="margin-top:16px">做了这么多年生意，知道每一分钱该怎么花。现在把这份经验，用在给年轻舞者开课上。</p>
+  </div>
+  <p class="num rv">2,000<small>万元年销售额<br>有记录可查</small></p>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">从三座城开始</span>
+  <h2 class="rv">先做小，做实，再走远。</h2>
+  <div class="road">
+    <div class="ph now rv"><b class="num">3 城</b><h3>首期示范 · 6 场</h3><p>72 个名额，90 天内完成并出报告。现在正在找首批支持者。</p></div>
+    <div class="ph rv"><b class="num">10 城</b><h3>区域扩展 · 20 场</h3><p>根据首期复盘和真实资源推进。</p></div>
+    <div class="ph rv"><b class="num">30 城</b><h3>年度计划 · 60 场</h3><p>启动后 12 个月的方向，按批次确认。</p></div>
+  </div>
+</div></section>
+
+<section id="claim"><div class="wrap">
+  <span class="eyebrow">请你认领一件小事</span>
+  <h2 class="rv">你的支持，会变成一节具体的课。</h2>
+  <div class="claims">
+    <div class="claim rv"><b class="num">9,350<small>元</small></b><h3>认领一场课</h3><p class="what">24 位舞者的一次免费课。</p><p class="get">现场致谢 · 课堂照片与短片</p></div>
+    <div class="claim hi rv"><b class="num">18,700<small>元</small></b><h3>认领一座城</h3><p class="what">同一组 24 位舞者的两节连贯课程。</p><p class="get">该城物料署名 · 课堂短片 · 城市成果报告</p></div>
+    <div class="claim rv"><b class="num">30,000<small>元</small></b><h3>首期共建主支持</h3><p class="what">覆盖首期 3 城 6 场，与城市支持者共同完成。</p><p class="get">首期主视觉署名 · 6 场素材包 · 汇总报告</p></div>
+  </div>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <span class="eyebrow">下一步</span>
+  <h2>请我们喝杯咖啡，<br>看看我们拍下的现场。</h2>
+  <p class="lead">不用当场决定。项目完成后 7 天内，你会收到照片、视频和一份简短报告。</p>
+  <div class="rows">
+    <div class="row"><div><span>电话 · 街舞星球主理人</span><strong id="tel">19068546281</strong></div><button class="btn" type="button" data-copy="tel">复制</button></div>
+    <div class="row"><div><span>微信</span><strong id="wx">gdl52104</strong></div><button class="btn" type="button" data-copy="wx">复制</button></div>
+  </div>
+  <p class="fine">本计划只做定向邀请，不面向公众募捐，不承诺捐赠票据或税收优惠。个人支持签赠与确认书并出具收款凭证；企业合作签项目合同。城市、老师与日期以正式发布为准。</p>
+</div></section>
+</main>
+<script src="js/sps.js" defer></script>
+</body>
+</html>

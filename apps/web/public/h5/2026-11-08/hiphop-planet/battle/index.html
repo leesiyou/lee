@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>赛事小助手 · 街舞星球 HIPHOP PLANET</title>
+<meta name="description" content="让舞者找得到比赛，让主办方少做重复的活">
+<meta name="theme-color" content="#080C1A">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+.hp-bar{position:relative;z-index:60;background:#080C1A;color:#F2EDE3;font-family:"Noto Sans SC",system-ui,sans-serif;
+  border-bottom:1px solid rgba(255,255,255,.10)}
+.hp-bar .in{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:14px;
+  padding:0 max(14px,env(safe-area-inset-left,0px)) 0 max(14px,env(safe-area-inset-right,0px));
+  height:46px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+.hp-bar a{color:inherit;text-decoration:none}
+.hp-bar .home{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+  padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;white-space:nowrap;
+  transition:background .18s,border-color .18s}
+.hp-bar .home:hover,.hp-bar .home:focus-visible{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.hp-bar .home:focus-visible{outline:2px solid #F5A428;outline-offset:2px}
+.hp-bar .here{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:#7E8AB0;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hp-bar .here b{color:#F5A428;font-weight:500}
+@media(max-width:520px){.hp-bar .here{display:none}}
+.hp-back{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));
+  z-index:55;display:none;align-items:center;gap:7px;background:rgba(8,12,26,.92);color:#F2EDE3;
+  backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);border-radius:999px;
+  padding:10px 15px;font-size:13px;font-weight:700;text-decoration:none;
+  font-family:"Noto Sans SC",system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hp-back.on{display:inline-flex}
+.hp-back:focus-visible{outline:2px solid #F5A428;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="hp-bar"><div class="in"><a class="home" href="../index.html">← 返回总览</a><span class="here">HIPHOP PLANET · <b>BATTLE SUPPORT</b></span></div></div>
+<a class="hp-back" id="hpBack" href="../index.html">↑ 总览</a>
+<title>BATTLE SUPPORT 赛事小助手</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a battle-day run sheet. Cream paper bands for the story, ink bands for the product; lime is used only where something is live or next. Single look, committed to the brand. */
+:root{
+  --cream:#F1EADB; --card:#FFFAF0; --ink:#121210; --ink2:#22221E; --muted:#5A574D; --line:#D9CFBA;
+  --lime:#D6F22C; --stone:#A7A291;
+  --f-display:"Archivo","Noto Sans SC",system-ui,sans-serif;
+  --f-cn:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);font-family:var(--f-cn);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(64px,10vw,120px)}
+.dark{background:var(--ink);color:var(--cream)}
+h1,h2,h3{margin:0;font-weight:900;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+h2{font-size:clamp(32px,5.4vw,58px);line-height:1.12;margin-top:16px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.dark .eyebrow{color:var(--stone)}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:34em;margin-top:18px}
+.dark .lead{color:var(--stone)}
+.num{font-family:var(--f-display);font-variation-settings:"wdth" 118;font-weight:800;font-variant-numeric:tabular-nums}
+
+/* hero */
+.hero{padding-block:clamp(40px,7vw,88px) clamp(56px,8vw,96px)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero img{width:100%;max-width:520px;height:auto;animation:pop 1s cubic-bezier(.2,.8,.2,1.2) both}
+@keyframes pop{from{transform:scale(.86) rotate(-3deg);opacity:.2}to{transform:none;opacity:1}}
+.hero h1{font-size:clamp(40px,7.4vw,92px);line-height:1.06}
+.hero h1 mark{background:var(--lime);color:var(--ink);padding:0 .12em}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:28px;font-family:var(--f-mono);font-size:13px;border:1px solid var(--stone);border-radius:999px;padding:6px 14px;color:var(--stone)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--lime);animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+
+/* scattered */
+.scatter{margin-top:48px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.bub{background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:14px 16px;font-size:15px;line-height:1.5;min-width:0}
+.bub span{display:block;font-family:var(--f-mono);font-size:11px;color:var(--muted);margin-bottom:6px}
+.bub:nth-child(2){transform:rotate(1.5deg)}.bub:nth-child(3){transform:rotate(-1deg)}.bub:nth-child(4){transform:rotate(2deg)}
+.arrow{margin:28px 0 0;font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.one{margin-top:16px;background:var(--ink);color:var(--cream);border-radius:14px;padding:22px 24px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}
+.one .num{font-size:28px;color:var(--lime);line-height:1}
+.one b{font-size:18px}.one small{display:block;color:var(--stone);font-size:13px}
+.one em{font-style:normal;font-size:12px;font-weight:700;background:var(--lime);color:var(--ink);padding:4px 10px;border-radius:6px;white-space:nowrap}
+
+/* journey */
+.journey{margin-top:48px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid #3A3A33}
+.journey div{padding:20px 12px 0 0;display:flex;flex-direction:column;gap:6px;min-width:0}
+.journey .num{font-size:14px;color:var(--stone)}
+.journey b{font-size:20px}
+.journey p{font-size:14px;color:var(--stone)}
+.journey div:first-child{border-top:3px solid var(--lime);margin-top:-2px}
+
+/* phones */
+.phones{margin-top:56px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.phone{width:280px;max-width:100%;background:var(--cream);color:var(--ink);border-radius:34px;border:8px solid #2E2E29;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.phone .top{background:var(--ink);color:var(--cream);padding:18px 16px 14px;display:flex;flex-direction:column;gap:10px}
+.phone .top .t{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:var(--lime)}
+.phone .top h3{font-size:20px}
+.chips{display:flex;gap:6px}
+.chips span{font-size:11px;border:1px solid #4A4A42;border-radius:999px;padding:3px 9px}
+.chips span:first-child{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:700}
+.list{padding:12px;display:flex;flex-direction:column;gap:8px}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;gap:10px;align-items:center}
+.ev .d{flex:none;width:46px;background:var(--ink);color:var(--lime);border-radius:9px;text-align:center;padding:6px 0;font-family:var(--f-display);font-weight:800;font-size:15px;line-height:1.1}
+.ev b{display:block;font-size:13px;line-height:1.35}
+.ev small{font-size:11px;color:var(--muted)}
+.ticket{margin:12px;background:var(--ink);color:var(--cream);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:12px}
+.ticket .num{font-size:34px;color:var(--lime);line-height:1}
+.prog{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:10px}
+.prog i{display:block;height:4px;border-radius:2px;background:#45453E;margin-bottom:4px}
+.prog .on i{background:var(--lime)}
+.msg{margin:0 12px 12px;background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:10px;font-size:12px;line-height:1.45}
+.msg em{font-style:normal;font-weight:700;background:var(--lime);padding:1px 6px;border-radius:4px;font-size:10px}
+.demo{font-family:var(--f-mono);font-size:11px;color:var(--stone);text-align:center;margin-top:16px}
+
+/* tools */
+.tools{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.tool h3{font-size:22px}
+.tool p{font-size:15px;color:var(--muted)}
+.tool .before{font-family:var(--f-mono);font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+
+/* roadmap */
+.road{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.st{border:1px solid #3A3A33;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.st .tag{align-self:flex-start;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;padding:3px 10px;border-radius:999px;border:1px solid #4A4A42;color:var(--stone)}
+.st.now .tag{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:500}
+.st.next{border-color:var(--lime)}
+.st.next .tag{color:var(--lime);border-color:var(--lime)}
+.st h3{font-size:22px}
+.st p{font-size:15px;color:var(--stone)}
+
+/* ask */
+.ask{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.askcard{background:var(--ink);color:var(--cream);border-radius:6px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.askcard .num{font-size:clamp(40px,7vw,64px);color:var(--lime);line-height:1}
+.askcard p{color:var(--stone);font-size:15px}
+.askcard ul{margin:0;padding-left:18px;color:var(--cream);font-size:15px;display:grid;gap:6px}
+.rows{margin-top:28px;display:grid;gap:10px;max-width:520px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 16px}
+.row span{display:block;font-size:12px;color:var(--muted)}
+.row strong{font-family:var(--f-display);font-size:19px;user-select:all}
+.btn{font:inherit;font-size:14px;font-weight:700;background:var(--ink);color:var(--lime);border:0;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:40px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.fine{margin-top:28px;font-size:13px;color:var(--muted);max-width:46em}
+
+.rv{animation:rise linear both}
+@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 80%}}
+@supports not (animation-timeline:view()){.rv{animation:none}}
+@keyframes rise{from{transform:translateY(28px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:760px){
+  .hero-grid,.ask{grid-template-columns:1fr}
+  .hero img{max-width:320px}
+  .scatter{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .journey{grid-template-columns:1fr;border-top:0}
+  .journey div{border-top:1px solid #3A3A33;padding:16px 0}
+  .tools,.road{grid-template-columns:1fr}
+  .one{grid-template-columns:auto 1fr}.one em{grid-column:1/-1;justify-self:start}
+}
+</style>
+
+<main>
+<section class="dark hero"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow">街舞星球 · 赛事线</span>
+    <h1 style="margin-top:20px">让舞者<mark>专注上场</mark>，<br>让好比赛顺利发生。</h1>
+    <span class="status"><i></i>正在做第一版：赛讯页 + 企业微信通知</span>
+  </div>
+  <img src="img/battle.png" alt="BATTLE SUPPORT 街舞赛事小助手标志">
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">今天的问题</span>
+  <h2 class="rv">一场比赛的消息，散在十几个地方。</h2>
+  <p class="lead rv">朋友圈的海报、群里的转发、私聊的截图。舞者要四处打听，主办方要一遍遍回答同样的问题。</p>
+  <div class="scatter">
+    <div class="bub rv"><span>朋友圈 · 海报</span>周六有 Battle，报名找我</div>
+    <div class="bub rv"><span>群聊 · 转发</span>截止日期是哪天来着？</div>
+    <div class="bub rv"><span>私聊 · 截图</span>少儿组能报吗，在哪检录？</div>
+    <div class="bub rv"><span>群聊 · 临时</span>检录地点换了！！</div>
+  </div>
+  <p class="arrow">↓ 整理成一张清楚的赛讯卡</p>
+  <div class="one rv">
+    <b class="num">11/22</b>
+    <div><b>【示例】广州 Popping 1v1 Battle</b><small>天河区 · 少儿组 / 公开组 · 11/19 24:00 截止</small></div>
+    <em>还剩 3 天</em>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <span class="eyebrow">舞者这一端 · 微信小程序</span>
+  <h2 class="rv">从找到比赛，到站上场。</h2>
+  <div class="journey">
+    <div class="rv"><span class="num">01</span><b>发现赛事</b><p>按城市和舞种筛选</p></div>
+    <div class="rv"><span class="num">02</span><b>确认信息</b><p>组别、截止、流程一页看清</p></div>
+    <div class="rv"><span class="num">03</span><b>完成报名</b><p>舞者名、组别、联系方式</p></div>
+    <div class="rv"><span class="num">04</span><b>海选检录</b><p>检录码，分组提醒</p></div>
+    <div class="rv"><span class="num">05</span><b>准备上场</b><p>临时变更第一时间收到</p></div>
+  </div>
+  <div class="phones">
+    <div class="phone rv" role="img" aria-label="小程序赛讯首页示意">
+      <div class="top"><span class="t">BATTLE SUPPORT</span><h3>找比赛</h3><div class="chips"><span>Popping</span><span>Breaking</span><span>Hiphop</span></div></div>
+      <div class="list">
+        <div class="ev"><span class="d">11/22</span><div><b>广州 Popping 1v1 Battle</b><small>还剩 3 天截止</small></div></div>
+        <div class="ev"><span class="d">11/29</span><div><b>佛山 Popping 2v2 积分赛</b><small>还剩 10 天截止</small></div></div>
+        <div class="ev"><span class="d">12/06</span><div><b>街舞加油站 · 公益课</b><small>免费 · 24 个名额</small></div></div>
+      </div>
+    </div>
+    <div class="phone rv" role="img" aria-label="小程序我的参赛页示意">
+      <div class="top"><span class="t">我的参赛</span><h3>广州 Popping 1v1</h3></div>
+      <div class="ticket"><small style="font-size:11px;color:var(--stone)">参赛编号</small><b class="num">P-017</b>
+        <div class="prog"><span class="on"><i></i>报名 ✓</span><span class="on"><i></i>检录中</span><span><i></i>海选</span><span><i></i>上场</span></div></div>
+      <div class="msg"><em>临时变更</em><br><b>检录地点改到 B 厅入口</b><br>请带好检录码，12:00 开始。</div>
+    </div>
+  </div>
+  <p class="demo">界面为设计草图，赛事为示例数据</p>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">主办方这一端 · 赛事后台</span>
+  <h2 class="rv">把重复的活交给工具，把精力留给比赛。</h2>
+  <div class="tools">
+    <div class="tool rv"><h3>报名与检录</h3><p>选手资料、组别、海选分组集中管理。现场扫码检录，谁到了一目了然。</p><p class="before">替代：手工表格 + 反复核对</p></div>
+    <div class="tool rv"><h3>现场打分</h3><p>裁判用自己的手机投票，结果自动汇总，每一票都有记录。</p><p class="before">替代：纸条计票 + 口头统计</p></div>
+    <div class="tool rv"><h3>企业微信通知</h3><p>报名提醒、海选安排、临时变更，一键同时发到小程序和社群。</p><p class="before">替代：一个群一个群地转发</p></div>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <span class="eyebrow">路线图</span>
+  <h2 class="rv">先把信息理顺，再把工具搭起来。</h2>
+  <div class="road">
+    <div class="st now rv"><span class="tag">现在</span><h3>赛讯整理与推广</h3><p>由赛事中国整理各地比赛信息，统一格式分享给舞者和社群。</p></div>
+    <div class="st next rv"><span class="tag">下一步 · 待支持</span><h3>第一版上线</h3><p>赛讯小程序页 + 企业微信通知机器人。界面已经设计好。</p></div>
+    <div class="st rv"><span class="tag">之后</span><h3>办赛全流程</h3><p>报名、检录、打分。根据真实办赛需求逐项上线。</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap ask">
+  <div>
+    <span class="eyebrow">请你认领</span>
+    <h2 class="rv">让第一版，在第一场比赛前上线。</h2>
+    <p class="lead rv">你的支持会用在开发、服务器与上线测试上。上线后，首批支持者的名字会一直留在产品的致谢页里。</p>
+    <div class="rows">
+      <div class="row"><div><span>电话 · 街舞星球主理人</span><strong id="tel">19068546281</strong></div><button class="btn" type="button" data-copy="tel">复制</button></div>
+      <div class="row"><div><span>微信</span><strong id="wx">gdl52104</strong></div><button class="btn" type="button" data-copy="wx">复制</button></div>
+    </div>
+  </div>
+  <div class="askcard rv">
+    <span class="eyebrow">第一版上线</span>
+    <b class="num">面议</b>
+    <p>金额由团队核算后公布。也可以认领一场 Battle 的奖金池（3,000–5,000 元）。</p>
+    <ul><li>赛讯小程序页</li><li>企业微信通知机器人</li><li>首批支持者永久致谢</li></ul>
+  </div>
+</div>
+<div class="wrap"><p class="fine">本页界面为设计草图，赛事与选手为示例数据，系统能力以实际开发验收为准。只做定向邀请，不面向公众募捐。</p></div>
+</section>
+</main>
+<script src="js/battle.js" defer></script>
+</body>
+</html>

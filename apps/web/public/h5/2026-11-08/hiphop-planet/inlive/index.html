@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>inliveTV 街头纪 · 街舞星球 HIPHOP PLANET</title>
+<meta name="description" content="记录华人街舞的人和现场，也为品牌拍片">
+<meta name="theme-color" content="#080C1A">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+.hp-bar{position:relative;z-index:60;background:#080C1A;color:#F2EDE3;font-family:"Noto Sans SC",system-ui,sans-serif;
+  border-bottom:1px solid rgba(255,255,255,.10)}
+.hp-bar .in{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:14px;
+  padding:0 max(14px,env(safe-area-inset-left,0px)) 0 max(14px,env(safe-area-inset-right,0px));
+  height:46px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+.hp-bar a{color:inherit;text-decoration:none}
+.hp-bar .home{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+  padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;white-space:nowrap;
+  transition:background .18s,border-color .18s}
+.hp-bar .home:hover,.hp-bar .home:focus-visible{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.hp-bar .home:focus-visible{outline:2px solid #F5A428;outline-offset:2px}
+.hp-bar .here{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:#7E8AB0;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hp-bar .here b{color:#F5A428;font-weight:500}
+@media(max-width:520px){.hp-bar .here{display:none}}
+.hp-back{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));
+  z-index:55;display:none;align-items:center;gap:7px;background:rgba(8,12,26,.92);color:#F2EDE3;
+  backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);border-radius:999px;
+  padding:10px 15px;font-size:13px;font-weight:700;text-decoration:none;
+  font-family:"Noto Sans SC",system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hp-back.on{display:inline-flex}
+.hp-back:focus-visible{outline:2px solid #F5A428;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="hp-bar"><div class="in"><a class="home" href="../index.html">← 返回总览</a><span class="here">HIPHOP PLANET · <b>INLIVE TV</b></span></div></div>
+<a class="hp-back" id="hpBack" href="../index.html">↑ 总览</a>
+<title>inliveTV 街头纪频道</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a documentary reel. Letterboxed title cards, timecodes as the structure, each column a chapter of the same film. Single dark look, committed. */
+:root{
+  --night:#0C1A14; --frame:#13261D; --line:#24402F; --paper:#ECE6D6; --dim:#9FB0A3; --leaf:#9CCB5B; --rec:#E0533C;
+  --f-title:"Noto Serif SC","Songti SC",serif;
+  --f-cn:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --f-display:"Archivo",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--night);color:var(--paper);font-family:var(--f-cn);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--night)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(64px,10vw,120px);border-top:1px solid var(--line)}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+.tc{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;color:var(--leaf)}
+h2{font-family:var(--f-title);font-weight:900;font-size:clamp(32px,5.4vw,58px);line-height:1.18;margin-top:16px}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--dim);max-width:34em;margin-top:18px}
+
+/* hero letterbox */
+.hero{border-top:0;padding-block:clamp(32px,6vw,72px)}
+.box{position:relative;background:var(--frame);border:1px solid var(--line);aspect-ratio:2.39/1;max-width:100%;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,5vw,64px);overflow:hidden}
+.box::before,.box::after{content:"";position:absolute;left:0;right:0;height:9%;background:var(--night);animation:open 1.4s cubic-bezier(.6,0,.2,1) both}
+.box::before{top:0}.box::after{bottom:0}
+@keyframes open{from{height:50%}to{height:9%}}
+.hud{position:absolute;top:12%;left:clamp(20px,5vw,64px);right:clamp(20px,5vw,64px);display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:12px;color:var(--dim);z-index:2}
+.hud .rec{display:inline-flex;align-items:center;gap:8px;color:var(--paper)}
+.hud .rec i{width:9px;height:9px;border-radius:50%;background:var(--rec);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero h1{font-family:var(--f-title);font-weight:900;font-size:clamp(34px,7vw,88px);line-height:1.12;position:relative;z-index:1}
+.hero-sub{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.hero-sub img{width:72px;height:auto;border-radius:10px}
+.hero-sub p{color:var(--dim);max-width:30em}
+
+/* reel strip */
+.strip{overflow:hidden;border-block:1px solid var(--line);padding-block:14px;white-space:nowrap}
+.strip div{display:inline-block;animation:roll 28s linear infinite;font-family:var(--f-display);font-variation-settings:"wdth" 125;font-weight:800;font-size:clamp(22px,3.6vw,36px);color:var(--line)}
+.strip span{color:var(--paper);margin-inline:.6em}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* lead chapter */
+.chapter{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.card{background:var(--paper);color:var(--night);padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:14px}
+.card .tc{color:#3D6B2E}
+.card h3{font-family:var(--f-title);font-weight:900;font-size:clamp(44px,7vw,80px);line-height:1}
+.card p{font-size:16px;color:#3F4A43}
+
+/* columns */
+.cols{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.col{background:var(--night);padding:28px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.col h3{font-family:var(--f-title);font-weight:900;font-size:28px}
+.col p{color:var(--dim);font-size:15px}
+
+/* services */
+.svc{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.s{border:1px solid var(--line);padding:24px;display:flex;gap:18px;min-width:0}
+.s .tc{flex:none;padding-top:4px}
+.s h3{font-size:20px;font-weight:700}
+.s p{color:var(--dim);font-size:15px;margin-top:6px}
+
+/* process */
+.proc{margin-top:48px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--paper)}
+.proc div{padding:18px 16px 0 0;min-width:0}
+.proc b{display:block;font-size:18px;margin-top:6px}
+.proc p{color:var(--dim);font-size:14px;margin-top:4px}
+
+/* ask */
+.ask{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.slate{border:2px solid var(--paper);padding:28px;display:flex;flex-direction:column;gap:14px}
+.slate .row2{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.slate .row2 div{padding:10px 0;font-size:14px;color:var(--dim)}
+.slate .row2 b{display:block;color:var(--paper);font-size:16px}
+.slate .big{font-family:var(--f-display);font-weight:800;font-size:clamp(36px,6vw,56px);color:var(--leaf);line-height:1}
+.rows{margin-top:28px;display:grid;gap:10px;max-width:520px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);padding:12px 16px}
+.row span{display:block;font-size:12px;color:var(--dim)}
+.row strong{font-family:var(--f-display);font-size:19px;user-select:all}
+.btn{font:inherit;font-size:14px;font-weight:700;background:var(--leaf);color:var(--night);border:0;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:40px}
+.btn:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+.fine{margin-top:32px;font-size:13px;color:var(--dim);max-width:46em}
+
+.rv{animation:rise linear both}
+@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 80%}}
+@supports not (animation-timeline:view()){.rv{animation:none}}
+@keyframes rise{from{transform:translateY(28px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:760px){
+  .box{aspect-ratio:auto;padding-block:72px}
+  .chapter,.ask,.svc{grid-template-columns:1fr}
+  .cols{grid-template-columns:1fr}
+  .proc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
+}
+</style>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div class="box">
+    <div class="hud"><span class="rec"><i></i>REC</span><span>inliveTV · 街头纪频道</span></div>
+    <h1>记录街头，<br>让故事留下。</h1>
+  </div>
+  <div class="hero-sub">
+    <p>街舞星球的影像线。拍街舞现场，记录街头人物，也为品牌拍商业宣传片。</p>
+    <img src="img/inlive.png" alt="inliveTV 标志">
+  </div>
+</div></section>
+
+<div class="strip" aria-hidden="true"><div>人物<span>·</span>现场<span>·</span>日常<span>·</span>来路<span>·</span>BREAKING<span>·</span>HIPHOP<span>·</span>POPPING<span>·</span>人物<span>·</span>现场<span>·</span>日常<span>·</span>来路<span>·</span>BREAKING<span>·</span>HIPHOP<span>·</span>POPPING<span>·</span></div></div>
+
+<section><div class="wrap chapter">
+  <div>
+    <span class="tc">CH.01 · 00:00:00</span>
+    <h2 class="rv">华人街舞的来路，<br>还没有人好好拍下来。</h2>
+    <p class="lead rv">很多老舞者跳了十几年，没有一段像样的影像。动作从哪来，音乐从哪来，各地的圈子怎么长起来，正在被慢慢忘掉。</p>
+  </div>
+  <div class="card rv">
+    <span class="tc">核心栏目</span>
+    <h3>来路纪</h3>
+    <p>整理动作、音乐与城市社群的来路。每一期注明讲述者和资料出处，让不同的记忆都被保留下来。</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="tc">CH.02 · 其余三个栏目</span>
+  <h2 class="rv">从一个人，到一场相聚。</h2>
+  <div class="cols">
+    <div class="col rv"><span class="tc">人物纪</span><h3>一个具体的人</h3><p>舞者、老师、DJ、MC、组织者。跟拍他的练习、成长与选择。</p></div>
+    <div class="col rv"><span class="tc">现场纪</span><h3>一场被完成的现场</h3><p>比赛、Cypher 围圈和舞者聚会。保留现场的声音和回应。</p></div>
+    <div class="col rv"><span class="tc">日常纪</span><h3>普通的一天</h3><p>工作与练舞之间的生活，一次排练，一次舞团磨合。</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="tc">CH.03 · 为品牌与机构</span>
+  <h2 class="rv">让品牌走进真实的街头。</h2>
+  <p class="lead rv">我们拍的品牌片，用的是真实的人和真实的现场。交付横版主片、竖屏短片和精选片段。</p>
+  <div class="svc">
+    <div class="s rv"><span class="tc">A</span><div><h3>品牌故事片</h3><p>从品牌的起点和理念里，找到能被讲述的故事。</p></div></div>
+    <div class="s rv"><span class="tc">B</span><div><h3>活动宣传片</h3><p>赛事、发布与文化活动的主题、氛围和看点。</p></div></div>
+    <div class="s rv"><span class="tc">C</span><div><h3>舞室形象片</h3><p>空间、教学和练习日常，拍出舞室的气质。</p></div></div>
+    <div class="s rv"><span class="tc">D</span><div><h3>产品场景片</h3><p>服饰与装备进入具体的人物和使用场景。</p></div></div>
+  </div>
+  <div class="proc">
+    <div class="rv"><span class="tc">01</span><b>讲清目的</b><p>拍谁、给谁看、在哪播</p></div>
+    <div class="rv"><span class="tc">02</span><b>找到切口</b><p>脚本、采访提纲、拍摄思路</p></div>
+    <div class="rv"><span class="tc">03</span><b>进入现场</b><p>采访、跟拍、场景拍摄</p></div>
+    <div class="rv"><span class="tc">04</span><b>完整落地</b><p>剪辑、声音、字幕与包装</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap ask">
+  <div>
+    <span class="tc">CH.04 · 请你认领</span>
+    <h2 class="rv">认领一部人物纪，<br>给一位舞者留下影像。</h2>
+    <p class="lead rv">你支持的那一部片子，片尾会永久署上你的名字。成片完成后 7 天内，你会先看到它。</p>
+    <div class="rows">
+      <div class="row"><div><span>电话 · 街舞星球主理人</span><strong id="tel">19068546281</strong></div><button class="btn" type="button" data-copy="tel">复制</button></div>
+      <div class="row"><div><span>微信</span><strong id="wx">gdl52104</strong></div><button class="btn" type="button" data-copy="wx">复制</button></div>
+    </div>
+  </div>
+  <div class="slate rv">
+    <span class="tc">场记板 · 认领单</span>
+    <b class="big">面议</b>
+    <div class="row2"><div>栏目<b>人物纪</b></div><div>片长<b>1–3 分钟</b></div></div>
+    <div class="row2"><div>人物<b>由你推荐或我们选定</b></div><div>致谢<b>片尾永久署名</b></div></div>
+    <div class="row2"><div>交付<b>横版 + 竖屏</b></div><div>反馈<b>完成后 7 天内</b></div></div>
+  </div>
+</div>
+<div class="wrap"><p class="fine">作品集正在整理，第一部样片完成后会放在本页。只做定向邀请，不面向公众募捐，不承诺播放量。</p></div>
+</section>
+</main>
+<script src="js/inlive.js" defer></script>
+</body>
+</html>

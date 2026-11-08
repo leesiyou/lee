@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>街舞星球 HIPHOP PLANET · 路演总览</title>
+<meta name="description" content="给华人街舞的草根现场托底。一个现金流核心，四个增长引擎：街舞定制、赛事小助手、inliveTV 街头纪、街舞加油站。">
+<meta name="theme-color" content="#070B1C">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+/* Layout: one planet at the door, then the system laid out as a map.
+   Deep-space ground, orange as the only accent, Archivo for the numerals.
+   No inline script — the page must stand on CSS alone. */
+:root{
+  --space:#070B1C; --deep:#0E1633; --panel:#121C40; --line:#22305E;
+  --star:#F4F0E8; --dim:#9AA6CC; --orange:#F5A428; --blue:#4D8DF7;
+  --lime:#D3F02E; --leaf:#93C95A;
+  --f-display:"Archivo","Noto Sans SC",system-ui,sans-serif;
+  --f-cn:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--space);color:var(--star);font-family:var(--f-cn);
+  font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--space)}
+.wrap{max-width:1160px;margin:0 auto;
+  padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(58px,9vw,110px);position:relative}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.015em;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--orange);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor;flex:none}
+h2{font-size:clamp(30px,5vw,54px);line-height:1.12;margin-top:16px}
+.lead{font-size:clamp(16px,2vw,19px);color:var(--dim);max-width:36em;margin-top:18px}
+.num{font-family:var(--f-display);font-variation-settings:"wdth" 120;font-weight:850;
+  font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(40px,7vw,86px) clamp(40px,6vw,72px);
+  background:radial-gradient(70% 80% at 72% 40%,#17285F 0%,transparent 68%)}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(38px,7vw,82px);line-height:1.06;margin-top:20px}
+.hero h1 .o{color:var(--orange)}
+.planet{position:relative;aspect-ratio:1;max-width:440px;width:100%;justify-self:center}
+.planet .ring{position:absolute;inset:2%;border:1px solid var(--line);border-radius:50%}
+.planet .ring:nth-child(2){inset:14%;border-style:dashed;opacity:.55}
+.planet img{position:absolute;inset:19%;width:62%;height:62%;object-fit:contain;
+  animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:40px;
+  border-top:1px solid var(--line)}
+.kpis div{padding:20px 16px 4px;border-right:1px solid var(--line)}
+.kpis div:last-child{border-right:0}
+.kpis b{display:block;font-size:clamp(26px,4.4vw,42px);line-height:1;color:var(--star)}
+.kpis span{display:block;margin-top:10px;font-size:12.5px;color:var(--dim);line-height:1.5}
+
+/* ---------- 主入口 ---------- */
+.mainline{display:block;text-decoration:none;background:var(--orange);color:var(--space);
+  border-radius:12px;padding:clamp(26px,4.4vw,44px);margin-top:8px;
+  transition:transform .22s cubic-bezier(.2,.7,.1,1),box-shadow .22s}
+.mainline:hover,.mainline:focus-visible{transform:translateY(-3px);box-shadow:0 16px 46px rgba(245,164,40,.26)}
+.mainline:focus-visible{outline:3px solid var(--star);outline-offset:4px}
+.mainline .tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.72}
+.mainline h3{font-size:clamp(26px,4.6vw,42px);margin-top:12px;line-height:1.14}
+.mainline p{margin-top:12px;font-size:15px;color:#3A260A;max-width:34em}
+.mainline .go{display:inline-flex;align-items:center;gap:9px;margin-top:22px;font-weight:800;font-size:15px}
+.mainline .go i{font-style:normal;transition:transform .22s}
+.mainline:hover .go i{transform:translateX(5px)}
+
+/* ---------- 系统地图 ---------- */
+.map{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:36px}
+.card{display:flex;gap:16px;align-items:flex-start;text-decoration:none;background:var(--panel);
+  border:1px solid var(--line);border-radius:12px;padding:22px 22px;
+  transition:border-color .2s,transform .2s,background .2s}
+.card:hover,.card:focus-visible{border-color:var(--orange);transform:translateY(-2px);background:#16244F}
+.card:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.card .logo{flex:none;width:58px;height:58px;display:grid;place-items:center;
+  background:#0B1430;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card .logo img{width:78%;height:78%;object-fit:contain}
+.card h3{font-size:19px;line-height:1.3}
+.card .k{display:block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--dim);margin-bottom:7px}
+.card p{font-size:13.5px;color:var(--dim);margin-top:7px;line-height:1.6}
+.card .off{color:var(--dim)}
+.card.soon{background:transparent;border-style:dashed;cursor:default}
+.card.soon:hover{transform:none;border-color:var(--line);background:transparent}
+
+/* ---------- 尽调一句话 ---------- */
+.note{margin-top:34px;padding:20px 22px;border-left:3px solid var(--blue);background:#0C1430;
+  border-radius:0 10px 10px 0}
+.note b{color:var(--star)}
+.note p{font-size:14px;color:var(--dim);margin-top:6px}
+
+/* ---------- 支持者折叠层 ---------- */
+.fold{border:1px solid var(--line);border-radius:12px;margin-top:36px;background:#0B1329;overflow:hidden}
+.fold summary{cursor:pointer;list-style:none;padding:20px 22px;display:flex;align-items:center;
+  gap:12px;font-weight:700;font-size:15px;color:var(--dim)}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::after{content:"展开";margin-left:auto;font-family:var(--f-mono);font-size:11px;
+  letter-spacing:.12em;color:var(--orange)}
+.fold[open] summary::after{content:"收起"}
+.fold summary:hover{color:var(--star)}
+.fold summary:focus-visible{outline:2px solid var(--orange);outline-offset:-2px}
+.fold .body{padding:0 22px 24px;border-top:1px solid var(--line);padding-top:20px}
+.fold .body p{font-size:14px;color:var(--dim);margin-top:10px}
+.fold .body a{color:var(--orange);font-weight:700;text-decoration:none}
+.fold .body a:hover{text-decoration:underline}
+
+/* ---------- 联系 ---------- */
+.contact{border-top:1px solid var(--line);background:var(--deep)}
+.rows{display:grid;gap:10px;margin-top:28px;max-width:560px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:15px 18px}
+.row span{font-size:12px;color:var(--dim);font-family:var(--f-mono);letter-spacing:.06em;display:block}
+.row strong{font-size:19px;font-family:var(--f-display);font-variation-settings:"wdth" 112;letter-spacing:.01em}
+.row .btn{flex:none;background:transparent;color:var(--orange);border:1px solid var(--orange);
+  border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;cursor:pointer;
+  font-family:var(--f-cn);transition:background .2s,color .2s}
+.row .btn:hover,.row .btn:focus-visible{background:var(--orange);color:var(--space)}
+.row .btn:focus-visible{outline:2px solid var(--star);outline-offset:2px}
+.fine{margin-top:26px;font-size:11.5px;color:var(--dim);opacity:.72;line-height:1.75;max-width:60em}
+
+/* ---------- 入场 ---------- */
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 78%}
+@keyframes rise{from{transform:translateY(26px);opacity:.25}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:8px}
+  .planet{max-width:280px;order:-1;margin-inline:auto}
+  .map{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr;border-top:0}
+  .kpis div{border-right:0;border-top:1px solid var(--line);display:flex;align-items:baseline;
+    gap:14px;padding:14px 0 0}
+  .kpis b{font-size:30px}
+  .kpis span{margin-top:0}
+}
+</style>
+</head>
+<body>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow">HIPHOP PLANET · 街舞星球</span>
+    <h1>给华人街舞的<br><span class="o">草根现场</span>托底。</h1>
+    <p class="lead">用一门已经跑通的街舞定制生意做现金流，用赛事、影像、课堂和社群，把每年一千万学街舞的人连到一起。</p>
+    <div class="kpis">
+      <div><b class="num">110</b><span>亿元 · 中国街舞产业规模（2019）</span></div>
+      <div><b class="num">1000<span style="font-size:.5em">万+</span></b><span>人次 · 每年学街舞</span></div>
+      <div><b class="num" style="color:var(--orange)">2000</b><span>万元 · 定制业务年销售额</span></div>
+    </div>
+  </div>
+  <div class="planet" aria-hidden="true">
+    <div class="ring"></div><div class="ring"></div>
+    <img src="assets/img/emblem.png" alt="">
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">从这里开始</span>
+  <a class="mainline" href="invest/">
+    <span class="tag">主路演 · 12 分钟读完</span>
+    <h3>中国街舞人群的<br>消费品牌与赛事平台</h3>
+    <p>市场、为什么是现在、五个业务单元、飞轮、壁垒、路线图、尽调清单与本轮融资。</p>
+    <span class="go">打开融资路演 <i>→</i></span>
+  </a>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">系统地图</span>
+  <h2 class="rv">一个现金流核心，四个增长引擎。</h2>
+  <p class="lead rv">每一条线都能单独看，也都连回主线。点开任意一张，都在同一个系统里，随时可以返回这里。</p>
+
+  <div class="map">
+    <a class="card rv" href="battle/">
+      <span class="logo"><img src="assets/img/battle.png" alt=""></span>
+      <span>
+        <span class="k">赛事线 · BATTLE SUPPORT</span>
+        <h3>让舞者找得到比赛</h3>
+        <p>赛讯整理、报名、检录、打分、通知。舞者端小程序 + 主办方后台，界面已设计完成。</p>
+      </span>
+    </a>
+    <a class="card rv" href="inlive/">
+      <span class="logo"><img src="assets/img/inlive.png" alt=""></span>
+      <span>
+        <span class="k">影像线 · INLIVE TV</span>
+        <h3>让努力被看见</h3>
+        <p>来路纪、人物纪、现场纪、日常纪。记录华人街舞的人和现场，也为品牌与舞室拍片。</p>
+      </span>
+    </a>
+    <a class="card rv" href="sps/">
+      <span class="logo"><img src="assets/img/sps.png" alt=""></span>
+      <span>
+        <span class="k">学习线 · 街舞加油站 SPS</span>
+        <h3>让年轻人免费学</h3>
+        <p>一座城、24 位舞者、两次连贯的免费课。首期 3 城 6 场，每场成本 9,350 元摊开核算。</p>
+      </span>
+    </a>
+    <div class="card soon rv">
+      <span class="logo"><img src="assets/img/word_cn.png" alt=""></span>
+      <span>
+        <span class="k">社群线 · 省份 × 舞种</span>
+        <h3>把各地舞者连起来</h3>
+        <p class="off">企业微信社群按“省份 + 舞种”组织，例如“广东 popping 交流群-1”。社群数据整理中。</p>
+      </span>
+    </div>
+  </div>
+
+  <div class="note rv">
+    <b>数据口径</b>
+    <p>本系统只写能拿出凭证的数字。市场规模含公开来源推算，已在各页标注；标“准备中”的尽调资料会在约见前补齐。</p>
+  </div>
+
+  <details class="fold rv">
+    <summary>支持者计划 · 认领一件具体的小事</summary>
+    <div class="body">
+      <p>如果你更想先支持一件看得见的事，而不是谈股权，这里有一份逐项标价的清单：一座城的公益课、一场 Battle 的奖金池、一部人物纪短片、Skip 骑行的一站。</p>
+      <p>每笔钱对应一件事，完成后 7 天内收到照片、视频和简短报告。只做定向邀请，不在公开平台募捐。</p>
+      <p><a href="planet/">打开品牌与支持者计划 →</a></p>
+    </div>
+  </details>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <span class="eyebrow">下一步</span>
+  <h2>约 30 分钟，我们讲清楚。</h2>
+  <p class="lead">业务、数据、资金用途，见面时当面给你看。不用当场决定。</p>
+  <div class="rows">
+    <div class="row"><div><span>电话 · 街舞星球主理人</span><strong id="tel">19068546281</strong></div><button class="btn" type="button" data-copy="tel">复制</button></div>
+    <div class="row"><div><span>微信</span><strong id="wx">gdl52104</strong></div><button class="btn" type="button" data-copy="wx">复制</button></div>
+  </div>
+  <p class="fine">本系统为项目介绍，不构成任何投资要约；路线图为计划，不代表已实现的结果。市场数据来源：普普文化上市路演文件（弗若斯特沙利文）、每日经济新闻、中国体育报、36氪，详见融资路演页脚注。奥运相关信息以官方公布为准。</p>
+</div></section>
+</main>
+
+<script src="js/hub.js" defer></script>
+</body>
+</html>

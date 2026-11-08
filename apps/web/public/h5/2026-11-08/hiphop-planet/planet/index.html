@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>品牌与支持者计划 · 街舞星球 HIPHOP PLANET</title>
+<meta name="description" content="母品牌故事、四条业务线，以及每一件可认领的小事">
+<meta name="theme-color" content="#080C1A">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+.hp-bar{position:relative;z-index:60;background:#080C1A;color:#F2EDE3;font-family:"Noto Sans SC",system-ui,sans-serif;
+  border-bottom:1px solid rgba(255,255,255,.10)}
+.hp-bar .in{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:14px;
+  padding:0 max(14px,env(safe-area-inset-left,0px)) 0 max(14px,env(safe-area-inset-right,0px));
+  height:46px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+.hp-bar a{color:inherit;text-decoration:none}
+.hp-bar .home{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+  padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;white-space:nowrap;
+  transition:background .18s,border-color .18s}
+.hp-bar .home:hover,.hp-bar .home:focus-visible{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.hp-bar .home:focus-visible{outline:2px solid #F5A428;outline-offset:2px}
+.hp-bar .here{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:#7E8AB0;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hp-bar .here b{color:#F5A428;font-weight:500}
+@media(max-width:520px){.hp-bar .here{display:none}}
+.hp-back{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));
+  z-index:55;display:none;align-items:center;gap:7px;background:rgba(8,12,26,.92);color:#F2EDE3;
+  backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);border-radius:999px;
+  padding:10px 15px;font-size:13px;font-weight:700;text-decoration:none;
+  font-family:"Noto Sans SC",system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hp-back.on{display:inline-flex}
+.hp-back:focus-visible{outline:2px solid #F5A428;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="hp-bar"><div class="in"><a class="home" href="../index.html">← 返回总览</a><span class="here">HIPHOP PLANET · <b>HIPHOP PLANET</b></span></div></div>
+<a class="hp-back" id="hpBack" href="../index.html">↑ 总览</a>
+<title>街舞星球 HIPHOP PLANET</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: one planet and its orbit. The emblem sits at the centre of the hero; the four lines are its satellites; the flywheel shows how they feed each other. Single deep-navy look from the brand book, committed. */
+:root{
+  --space:#0B1430; --deep:#111D45; --panel:#16244F; --line:#26366B; --star:#F3EFE6; --dim:#A9B4D6;
+  --orange:#F2A12C; --blue:#4C8BF5;
+  --f-display:"Archivo","Noto Sans SC",system-ui,sans-serif;
+  --f-cn:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--space);color:var(--star);font-family:var(--f-cn);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--space)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(64px,10vw,120px);border-top:1px solid var(--line)}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:900;letter-spacing:-.01em}
+p{margin:0}
+h2{font-size:clamp(32px,5.4vw,60px);line-height:1.12;margin-top:16px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--dim);max-width:34em;margin-top:18px}
+.num{font-family:var(--f-display);font-variation-settings:"wdth" 118;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+a{color:inherit}
+
+/* hero */
+.hero{border-top:0;padding-block:clamp(32px,6vw,72px) clamp(56px,8vw,96px);background:radial-gradient(60% 70% at 70% 45%,#1C2D66 0%,transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center}
+.hero h1{font-size:clamp(42px,7.6vw,96px);line-height:1.06}
+.hero h1 .o{color:var(--orange)}
+.tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-family:var(--f-display);font-variation-settings:"wdth" 110;font-weight:800;font-size:13px;letter-spacing:.06em;padding:6px 12px;border-radius:4px;transform:skewX(-8deg)}
+.tags span:nth-child(1){background:var(--orange);color:var(--space)}
+.tags span:nth-child(2){background:var(--blue);color:var(--space)}
+.tags span:nth-child(3){background:var(--star);color:var(--space)}
+.orbit{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.orbit img{position:absolute;inset:16%;width:68%;height:68%;object-fit:contain;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.ring{position:absolute;inset:2%;border:1.5px dashed color-mix(in srgb,var(--orange) 70%,transparent);border-radius:50%;transform:rotateX(68deg) rotateZ(-18deg);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotateX(68deg) rotateZ(342deg)}}
+.sat{position:absolute;font-family:var(--f-mono);font-size:12px;padding:6px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);white-space:nowrap}
+.sat.a{top:6%;left:4%}.sat.b{top:14%;right:0}.sat.c{bottom:12%;left:0}.sat.d{bottom:4%;right:8%}
+.sat::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-right:6px;vertical-align:1px}
+.sat.b::before,.sat.d::before{background:var(--blue)}
+
+/* why */
+.years{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.yr{border-top:3px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.yr .num{font-size:clamp(48px,7vw,80px);line-height:1}
+.yr:nth-child(1){border-color:var(--orange)}.yr:nth-child(1) .num{color:var(--orange)}
+.yr:nth-child(2){border-color:var(--blue)}.yr:nth-child(2) .num{color:var(--blue)}
+.yr:nth-child(3){border-color:var(--star)}
+.yr p{color:var(--dim)}
+
+/* founder */
+.founder{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.big{font-size:clamp(72px,13vw,160px);line-height:.9;color:var(--orange)}
+.big small{display:block;font-family:var(--f-cn);font-size:clamp(16px,2vw,20px);font-weight:700;color:var(--star);letter-spacing:0;margin-top:14px}
+.facts{margin-top:28px;display:grid;gap:14px}
+.facts div{display:grid;grid-template-columns:96px 1fr;gap:16px;padding-top:14px;border-top:1px solid var(--line)}
+.facts span{font-family:var(--f-mono);font-size:12px;color:var(--dim);padding-top:3px}
+
+/* lines */
+.lines{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ln{background:var(--deep);border:1px solid var(--line);border-radius:6px;padding:28px;display:grid;grid-template-columns:96px 1fr;gap:22px;align-items:start;min-width:0;text-decoration:none;transition:border-color .2s,transform .2s}
+a.ln:hover{border-color:var(--orange);transform:translateY(-2px)}
+a.ln:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.ln .logo{width:96px;height:96px;border-radius:6px;background:var(--space);display:flex;align-items:center;justify-content:center;padding:10px}
+.ln .logo img{max-width:100%;max-height:100%;object-fit:contain}
+.ln .eyebrow{font-size:11px}
+.ln h3{font-size:24px;margin-top:4px}
+.ln p{color:var(--dim);font-size:15px;margin-top:8px}
+.ln .go{display:inline-block;margin-top:14px;font-size:14px;font-weight:700;color:var(--orange)}
+.ln .go.off{color:var(--dim);font-weight:500}
+
+/* flywheel */
+.fly{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.fly svg{width:100%;max-width:460px;height:auto;justify-self:center}
+.fly .arc{animation:dash 3s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-48}}
+.steps{display:grid;gap:14px;counter-reset:n}
+.steps div{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:baseline}
+.steps b.num{font-size:22px;color:var(--orange)}
+.steps p{color:var(--dim)}
+.steps strong{color:var(--star)}
+
+/* claim table */
+.tbl{margin-top:40px;overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+table{width:100%;min-width:640px;border-collapse:collapse;font-size:15px}
+th{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;font-weight:500;color:var(--dim);text-align:left;padding:14px 18px;background:var(--deep)}
+td{padding:16px 18px;border-top:1px solid var(--line);vertical-align:top}
+td.amt{font-family:var(--f-display);font-weight:800;font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hi td{background:color-mix(in srgb,var(--orange) 12%,transparent)}
+tr.hi td.amt{color:var(--orange)}
+td.pend{color:var(--dim);font-family:var(--f-mono);font-size:14px}
+
+/* thanks */
+.thanks{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.merch{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.merch img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#fff}
+.trust{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.trust div{border:1px solid var(--line);border-radius:6px;padding:16px;min-width:0}
+.trust b{display:block;font-size:16px}
+.trust p{color:var(--dim);font-size:14px;margin-top:4px}
+
+/* contact */
+.contact{background:var(--orange);color:var(--space);border-top:0}
+.contact .eyebrow{color:var(--space)}
+.contact h2{font-size:clamp(36px,6.4vw,72px)}
+.rows{margin-top:36px;display:grid;gap:10px;max-width:560px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:color-mix(in srgb,var(--space) 8%,transparent);border:1.5px solid var(--space);border-radius:6px;padding:12px 16px}
+.row span{display:block;font-size:12px;font-weight:500}
+.row strong{font-family:var(--f-display);font-size:20px;user-select:all}
+.btn{font:inherit;font-size:14px;font-weight:700;background:var(--space);color:var(--star);border:0;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:40px}
+.btn:focus-visible{outline:3px solid var(--space);outline-offset:3px}
+.fine{margin-top:32px;font-size:13px;max-width:46em;color:#3A2A0A}
+
+.rv{animation:rise linear both}
+@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 80%}}
+@supports not (animation-timeline:view()){.rv{animation:none}}
+@keyframes rise{from{transform:translateY(28px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:820px){
+  .hero-grid,.founder,.fly,.thanks{grid-template-columns:1fr}
+  .orbit{max-width:360px}
+  .years,.lines{grid-template-columns:1fr}
+  .ln{grid-template-columns:72px 1fr}.ln .logo{width:72px;height:72px}
+  .trust{grid-template-columns:1fr}
+}
+</style>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow">HIPHOP PLANET · 街舞星球</span>
+    <h1 style="margin-top:20px">给华人街舞的<br><span class="o">草根现场</span>托底。</h1>
+    <p class="lead">比赛、影像、课堂、社群。我们为各地认真跳舞的人，把这四件事一件件做实。</p>
+    <div class="tags"><span>BREAKING</span><span>HIPHOP</span><span>POPPING</span></div>
+  </div>
+  <div class="orbit" aria-hidden="true">
+    <div class="ring"></div>
+    <img src="img/emblem.png" alt="">
+    <span class="sat a">赛事线</span><span class="sat b">影像线</span><span class="sat c">学习线</span><span class="sat d">社群线</span>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">为什么是现在</span>
+  <h2 class="rv">聚光灯走了，热爱还在。</h2>
+  <div class="years">
+    <div class="yr rv"><b class="num">2024</b><p>Breaking 第一次登上奥运会，在巴黎被全世界看见。</p></div>
+    <div class="yr rv"><b class="num">2028</b><p>洛杉矶奥运会没有再列入 Breaking，镜头离开了。</p></div>
+    <div class="yr rv"><b class="num" style="font-family:var(--f-cn);font-weight:900">现在</b><p>各地的小比赛和练舞房，还靠一群人自掏腰包撑着。</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap founder">
+  <div>
+    <span class="eyebrow">谁在做这件事</span>
+    <h2 class="rv">懂街舞，也懂生意。</h2>
+    <p class="lead rv">主理人是中国第一个做街舞定制的人。街舞星球的故事，从创始人 Skip 骑车走遍中国、记录各地街舞现场开始。</p>
+    <div class="facts rv">
+      <div><span>街舞定制</span><p>中国第一个做街舞定制，年销售额 2,000 万元，有记录可查。</p></div>
+      <div><span>骑行中国</span><p>Skip 一路骑行，走进各地的比赛、练舞房和街角。</p></div>
+    </div>
+  </div>
+  <p class="num big rv">2,000<span style="font-size:.4em">万</span><small>年销售额 · 有记录可查</small></p>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">一个母品牌，四条线</span>
+  <h2 class="rv">每一条线，都对应一件能认领的事。</h2>
+  <div class="lines">
+    <a class="ln rv" href="../battle/">
+      <span class="logo"><img src="img/battle.png" alt="BATTLE SUPPORT 标志"></span>
+      <span><span class="eyebrow">赛事线 · 赛事中国 × BATTLE SUPPORT</span><h3>让舞者找得到比赛</h3><p>整理各地赛讯，做报名、检录、打分、通知的赛事工具。</p><span class="go">打开路演页 →</span></span>
+    </a>
+    <a class="ln rv" href="../inlive/">
+      <span class="logo"><img src="img/inlive.png" alt="inliveTV 标志"></span>
+      <span><span class="eyebrow">影像线 · inliveTV 街头纪频道</span><h3>让努力被看见</h3><p>记录华人街舞的来路，拍人物、拍现场，也为品牌拍片。</p><span class="go">打开路演页 →</span></span>
+    </a>
+    <a class="ln rv" href="../sps/">
+      <span class="logo"><img src="img/sps.png" alt="街舞加油站 SPS 标志"></span>
+      <span><span class="eyebrow">学习线 · 街舞加油站 SPS</span><h3>让年轻人免费学</h3><p>一座城、24 位舞者、两节连贯的免费课。首期 3 城 6 场。</p><span class="go">打开路演页 →</span></span>
+    </a>
+    <div class="ln rv">
+      <span class="logo"><img src="img/word_cn.png" alt="街舞星球中文字标"></span>
+      <span><span class="eyebrow">社群线 · 省份 × 舞种</span><h3>把各地舞者连起来</h3><p>企业微信社群按“省份 + 舞种”组织，例如“广东 popping 交流群-1”。本地交流、赛事速递、约练 Battle。</p><span class="go off">社群数据整理中</span></span>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap fly">
+  <svg viewBox="0 0 400 400" role="img" aria-label="四条线互相带动：赛讯带来舞者，现场被记录，内容带来关注，课堂和社群把人留下">
+    <circle cx="200" cy="200" r="140" fill="none" stroke="var(--line)" stroke-width="2"></circle>
+    <circle class="arc" cx="200" cy="200" r="140" fill="none" stroke="var(--orange)" stroke-width="2.5" stroke-dasharray="12 12"></circle>
+    <circle cx="200" cy="60" r="44" fill="var(--deep)" stroke="var(--orange)" stroke-width="2"></circle>
+    <circle cx="340" cy="200" r="44" fill="var(--deep)" stroke="var(--blue)" stroke-width="2"></circle>
+    <circle cx="200" cy="340" r="44" fill="var(--deep)" stroke="var(--orange)" stroke-width="2"></circle>
+    <circle cx="60" cy="200" r="44" fill="var(--deep)" stroke="var(--blue)" stroke-width="2"></circle>
+    <text x="200" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="var(--star)" font-family="Noto Sans SC, sans-serif">赛事</text>
+    <text x="340" y="206" text-anchor="middle" font-size="17" font-weight="700" fill="var(--star)" font-family="Noto Sans SC, sans-serif">影像</text>
+    <text x="200" y="346" text-anchor="middle" font-size="17" font-weight="700" fill="var(--star)" font-family="Noto Sans SC, sans-serif">课堂</text>
+    <text x="60" y="206" text-anchor="middle" font-size="17" font-weight="700" fill="var(--star)" font-family="Noto Sans SC, sans-serif">社群</text>
+    <text x="200" y="196" text-anchor="middle" font-size="15" fill="var(--dim)" font-family="IBM Plex Mono, monospace">HIPHOP</text>
+    <text x="200" y="218" text-anchor="middle" font-size="15" fill="var(--dim)" font-family="IBM Plex Mono, monospace">PLANET</text>
+  </svg>
+  <div>
+    <span class="eyebrow">四条线怎么互相带动</span>
+    <h2 class="rv">每做一件事，都在帮下一件事。</h2>
+    <div class="steps" style="margin-top:28px">
+      <div class="rv"><b class="num">1</b><p><strong>赛事</strong>把舞者聚到同一个现场。</p></div>
+      <div class="rv"><b class="num">2</b><p><strong>影像</strong>把现场和人拍下来，让没到场的人也看见。</p></div>
+      <div class="rv"><b class="num">3</b><p><strong>课堂</strong>把被吸引来的年轻人留下，让他们练得更好。</p></div>
+      <div class="rv"><b class="num">4</b><p><strong>社群</strong>把各地的人连起来，再把下一场比赛传出去。</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">请你认领一件小事</span>
+  <h2 class="rv">每一笔钱，都变成一件看得见的事。</h2>
+  <div class="tbl rv"><table>
+    <thead><tr><th>认领项目</th><th>金额</th><th>这笔钱变成什么</th><th>你会收到</th></tr></thead>
+    <tbody>
+      <tr class="hi"><td><b>一座城的公益课（2 场）</b></td><td class="amt">¥18,700</td><td>24 位舞者，两次免费课</td><td>该城署名、课堂短片、成果报告</td></tr>
+      <tr><td><b>半座城（联合支持）</b></td><td class="amt">¥10,000</td><td>与他人共同覆盖一城两场</td><td>联合署名、成果报告</td></tr>
+      <tr><td><b>一场公益课</b></td><td class="amt">¥9,350</td><td>24 位舞者的一次免费课</td><td>现场致谢、照片与短片</td></tr>
+      <tr><td><b>一场 Battle 奖金池</b></td><td class="amt">¥3,000–5,000</td><td>选手奖金或奖品</td><td>以你命名的奖项</td></tr>
+      <tr><td><b>一部人物纪短片</b></td><td class="pend">面议</td><td>记录一位华人舞者的故事</td><td>片尾永久署名</td></tr>
+      <tr><td><b>赛事小助手第一版</b></td><td class="pend">面议</td><td>赛讯页与通知机器人上线</td><td>首批支持者永久致谢</td></tr>
+      <tr><td><b>Skip 骑行一站</b></td><td class="amt">¥1,000 起</td><td>一站的路费与补给</td><td>该站视频致谢</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section><div class="wrap thanks">
+  <div>
+    <span class="eyebrow">给支持者的回馈</span>
+    <h2 class="rv">每一份支持，都有回音。</h2>
+    <p class="lead rv">你会进入“星球守护者”名单，在片尾、现场和年度报告里被致谢。项目完成后 7 天内，你会收到照片、视频和一份简短报告，还有一套街舞星球周边。</p>
+    <div class="trust">
+      <div class="rv"><b>只做定向邀请</b><p>不在公开平台募捐。</p></div>
+      <div class="rv"><b>手续清楚</b><p>个人签赠与确认书并出具收款凭证，企业签合同。</p></div>
+      <div class="rv"><b>不过度承诺</b><p>不承诺捐赠票据、税收优惠或播放量。</p></div>
+      <div class="rv"><b>专款专报</b><p>每笔钱对应一件事，完成后汇报去向。</p></div>
+    </div>
+  </div>
+  <div class="merch rv">
+    <img src="img/tote.jpg" alt="街舞星球帆布袋">
+    <img src="img/tags.jpg" alt="街舞星球吊牌、贴纸与卡片">
+  </div>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <span class="eyebrow">下一步</span>
+  <h2>一起，把下一场做好。</h2>
+  <p class="lead" style="color:#3A2A0A">请我们喝杯咖啡，看看我们拍下的现场。不用当场决定。</p>
+  <div class="rows">
+    <div class="row"><div><span>电话 · 街舞星球主理人</span><strong id="tel">19068546281</strong></div><button class="btn" type="button" data-copy="tel">复制</button></div>
+    <div class="row"><div><span>微信</span><strong id="wx">gdl52104</strong></div><button class="btn" type="button" data-copy="wx">复制</button></div>
+  </div>
+  <p class="fine">奥运相关信息以官方公布为准。城市、老师与日期以正式发布为准。</p>
+</div></section>
+</main>
+<script src="js/planet.js" defer></script>
+</body>
+</html>
