@@ -1,0 +1,3553 @@
+/* vietnamese */
+@font-face {
+  font-family: 'Anton';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/1Ptgg87LROyAm3K8-C8QSw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Anton';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/1Ptgg87LROyAm3K9-C8QSw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Anton';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/1Ptgg87LROyAm3Kz-C8.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/WnznHAc5bAfYB2QRah7pcpNvOx-pjRV6eIipYSxP.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/WnznHAc5bAfYB2QRah7pcpNvOx-pjRV6eIGpYSxP.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/WnznHAc5bAfYB2QRah7pcpNvOx-pjRV6eIupYSxP.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/WnznHAc5bAfYB2QRah7pcpNvOx-pjRV6eIWpYQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+@font-face {
+  font-family: "TNG Lettering";
+  src: url("assets/lettering.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+}
+
+:root {
+  /* === 美式复古核心三原色 (#配色灵感 美式复古) === */
+  --navy: #1C223A;
+  --navy-deep: #121627;
+  --navy-card: #242B47;
+  --navy-elevated: #2D3556;
+
+  --cream: #E5D4B6;
+  --cream-bright: #F2E5CE;
+  --cream-soft: #EFE0C6;
+  --cream-muted: #B8A78B;
+  --cream-ink: #2A3048;
+
+  --vermilion: #F44E1C;
+  --vermilion-bright: #FF6436;
+  --vermilion-deep: #C9380D;
+  --vermilion-glow: rgba(244, 78, 28, 0.42);
+
+  --rule-dark: rgba(229, 212, 182, 0.24);
+  --rule-dark-strong: rgba(229, 212, 182, 0.48);
+  --rule-light: rgba(28, 34, 58, 0.2);
+  --rule-light-strong: rgba(28, 34, 58, 0.45);
+
+  --radius-bento: clamp(20px, 2.4vw, 34px);
+  --radius-card: clamp(14px, 1.5vw, 22px);
+  --radius-pill: 999px;
+
+  --edge: clamp(20px, 5.2vw, 88px);
+  --top: max(16px, env(safe-area-inset-top, 0px));
+
+  --bass: 0;
+  --vel: 0;
+  --read: 0;
+
+  color-scheme: dark light;
+  scroll-behavior: smooth;
+  background: var(--navy-deep);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background: var(--navy);
+  color: var(--cream);
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+/* 全局美式复古纸张噪点肌理层 */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  pointer-events: none;
+  opacity: 0.048;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+img, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--vermilion);
+  outline-offset: 4px;
+}
+
+h1, h2, h3, h4, p, figure, ul, ol, dl, dd {
+  margin: 0;
+}
+
+.font-display {
+  font-family: "Anton", "Bebas Neue", "TNG Lettering", "Impact", "Arial Black", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.font-script {
+  font-family: "Caveat", "Permanent Marker", "Bradley Hand", "Snell Roundhand", cursive;
+}
+
+.inset {
+  width: 100%;
+  max-width: 1520px;
+  margin-inline: auto;
+  padding-inline: var(--edge);
+}
+
+/* === 开场黑胶落针切屏序幕 === */
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9995;
+  pointer-events: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+.curtain-panel {
+  background: var(--navy-deep);
+  position: relative;
+  transition: transform 0.88s cubic-bezier(0.76, 0, 0.18, 1);
+  border-inline: 2px solid var(--vermilion);
+}
+
+.curtain-panel--left {
+  transform-origin: left center;
+}
+
+.curtain-panel--right {
+  transform-origin: right center;
+}
+
+.curtain-badge {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  transition: opacity 0.38s ease, transform 0.55s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+.curtain-badge-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 32px;
+  background: var(--vermilion);
+  color: var(--navy);
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  transform: rotate(-3deg);
+}
+
+.curtain-badge-inner b {
+  font: italic 900 clamp(32px, 5vw, 56px)/0.95 "TNG Lettering", Impact, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.curtain-badge-inner span {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+}
+
+html.is-ready .curtain {
+  visibility: hidden;
+  transition: visibility 0s 0.92s;
+}
+
+html.is-ready .curtain-panel--left {
+  transform: translateX(-122%) skewX(-6deg);
+}
+
+html.is-ready .curtain-panel--right {
+  transform: translateX(122%) skewX(-6deg);
+}
+
+html.is-ready .curtain-badge {
+  opacity: 0;
+  transform: scale(1.22);
+}
+
+/* === 桌面端美式复古准星跟随光标 === */
+.retro-cursor {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .retro-cursor {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 34px;
+    height: 34px;
+    margin-left: -17px;
+    margin-top: -17px;
+    border: 1.5px solid var(--vermilion);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9992;
+    transform: translate3d(var(--cx, -100px), var(--cy, -100px), 0) scale(var(--cs, 1));
+    transition: width 0.22s ease, height 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, margin 0.22s ease;
+    mix-blend-mode: exclusion;
+  }
+  .retro-cursor::after {
+    content: "";
+    position: absolute;
+    inset: 50%;
+    width: 5px;
+    height: 5px;
+    margin: -2.5px 0 0 -2.5px;
+    border-radius: 50%;
+    background: var(--cream);
+  }
+  .retro-cursor.is-hover {
+    width: 62px;
+    height: 62px;
+    margin-left: -31px;
+    margin-top: -31px;
+    background: rgba(244, 78, 28, 0.26);
+    border-color: var(--cream);
+  }
+}
+
+/* === 顶部阅读进度光轨 === */
+.progress-rail {
+  position: fixed;
+  z-index: 95;
+  inset: 0 0 auto;
+  height: 4px;
+  background: rgba(229, 212, 182, 0.12);
+  pointer-events: none;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--vermilion), var(--cream), var(--vermilion));
+  transform: scaleX(var(--read, 0));
+  transform-origin: left center;
+  box-shadow: 0 0 14px var(--vermilion-glow);
+}
+
+/* === 顶部悬浮黑胶调音导航栏 === */
+.masthead {
+  position: fixed;
+  z-index: 90;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: calc(var(--top) + 4px) var(--edge) 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  pointer-events: none;
+  transition: transform 0.3s ease;
+}
+
+.masthead-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 6px 16px 6px 12px;
+  background: rgba(18, 22, 39, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--rule-dark-strong);
+  border-radius: var(--radius-pill);
+  color: var(--cream);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+}
+
+.masthead-pill:hover {
+  border-color: var(--vermilion);
+  transform: translateY(-1px);
+}
+
+.lockup img {
+  width: 44px;
+  height: auto;
+}
+
+.lockup-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.lockup-text b {
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+}
+
+.lockup-text small {
+  font-size: 10px;
+  color: var(--vermilion-bright);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.chapter-nav {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  background: rgba(18, 22, 39, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--rule-dark);
+  border-radius: var(--radius-pill);
+}
+
+.chapter-nav a {
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  color: var(--cream);
+  opacity: 0.78;
+  transition: all 0.22s ease;
+}
+
+.chapter-nav a:hover,
+.chapter-nav a.is-active {
+  opacity: 1;
+  background: var(--vermilion);
+  color: var(--navy-deep);
+}
+
+.audio-switch {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 5px 16px 5px 8px;
+  background: rgba(18, 22, 39, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid var(--rule-dark-strong);
+  border-radius: var(--radius-pill);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.25s ease;
+}
+
+.audio-switch:hover,
+[data-beat="on"] .audio-switch {
+  border-color: var(--vermilion);
+  background: rgba(28, 34, 58, 0.95);
+  box-shadow: 0 0 24px var(--vermilion-glow);
+}
+
+.vinyl-disc {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--navy) 0 16%, var(--vermilion) 17% 42%, #111422 43% 100%);
+  border: 1px solid rgba(229, 212, 182, 0.35);
+  position: relative;
+  flex: none;
+  transform: scale(calc(1 + var(--bass, 0) * 0.14));
+}
+
+.vinyl-disc::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  border: 1px dashed rgba(229, 212, 182, 0.32);
+}
+
+[data-beat="on"] .vinyl-disc {
+  animation: spin-vinyl 2.6s linear infinite;
+}
+
+@keyframes spin-vinyl {
+  to { transform: rotate(360deg) scale(calc(1 + var(--bass, 0) * 0.14)); }
+}
+
+.equalizer {
+  display: flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 16px;
+  color: var(--vermilion);
+}
+
+.equalizer i {
+  display: block;
+  width: 2.5px;
+  height: 14px;
+  background: currentColor;
+  border-radius: 2px;
+  transform-origin: bottom;
+  transform: scaleY(0.32);
+  transition: transform 0.08s linear;
+}
+
+.equalizer i:nth-child(2) { transform: scaleY(0.68); }
+.equalizer i:nth-child(3) { transform: scaleY(0.45); }
+.equalizer i:nth-child(4) { transform: scaleY(0.85); }
+.equalizer i:nth-child(5) { transform: scaleY(0.5); }
+
+[data-beat="on"] .equalizer i {
+  animation: eq-bounce 0.56s ease-in-out infinite alternate;
+}
+[data-beat="on"] .equalizer i:nth-child(2) { animation-delay: -0.18s; }
+[data-beat="on"] .equalizer i:nth-child(3) { animation-delay: -0.34s; }
+[data-beat="on"] .equalizer i:nth-child(4) { animation-delay: -0.09s; }
+[data-beat="on"] .equalizer i:nth-child(5) { animation-delay: -0.27s; }
+
+@keyframes eq-bounce {
+  from { transform: scaleY(0.24); }
+  to { transform: scaleY(1.08); }
+}
+
+.on-paper .masthead-pill,
+.on-paper .chapter-nav,
+.on-paper .audio-switch {
+  background: rgba(28, 34, 58, 0.92);
+  color: var(--cream);
+}
+
+/* === 通用复古排版组件 === */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(244, 78, 28, 0.14);
+  border: 1px solid rgba(244, 78, 28, 0.48);
+  color: var(--cream);
+}
+
+.eyebrow i {
+  width: 8px;
+  height: 8px;
+  background: var(--vermilion);
+  display: inline-block;
+  transform: rotate(45deg);
+}
+
+.paper .eyebrow {
+  background: var(--navy);
+  color: var(--cream);
+  border-color: var(--navy);
+}
+
+/* 参考图同款章节编号标尺 */
+.retro-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid currentColor;
+  margin-bottom: clamp(32px, 4.5vw, 64px);
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.retro-header-bar .dot-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.retro-header-bar .dot-pair span::before {
+  content: "● ";
+  color: var(--vermilion);
+}
+
+.retro-copyright {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 2.5px solid currentColor;
+  border-radius: 50%;
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 1;
+}
+
+/* 巨型美式复古引号衬底标题（1:1 致敬参考色卡中的巨型橙色引号 ""） */
+.quote-headline-wrap {
+  position: relative;
+  isolation: isolate;
+}
+
+.giant-quote-mark {
+  position: absolute;
+  z-index: -1;
+  right: clamp(-10px, 2vw, 40px);
+  top: -0.18em;
+  font: 900 clamp(140px, 22vw, 340px)/0.75 "Anton", "Impact", "Arial Black", sans-serif;
+  color: var(--vermilion);
+  user-select: none;
+  pointer-events: none;
+  opacity: 0.94;
+  transform: translate3d(0, calc(var(--drift, 0px) * -0.4), 0);
+}
+
+.paper .giant-quote-mark {
+  opacity: 0.9;
+}
+
+.display-h2 {
+  font-size: clamp(46px, 7.6vw, 132px);
+  font-weight: 950;
+  line-height: 0.97;
+  letter-spacing: -0.06em;
+}
+
+.display-h2 em,
+h1 em {
+  font-style: normal;
+  color: var(--vermilion);
+}
+
+/* 手写红橙签名字装饰（致敬参考图 "jiao" 笔触） */
+.script-signature {
+  display: block;
+  color: var(--vermilion);
+  font-family: "Caveat", "Permanent Marker", "Snell Roundhand", "Bradley Hand", cursive;
+  font-size: clamp(32px, 4.6vw, 72px);
+  font-weight: 700;
+  line-height: 0.9;
+  transform: rotate(-6deg);
+  transform-origin: left center;
+  pointer-events: none;
+  text-shadow: 0 4px 18px rgba(244, 78, 28, 0.28);
+}
+
+/* 波点网屏装饰背景 */
+.halftone-patch {
+  background-image: radial-gradient(var(--vermilion) 1.6px, transparent 1.6px);
+  background-size: 12px 12px;
+}
+
+/* 按钮组件 */
+.btn-vermilion,
+.btn-cream {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 0 26px;
+  border-radius: var(--radius-pill);
+  font-size: 15px;
+  font-weight: 850;
+  letter-spacing: 0.04em;
+  border: 2px solid transparent;
+  transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.2, 1), box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.btn-vermilion {
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  box-shadow: 0 12px 32px rgba(244, 78, 28, 0.38);
+}
+
+.btn-vermilion:hover {
+  background: var(--cream-bright);
+  color: var(--navy-deep);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 38px rgba(229, 212, 182, 0.32);
+}
+
+.btn-cream {
+  background: rgba(229, 212, 182, 0.12);
+  color: var(--cream);
+  border-color: var(--cream);
+  backdrop-filter: blur(8px);
+}
+
+.btn-cream:hover {
+  background: var(--cream);
+  color: var(--navy-deep);
+  transform: translateY(-3px);
+}
+
+/* =========================================================
+   SECTION 1: HERO 首屏 — 五层 3D 海报三明治景深与黑胶光环
+   ========================================================= */
+.hero {
+  position: relative;
+  background: var(--navy-deep);
+}
+
+.motion .hero {
+  min-height: 158svh;
+}
+
+.hero-pin {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.motion .hero-pin {
+  position: sticky;
+  top: 0;
+}
+
+.hero-shot {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.hero-shot .cover-original {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 58% 50%;
+  filter: saturate(0.92) contrast(1.08);
+  transform: scale(calc(1.04 + var(--p, 0) * 0.14));
+}
+
+#cover-composite,
+.fx-layer,
+#lesson-exposure {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#cover-composite {
+  visibility: hidden;
+}
+
+.is-composited #cover-composite {
+  visibility: visible;
+}
+
+.is-composited .cover-original {
+  visibility: hidden;
+}
+
+/* 首屏遮罩：左侧藏青杂志留白保证极致对比，右侧通透突出舞者 */
+.hero-shot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(95deg, #121627f5 0%, #1c223adb 32%, #1c223a48 62%, rgba(18, 22, 39, 0.25) 100%),
+    linear-gradient(0deg, #121627 0%, rgba(28, 34, 58, 0.58) 18%, transparent 52%, rgba(18, 22, 39, 0.68) 100%),
+    radial-gradient(circle at 74% 38%, rgba(244, 78, 28, calc(0.18 + var(--bass, 0) * 0.25)) 0%, transparent 52%);
+}
+
+#cover-particles {
+  z-index: 2;
+  mix-blend-mode: screen;
+}
+
+/* 首屏旋转复古圆章 */
+.hero-rotating-seal {
+  position: absolute;
+  z-index: 2;
+  right: clamp(24px, 6vw, 110px);
+  top: clamp(86px, 14vh, 148px);
+  width: clamp(104px, 10.5vw, 154px);
+  height: clamp(104px, 10.5vw, 154px);
+  pointer-events: none;
+  opacity: 0.92;
+  transform: scale(calc(1 + var(--bass, 0) * 0.1));
+}
+
+.hero-rotating-seal svg {
+  width: 100%;
+  height: 100%;
+  animation: slow-spin 18s linear infinite;
+}
+
+@keyframes slow-spin {
+  to { transform: rotate(360deg); }
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 3;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-top: 90px;
+  padding-bottom: clamp(78px, 12.5svh, 138px);
+}
+
+.hero-poster-stack {
+  max-width: 780px;
+  position: relative;
+  transform: translate3d(0, calc(var(--p, 0) * -7vh), 0);
+  opacity: calc(1 - var(--p, 0) * 0.42);
+}
+
+section[id],
+#matcher {
+  scroll-margin-top: 86px;
+}
+
+.hero-script-tag {
+  margin: 12px 0 -4px 4px;
+  color: var(--vermilion);
+}
+
+.hero-poster-quote {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-quote-glyph {
+  position: absolute;
+  right: -0.36em;
+  top: -0.06em;
+  z-index: -1;
+  font: 900 clamp(130px, 19vw, 290px)/0.76 "Anton", "Impact", sans-serif;
+  color: var(--vermilion);
+  letter-spacing: -0.05em;
+  pointer-events: none;
+  user-select: none;
+  transform: translate3d(calc(var(--p, 0) * 28px), calc(var(--bass, 0) * -8px), 0);
+}
+
+.hero-title-h1 {
+  font-size: clamp(68px, 10.4vw, 172px);
+  font-weight: 950;
+  line-height: 0.94;
+  letter-spacing: -0.075em;
+  color: var(--cream);
+  margin: 12px 0 14px -0.04em;
+  text-shadow: 0 12px 38px rgba(10, 13, 25, 0.55);
+}
+
+.hero-title-h1 > span {
+  display: block;
+  overflow: hidden;
+  padding: 0.03em 0.12em 0.06em 0;
+}
+
+.hero-title-h1 > span > b {
+  display: block;
+  font: inherit;
+  animation: hero-slam 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 0.32s;
+}
+
+.hero-title-h1 > span:nth-child(2) > b {
+  animation-delay: 0.44s;
+}
+
+@keyframes hero-slam {
+  from {
+    transform: translateY(112%) skewY(6deg);
+  }
+  to {
+    transform: none;
+  }
+}
+
+.hero-sub-en {
+  font: 900 clamp(14px, 1.45vw, 21px)/1.2 "Anton", "TNG Lettering", Impact, sans-serif;
+  letter-spacing: 0.14em;
+  color: var(--cream);
+  opacity: 0.92;
+  margin-bottom: 14px;
+}
+
+.hero-lead {
+  max-width: 31em;
+  font-size: clamp(15px, 1.3vw, 19px);
+  color: var(--cream-bright);
+  font-weight: 560;
+  margin-bottom: 26px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.hero-footer {
+  position: absolute;
+  inset: auto var(--edge) max(14px, env(safe-area-inset-bottom, 0px));
+  z-index: 4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 12px;
+  border-top: 1.5px solid var(--rule-dark-strong);
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  color: var(--cream);
+}
+
+.hero-footer-badges {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.hero-footer-badges span i {
+  color: var(--vermilion);
+  font-style: normal;
+  margin-right: 4px;
+}
+
+.scroll-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 850;
+  color: var(--cream);
+}
+
+.scroll-cue b {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  animation: bob 1.5s ease-in-out infinite;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
+/* =========================================================
+   随滚动速度加速倾斜的双层美式撞色跑马灯
+   ========================================================= */
+.marquee-band {
+  position: relative;
+  z-index: 5;
+  overflow: hidden;
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  border-block: 2.5px solid var(--navy-deep);
+  padding-block: 13px;
+  user-select: none;
+}
+
+.marquee-band--cream {
+  background: var(--cream);
+  color: var(--navy);
+  border-block-color: var(--navy);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 32px;
+  font: italic 900 clamp(20px, 2.5vw, 34px)/1 "TNG Lettering", "Anton", Impact, sans-serif;
+  letter-spacing: 0.04em;
+  will-change: transform;
+  animation: marquee-scroll 26s linear infinite;
+  transform: skewX(calc(var(--vel, 0) * -10deg));
+}
+
+.marquee-band--reverse .marquee-track {
+  animation-direction: reverse;
+}
+
+.marquee-track span {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  white-space: nowrap;
+}
+
+.marquee-track i {
+  font-style: normal;
+  font-size: 0.78em;
+}
+
+@keyframes marquee-scroll {
+  from { transform: translate3d(0, 0, 0) skewX(calc(var(--vel, 0) * -8deg)); }
+  to { transform: translate3d(-50%, 0, 0) skewX(calc(var(--vel, 0) * -8deg)); }
+}
+
+/* =========================================================
+   SECTION 2: 美式复古 BENTO 实力宣言墙（1:1 复刻参考图撞色圆角美学）
+   ========================================================= */
+.manifesto {
+  background: var(--navy-deep);
+  padding-block: clamp(64px, 7.5vw, 128px);
+}
+
+.bento-poster-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.95fr;
+  gap: clamp(16px, 2vw, 26px);
+}
+
+.bento-card {
+  border-radius: var(--radius-bento);
+  padding: clamp(26px, 3.6vw, 52px);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 0.38s cubic-bezier(0.2, 0.85, 0.2, 1), box-shadow 0.38s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-5px);
+}
+
+.bento-card--navy {
+  grid-column: 1 / -1;
+  background: var(--navy);
+  border: 1.5px solid var(--rule-dark-strong);
+  padding: clamp(24px, 3vw, 42px);
+  display: grid;
+  grid-template-columns: 1.22fr 0.98fr;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+}
+
+.bento-card--navy .display-h2 {
+  font-size: clamp(40px, 5vw, 76px);
+  line-height: 1.03;
+}
+
+.bento-card--navy .giant-quote-mark {
+  top: 0.52em;
+  right: 0.04em;
+  font-size: clamp(110px, 14vw, 210px);
+}
+
+.bento-card--cream {
+  background: var(--cream);
+  color: var(--navy);
+  padding: clamp(22px, 2.8vw, 38px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 256px;
+}
+
+.bento-card--vermilion {
+  background: var(--vermilion);
+  color: var(--navy);
+  padding: clamp(22px, 2.8vw, 38px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 256px;
+}
+
+.bento-top-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.bento-brand-mark {
+  font-weight: 950;
+  font-size: clamp(20px, 2.1vw, 30px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.bento-star-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.bento-star-label svg {
+  width: 28px;
+  height: 28px;
+  flex: none;
+}
+
+.bento-giant-num {
+  font: 900 clamp(84px, 11vw, 168px)/0.84 "Anton", "TNG Lettering", Impact, sans-serif;
+  letter-spacing: -0.04em;
+  color: var(--navy);
+}
+
+.bento-metrics-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.metric-tile {
+  background: rgba(18, 22, 39, 0.66);
+  border: 1px solid var(--rule-dark);
+  border-radius: var(--radius-card);
+  padding: 20px 22px;
+}
+
+.metric-tile b {
+  display: block;
+  font: italic 900 clamp(34px, 4.2vw, 58px)/0.95 "TNG Lettering", "Anton", Impact, sans-serif;
+  color: var(--vermilion);
+  margin-bottom: 6px;
+}
+
+.metric-tile span {
+  display: block;
+  font-size: 14px;
+  font-weight: 780;
+  color: var(--cream);
+}
+
+.metric-tile small {
+  display: block;
+  font-size: 12px;
+  color: var(--cream-muted);
+  margin-top: 3px;
+}
+
+.cream-arrow-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.hand-arrow-svg {
+  width: 112px;
+  height: auto;
+  color: var(--navy);
+  flex: none;
+}
+
+.bento-cream-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  font-weight: 850;
+  font-size: clamp(16px, 1.5vw, 22px);
+  letter-spacing: -0.02em;
+}
+
+.bento-cream-list li i {
+  color: var(--vermilion);
+  font-style: normal;
+  font-family: "TNG Lettering", Impact, sans-serif;
+  margin-right: 6px;
+}
+
+/* =========================================================
+   SECTION 3: ORIGIN 起源 — 3D 郑州二七纪念塔 × 黑胶唱盘可交互场景
+   ========================================================= */
+.origin {
+  background: var(--navy);
+  position: relative;
+}
+
+.motion .origin {
+  min-height: 178svh;
+}
+
+.city-pin {
+  position: relative;
+  min-height: 680px;
+  height: 100svh;
+  max-height: 1080px;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.motion .city-pin {
+  position: sticky;
+  top: 0;
+}
+
+.city-scene {
+  --city-accent: var(--vermilion);
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 68% 38%, #473d58, #161a2e 68%);
+}
+
+.city-scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #1c223ae8 0%, #1c223a94 34%, transparent 65%),
+    linear-gradient(0deg, var(--navy) 0%, transparent 26%);
+  pointer-events: none;
+}
+
+#opening-city {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  cursor: grab;
+}
+
+#opening-city:active {
+  cursor: grabbing;
+}
+
+#city-particles {
+  z-index: 1;
+  mix-blend-mode: screen;
+}
+
+.city-grid {
+  position: absolute;
+  inset: auto 4% 0 36%;
+  height: 28%;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg, rgba(244, 78, 28, 0.24) 0 1px, transparent 1px 54px),
+    repeating-linear-gradient(0deg, rgba(229, 212, 182, 0.22) 0 1px, transparent 1px 40px);
+  transform: perspective(540px) rotateX(58deg) scale(1.15);
+  transform-origin: bottom;
+  opacity: calc(0.18 + var(--p, 0) * 0.22);
+}
+
+.origin-year {
+  position: absolute;
+  left: 5%;
+  top: 9%;
+  pointer-events: none;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(244, 78, 28, 0.46);
+  font: italic 900 clamp(150px, 21vw, 390px)/0.85 "TNG Lettering", Impact, sans-serif;
+  letter-spacing: -0.04em;
+  transform: translate3d(calc(-4vw * var(--p, 0)), calc(var(--p, 0) * -4vh), 0);
+}
+
+.origin-copy {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding-bottom: clamp(44px, 9svh, 96px);
+  gap: 22px;
+  pointer-events: none;
+}
+
+.origin-copy > * {
+  pointer-events: auto;
+}
+
+.origin-copy h2 {
+  font-size: clamp(54px, 6.8vw, 118px);
+  font-weight: 950;
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+  margin-top: 14px;
+}
+
+.origin-copy > p {
+  max-width: 430px;
+  font-size: clamp(15px, 1.3vw, 18px);
+  color: var(--cream-bright);
+}
+
+.origin-milestones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 580px;
+}
+
+.milestone-chip {
+  background: rgba(18, 22, 39, 0.82);
+  border: 1px solid var(--rule-dark-strong);
+  backdrop-filter: blur(8px);
+  padding: 9px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.milestone-chip b {
+  color: var(--vermilion-bright);
+  display: block;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.landmark-pill {
+  position: absolute;
+  z-index: 3;
+  right: var(--edge);
+  bottom: clamp(24px, 6svh, 58px);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  background: rgba(18, 22, 39, 0.84);
+  border: 1px solid rgba(244, 78, 28, 0.55);
+  font-size: 12px;
+  font-weight: 780;
+  color: var(--cream);
+  backdrop-filter: blur(8px);
+}
+
+.landmark-pill i {
+  width: 8px;
+  height: 8px;
+  background: var(--vermilion);
+  transform: rotate(45deg);
+}
+
+.landmark-pill em {
+  font-style: normal;
+  color: var(--vermilion-bright);
+  margin-left: 4px;
+}
+
+/* =========================================================
+   SECTION 4: 新增重磅板块 — 五大街舞舞种复古黑胶图鉴 & 实时鼓机试听
+   ========================================================= */
+.paper {
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.styles-section {
+  padding-block: clamp(80px, 9vw, 152px);
+  background: var(--cream);
+  color: var(--navy);
+  position: relative;
+}
+
+.section-lead-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: clamp(24px, 4vw, 60px);
+  align-items: end;
+  margin-bottom: clamp(36px, 5vw, 72px);
+}
+
+.section-lead-grid p {
+  font-size: clamp(16px, 1.45vw, 21px);
+  color: var(--cream-ink);
+  font-weight: 560;
+  max-width: 28em;
+}
+
+.styles-deck {
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
+  gap: clamp(20px, 3vw, 44px);
+  align-items: stretch;
+}
+
+.style-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.style-tab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px 22px;
+  border-radius: var(--radius-card);
+  background: var(--cream-bright);
+  border: 2px solid rgba(28, 34, 58, 0.16);
+  text-align: left;
+  color: var(--navy);
+  transition: all 0.25s cubic-bezier(0.2, 0.85, 0.2, 1);
+}
+
+.style-tab:hover {
+  border-color: var(--navy);
+  transform: translateX(4px);
+}
+
+.style-tab.is-active {
+  background: var(--navy);
+  color: var(--cream);
+  border-color: var(--navy);
+  box-shadow: 0 14px 34px rgba(28, 34, 58, 0.22);
+  transform: translateX(8px);
+}
+
+.style-tab-left {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.style-tab-num {
+  font: italic 900 24px/1 "TNG Lettering", Impact, sans-serif;
+  color: var(--vermilion);
+}
+
+.style-tab-name b {
+  display: block;
+  font-size: clamp(18px, 1.7vw, 24px);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.style-tab-name small {
+  font-size: 12px;
+  opacity: 0.76;
+  font-weight: 700;
+}
+
+.style-tab-tag {
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(244, 78, 28, 0.15);
+  color: var(--vermilion-deep);
+  white-space: nowrap;
+}
+
+.style-tab.is-active .style-tab-tag {
+  background: var(--vermilion);
+  color: var(--navy-deep);
+}
+
+.style-stage-card {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: var(--radius-bento);
+  padding: clamp(26px, 3.6vw, 48px);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 24px 56px rgba(28, 34, 58, 0.22);
+}
+
+.style-stage-watermark {
+  position: absolute;
+  right: -12px;
+  top: -18px;
+  font: italic 900 clamp(90px, 12vw, 175px)/0.85 "TNG Lettering", "Anton", Impact, sans-serif;
+  color: rgba(244, 78, 28, 0.14);
+  pointer-events: none;
+  user-select: none;
+}
+
+.style-stage-head {
+  position: relative;
+  z-index: 1;
+}
+
+.style-stage-head .badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.style-chip {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--vermilion);
+  color: var(--navy-deep);
+}
+
+.style-chip--outline {
+  background: transparent;
+  color: var(--cream);
+  border: 1px solid var(--rule-dark-strong);
+}
+
+.style-stage-head h3 {
+  font-size: clamp(32px, 4vw, 56px);
+  font-weight: 950;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  margin-bottom: 12px;
+}
+
+.style-stage-head p {
+  font-size: clamp(15px, 1.3vw, 18px);
+  color: var(--cream-bright);
+  max-width: 34em;
+}
+
+.style-stats {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  padding-block: 18px;
+  border-block: 1px solid var(--rule-dark);
+}
+
+.stat-meter {
+  display: grid;
+  gap: 6px;
+}
+
+.stat-meter-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.stat-meter-bar {
+  height: 8px;
+  background: rgba(229, 212, 182, 0.14);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.stat-meter-bar i {
+  display: block;
+  height: 100%;
+  width: var(--val, 85%);
+  background: linear-gradient(90deg, var(--vermilion), var(--cream));
+  border-radius: var(--radius-pill);
+  transition: width 0.45s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+.style-beat-bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.step-sequencer {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.step-sequencer i {
+  width: 12px;
+  height: 22px;
+  border-radius: 4px;
+  background: rgba(229, 212, 182, 0.16);
+  transition: transform 0.1s ease, background 0.1s ease;
+}
+
+.step-sequencer i.is-hit {
+  background: var(--vermilion);
+  transform: scaleY(1.32);
+  box-shadow: 0 0 12px var(--vermilion);
+}
+
+.styles-footnote {
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--cream-ink);
+  opacity: 0.85;
+  font-weight: 600;
+}
+
+/* =========================================================
+   SECTION 5: 第一堂课 × 60分钟课堂时间轴 × 88.5 BPM 节拍实验室
+   ========================================================= */
+.lesson {
+  padding-block: clamp(80px, 9.2vw, 160px);
+  background: var(--cream-soft);
+  color: var(--navy);
+}
+
+/* 60分钟课堂全景时间轴 */
+.class-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: clamp(42px, 6vw, 84px);
+}
+
+.timeline-card {
+  background: var(--cream-bright);
+  border: 2px solid var(--navy);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  position: relative;
+  box-shadow: 5px 5px 0 var(--navy);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.timeline-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 var(--vermilion);
+}
+
+.timeline-time {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+
+.timeline-card h3 {
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin-bottom: 6px;
+}
+
+.timeline-card p {
+  font-size: 14px;
+  color: var(--cream-ink);
+  line-height: 1.55;
+}
+
+.lesson-sequence {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
+  align-items: start;
+  gap: clamp(28px, 6vw, 96px);
+}
+
+.lesson-portrait {
+  min-width: 0;
+}
+
+.motion .lesson-portrait {
+  position: sticky;
+  top: max(84px, 12svh);
+}
+
+.lesson-mask {
+  width: 100%;
+  aspect-ratio: 1.24;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--navy);
+  border-radius: var(--radius-card);
+  border: 3px solid var(--navy);
+  box-shadow: 10px 10px 0 var(--vermilion);
+}
+
+.lesson-mask img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 53% 50%;
+  opacity: 0;
+  transform: scale(1.09) translateX(3%);
+  clip-path: inset(0 0 0 12%);
+  transition: opacity 0.47s, transform 0.64s cubic-bezier(0.21, 0.73, 0.18, 1), clip-path 0.52s cubic-bezier(0.21, 0.73, 0.18, 1);
+}
+
+.lesson-mask img:nth-child(2) { object-position: 61% 54%; }
+.lesson-mask img:nth-child(3) { object-position: 57% 56%; }
+
+.lesson-sequence[data-lesson="0"] img:nth-child(1),
+.lesson-sequence[data-lesson="1"] img:nth-child(2),
+.lesson-sequence[data-lesson="2"] img:nth-child(3) {
+  opacity: 1;
+  clip-path: inset(0);
+  transform: scale(calc(1.025 + var(--lesson-progress, 0) * 0.06));
+}
+
+#lesson-exposure {
+  visibility: hidden;
+}
+
+#lesson-exposure.is-exposing {
+  visibility: visible;
+  z-index: 4;
+}
+
+.lesson-portrait figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.lesson-track {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lesson-track i {
+  width: 24px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(28, 34, 58, 0.25);
+  transition: all 0.25s ease;
+}
+
+[data-lesson="0"] .lesson-track i:nth-child(1),
+[data-lesson="1"] .lesson-track i:nth-child(2),
+[data-lesson="2"] .lesson-track i:nth-child(3) {
+  background: var(--vermilion);
+  width: 38px;
+}
+
+.lesson-beats article {
+  position: relative;
+  padding: clamp(30px, 6vh, 72px) 0 clamp(26px, 6vh, 66px) clamp(20px, 2.2vw, 36px);
+  border-top: 1.5px solid var(--rule-light-strong);
+}
+
+.motion .lesson-beats article {
+  min-height: 44svh;
+}
+
+.lesson-beats article::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 24px;
+  bottom: 24px;
+  width: 4px;
+  border-radius: 2px;
+  background: var(--vermilion);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.45s ease;
+}
+
+[data-lesson="0"] .lesson-beats article:nth-child(1)::before,
+[data-lesson="1"] .lesson-beats article:nth-child(2)::before,
+[data-lesson="2"] .lesson-beats article:nth-child(3)::before {
+  transform: scaleY(1);
+}
+
+.look-label {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--navy);
+  color: var(--cream);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  font-weight: 850;
+}
+
+.lesson-beats h3 {
+  font-size: clamp(28px, 3.4vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+  margin: 12px 0;
+  font-weight: 900;
+}
+
+.lesson-beats article > p:not(.look-label) {
+  max-width: 27em;
+  font-size: clamp(15px, 1.35vw, 19px);
+}
+
+.lesson-beats .look-note {
+  margin-top: 14px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  background: rgba(28, 34, 58, 0.07);
+  font-size: 14px !important;
+  color: var(--cream-ink);
+  font-weight: 650;
+}
+
+/* 88.5 BPM MPC 互动鼓垫实验室 */
+.groove-lab {
+  margin-top: clamp(44px, 6vw, 86px);
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: var(--radius-bento);
+  padding: clamp(24px, 3.6vw, 46px);
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(22px, 4vw, 52px);
+  align-items: center;
+  border: 3px solid var(--navy);
+  box-shadow: 0 22px 52px rgba(28, 34, 58, 0.24);
+}
+
+.groove-lab-copy h3 {
+  font-size: clamp(26px, 3vw, 42px);
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  margin: 10px 0;
+}
+
+.groove-lab-copy p {
+  font-size: 15px;
+  color: var(--cream-bright);
+  margin-bottom: 18px;
+}
+
+.mpc-pads {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mpc-pad {
+  aspect-ratio: 1;
+  border-radius: 18px;
+  border: 2px solid rgba(229, 212, 182, 0.35);
+  background: var(--navy-card);
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 0 #0e1120;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.12s ease, border-color 0.12s ease;
+}
+
+.mpc-pad:hover {
+  border-color: var(--vermilion);
+}
+
+.mpc-pad:active,
+.mpc-pad.is-triggered {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #0e1120, 0 0 28px var(--vermilion);
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  border-color: var(--cream);
+}
+
+.mpc-pad b {
+  font: italic 900 clamp(18px, 2vw, 28px)/1 "TNG Lettering", Impact, sans-serif;
+}
+
+.mpc-pad span {
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.mpc-pad kbd {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 10px;
+  opacity: 0.65;
+  font-weight: 800;
+}
+
+/* =========================================================
+   SECTION 6: 厂牌导师 × 考级指定考点荣誉背书
+   ========================================================= */
+.mentors {
+  padding-block: clamp(88px, 10vw, 168px);
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.mentor-layout {
+  display: grid;
+  grid-template-columns: 0.96fr 1.28fr;
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+}
+
+.mentor-pillars {
+  display: grid;
+  gap: 12px;
+  margin-block: 24px;
+}
+
+.mentor-pillar {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: var(--navy-card);
+  border: 1px solid var(--rule-dark);
+}
+
+.mentor-pillar b {
+  font: italic 900 22px/1 "TNG Lettering", Impact, sans-serif;
+  color: var(--vermilion);
+  flex: none;
+  margin-top: 2px;
+}
+
+.mentor-pillar div strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 3px;
+}
+
+.mentor-pillar div p {
+  font-size: 14px;
+  color: var(--cream-muted);
+  line-height: 1.5;
+}
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  margin-top: 20px;
+}
+
+.cert-card strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.cert-card span {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cert-card a {
+  flex: none;
+  padding: 9px 15px;
+  border-radius: var(--radius-pill);
+  background: var(--navy-deep);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 850;
+  white-space: nowrap;
+}
+
+.image-mask {
+  overflow: hidden;
+  position: relative;
+  background: var(--navy-deep);
+  border-radius: var(--radius-card);
+}
+
+.image-mask img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate3d(0, var(--drift, 0px), 0) scale(1.09);
+  cursor: zoom-in;
+}
+
+.mentor-photo .image-mask {
+  aspect-ratio: 1.24;
+  border: 2px solid var(--rule-dark-strong);
+  box-shadow: 14px 14px 0 var(--vermilion);
+}
+
+figcaption {
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+}
+
+/* =========================================================
+   SECTION 7: 看得见的进步 — 阶段对比与成长阶梯
+   ========================================================= */
+.growth {
+  padding-block: clamp(84px, 9vw, 156px);
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.growth-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+}
+
+.growth-photo .image-mask {
+  aspect-ratio: 1.16;
+  border: 3px solid var(--navy);
+  box-shadow: -12px 12px 0 var(--navy);
+}
+
+.growth-steps {
+  position: relative;
+}
+
+.growth-steps::before,
+.growth-steps::after {
+  content: "";
+  position: absolute;
+  top: 18px;
+  bottom: 24px;
+  left: 7px;
+  width: 2px;
+  background: rgba(28, 34, 58, 0.2);
+}
+
+.growth-steps::after {
+  width: 3px;
+  background: var(--vermilion);
+  transform-origin: 50% 0;
+  transform: scaleY(var(--growth, 1));
+}
+
+.growth-steps article {
+  position: relative;
+  padding: 0 0 clamp(24px, 3.6vw, 44px) 38px;
+}
+
+.growth-steps article:last-child {
+  padding-bottom: 0;
+}
+
+.growth-steps article i {
+  position: absolute;
+  left: 1px;
+  top: 10px;
+  z-index: 1;
+  width: 14px;
+  height: 14px;
+  background: var(--vermilion);
+  border: 2.5px solid var(--navy);
+  transform: rotate(45deg);
+}
+
+.growth-steps h3 {
+  font-size: clamp(22px, 2.5vw, 34px);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  margin-bottom: 6px;
+}
+
+.growth-steps p {
+  font-size: clamp(15px, 1.3vw, 18px);
+  color: var(--cream-ink);
+}
+
+.growth-compare-strip {
+  margin-top: clamp(36px, 5vw, 68px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.compare-box {
+  background: var(--cream-bright);
+  border: 2px solid var(--navy);
+  border-radius: var(--radius-card);
+  padding: 20px 22px;
+}
+
+.compare-box span {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: var(--vermilion-deep);
+  margin-bottom: 6px;
+}
+
+.compare-box strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.compare-box p {
+  font-size: 14px;
+  color: var(--cream-ink);
+}
+
+/* =========================================================
+   SECTION 8: BATTLE「打破陈规」— 35mm 复古胶片速度倾斜横轴画廊
+   ========================================================= */
+.battle {
+  background: var(--navy-deep);
+  color: var(--cream);
+  position: relative;
+}
+
+.motion .battle {
+  min-height: 256svh;
+}
+
+.battle-pin {
+  position: relative;
+  padding-block: clamp(74px, 8.5vh, 126px) max(24px, env(safe-area-inset-bottom, 0px));
+  overflow: hidden;
+}
+
+.motion .battle-pin {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.battle-bg-word {
+  position: absolute;
+  top: 14%;
+  left: 0;
+  font: italic 900 clamp(120px, 18vw, 280px)/0.85 "TNG Lettering", "Anton", Impact, sans-serif;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(244, 78, 28, 0.18);
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate3d(calc(var(--p, 0) * -22vw), 0, 0);
+}
+
+.battle-copy {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: end;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.battle-copy h2 {
+  font-size: clamp(54px, 7.2vw, 122px);
+  font-weight: 950;
+  letter-spacing: -0.06em;
+  line-height: 0.96;
+  margin-top: 10px;
+}
+
+.battle-copy-right p {
+  font-size: 15px;
+  color: var(--cream-bright);
+  max-width: 30em;
+  margin-bottom: 10px;
+}
+
+.cypher-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cypher-tags span {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(244, 78, 28, 0.18);
+  border: 1px solid rgba(244, 78, 28, 0.45);
+  color: var(--cream);
+}
+
+.reel-window {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  position: relative;
+  z-index: 2;
+}
+
+.motion .reel-window {
+  overflow: hidden;
+}
+
+.reel {
+  width: max-content;
+  display: flex;
+  align-items: stretch;
+  gap: clamp(18px, 2.8vw, 38px);
+  padding-inline: var(--edge);
+  transform: translate3d(var(--travel, 0px), 0, 0) skewX(calc(var(--vel, 0) * -5deg));
+  transition: transform 0.06s linear;
+}
+
+.reel > figure {
+  flex: none;
+  width: min(68vw, 960px);
+  scroll-snap-align: center;
+  background: #0d101d;
+  border: 2px solid rgba(229, 212, 182, 0.28);
+  border-radius: 16px;
+  padding: 12px 14px;
+  position: relative;
+}
+
+/* 35mm 胶片齿孔装饰条 */
+.film-sprockets {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 800 10px/1 monospace;
+  color: var(--vermilion-bright);
+  letter-spacing: 0.16em;
+  margin-bottom: 8px;
+}
+
+.reel-picture {
+  overflow: hidden;
+  height: min(44svh, 480px);
+  background: var(--navy);
+  border-radius: 8px;
+  position: relative;
+}
+
+.reel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 48% 58%;
+  cursor: zoom-in;
+}
+
+.motion .reel-picture img {
+  clip-path: polygon(0 0, calc(16% + var(--aperture, 1) * 84%) 0, calc(4% + var(--aperture, 1) * 96%) 100%, 0 100%);
+  transform: scale(calc(1 + (1 - var(--aperture, 1)) * 0.1));
+  transform-origin: left center;
+}
+
+.reel figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  color: var(--cream);
+  font-size: 13px;
+}
+
+.reel figcaption b {
+  color: var(--vermilion);
+}
+
+.reel-line {
+  margin-top: 12px;
+}
+
+.reel-line i {
+  position: relative;
+  height: 4px;
+  border-radius: 2px;
+  display: block;
+  background: rgba(229, 212, 182, 0.2);
+  overflow: hidden;
+}
+
+.reel-line i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform-origin: left;
+  transform: scaleX(var(--p, 0));
+  background: var(--vermilion);
+}
+
+/* =========================================================
+   SECTION 9: 后台准备 × 聚光灯大幕公演舞台
+   ========================================================= */
+.backstage {
+  background: var(--navy-card);
+  padding-block: clamp(84px, 9vw, 148px);
+}
+
+.backstage-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.35fr;
+  align-items: center;
+  gap: clamp(32px, 6vw, 92px);
+}
+
+.backstage-notes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.backstage-notes span {
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: rgba(18, 22, 39, 0.55);
+  border: 1px solid var(--rule-dark);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.backstage-notes span i {
+  color: var(--vermilion);
+  font-style: normal;
+  margin-right: 5px;
+}
+
+.backstage-photo .image-mask {
+  aspect-ratio: 1.42;
+  border: 2px solid var(--cream);
+  box-shadow: 12px 12px 0 var(--vermilion);
+}
+
+.show.stage-chapter {
+  background: var(--navy-deep);
+}
+
+.motion .stage-chapter {
+  min-height: 168svh;
+}
+
+.show-pin {
+  position: relative;
+  min-height: 540px;
+  height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: clamp(56px, 8svh, 120px);
+}
+
+.motion .stage-chapter .show-pin {
+  position: sticky;
+  top: 0;
+}
+
+.show-image {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+}
+
+.show-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 51% 51%;
+  transform: scale(calc(1.05 + var(--p, 0) * 0.12));
+  filter: saturate(0.88) contrast(1.06);
+}
+
+.show-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, #121627 0%, rgba(28, 34, 58, 0.72) 28%, transparent 66%),
+    radial-gradient(ellipse at 20% 8%, rgba(244, 78, 28, 0.28) 0%, transparent 58%);
+}
+
+#stage-particles {
+  z-index: 1;
+  mix-blend-mode: screen;
+}
+
+.stage-shutter {
+  display: none;
+}
+
+.motion .stage-shutter {
+  display: block;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 60%;
+  pointer-events: none;
+}
+
+.shutter-left {
+  left: 0;
+  background: linear-gradient(90deg, #121627fa 15%, #1c223aef 82%, var(--vermilion));
+  clip-path: polygon(0 0, 100% 0, 79% 100%, 0 100%);
+  transform: translate3d(calc(-108% * var(--stage-gate, 0)), 0, 0);
+}
+
+.shutter-right {
+  right: 0;
+  background: linear-gradient(270deg, #121627fa 15%, #1c223aef 82%, var(--vermilion));
+  clip-path: polygon(21% 0, 100% 0, 100% 100%, 0 100%);
+  transform: translate3d(calc(108% * var(--stage-gate, 0)), 0, 0);
+}
+
+.show-copy {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.show-dual-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 380px));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.show-mini-card {
+  background: rgba(18, 22, 39, 0.84);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--rule-dark-strong);
+  border-radius: 16px;
+  padding: 16px 18px;
+}
+
+.show-mini-card b {
+  display: block;
+  color: var(--vermilion-bright);
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.show-mini-card p {
+  font-size: 13px;
+  color: var(--cream);
+  line-height: 1.5;
+}
+
+/* =========================================================
+   SECTION 10: 海外交流 — 美式复古登机牌与拍立得剪贴簿
+   ========================================================= */
+.journey {
+  padding-block: clamp(84px, 9vw, 156px);
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.boarding-passes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: clamp(36px, 5vw, 72px);
+}
+
+.boarding-pass {
+  background: var(--cream-bright);
+  border: 2px solid var(--navy);
+  border-radius: 20px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+}
+
+.pass-route {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pass-code b {
+  display: block;
+  font: 900 clamp(26px, 3vw, 40px)/1 "Anton", "TNG Lettering", Impact, sans-serif;
+  color: var(--navy);
+}
+
+.pass-code span {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--cream-ink);
+}
+
+.pass-plane {
+  color: var(--vermilion);
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.pass-meta {
+  text-align: right;
+  border-left: 2px dashed rgba(28, 34, 58, 0.28);
+  padding-left: 18px;
+}
+
+.pass-meta strong {
+  display: block;
+  font-size: 14px;
+  color: var(--vermilion-deep);
+}
+
+.pass-meta small {
+  font-size: 12px;
+  color: var(--cream-ink);
+  font-weight: 700;
+}
+
+.journey-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 6vw, 96px);
+  padding-inline: 3%;
+  align-items: start;
+}
+
+.journey-photos figure {
+  background: #FAF3E6;
+  padding: 16px 16px 22px;
+  border: 2px solid var(--navy);
+  border-radius: 14px;
+  box-shadow: 10px 14px 0 var(--navy);
+  transform: rotate(-1.5deg);
+}
+
+.journey-photos figure:nth-child(2) {
+  margin-top: clamp(36px, 8vw, 120px);
+  transform: rotate(2deg);
+  box-shadow: 10px 14px 0 var(--vermilion);
+}
+
+.journey-photos .image-mask {
+  aspect-ratio: 0.82;
+  border-radius: 8px;
+}
+
+/* =========================================================
+   SECTION 11: 四阶课程 × 三大班型 × 30秒智能选班复古入场券
+   ========================================================= */
+.classes {
+  padding-block: clamp(84px, 9vw, 156px);
+  background: var(--cream-soft);
+  color: var(--navy);
+}
+
+.pathway-bento {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: clamp(56px, 7vw, 110px);
+}
+
+.pathway-bento li {
+  background: var(--cream-bright);
+  border: 2.5px solid var(--navy);
+  border-radius: var(--radius-bento);
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.pathway-bento li:hover {
+  transform: translateY(-6px);
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.pathway-num {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: italic 900 36px/1 "TNG Lettering", "Anton", Impact, sans-serif;
+  color: var(--vermilion);
+}
+
+.pathway-num small {
+  font: 800 11px/1 system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid currentColor;
+}
+
+.pathway-bento li h3 {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 950;
+  letter-spacing: -0.05em;
+  margin-bottom: 8px;
+}
+
+.pathway-bento li p {
+  font-size: 15px;
+  line-height: 1.58;
+  opacity: 0.9;
+}
+
+/* 30秒智能选班诊断器 × 美式复古撕票入场券 */
+.matcher-box {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: var(--radius-bento);
+  padding: clamp(26px, 4vw, 56px);
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: clamp(26px, 4vw, 56px);
+  align-items: stretch;
+  box-shadow: 0 28px 64px rgba(18, 22, 39, 0.26);
+}
+
+.matcher-controls h3 {
+  font-size: clamp(28px, 3.4vw, 46px);
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  margin: 10px 0 8px;
+}
+
+.matcher-controls > p {
+  font-size: 15px;
+  color: var(--cream-muted);
+  margin-bottom: 22px;
+}
+
+.quiz-group {
+  margin-bottom: 18px;
+}
+
+.quiz-group label.quiz-title {
+  display: block;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 0.14em;
+  color: var(--vermilion-bright);
+  margin-bottom: 8px;
+}
+
+.quiz-pills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.quiz-pill {
+  padding: 11px 10px;
+  border-radius: 12px;
+  border: 1.5px solid var(--rule-dark-strong);
+  background: var(--navy-card);
+  color: var(--cream);
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.quiz-pill:hover {
+  border-color: var(--vermilion);
+}
+
+.quiz-pill.is-selected {
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  border-color: var(--vermilion);
+  box-shadow: 0 8px 20px rgba(244, 78, 28, 0.35);
+}
+
+/* 复古专属入场诊断票根 */
+.retro-ticket {
+  background: var(--cream);
+  color: var(--navy);
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+.retro-ticket.is-updating {
+  transform: scale(0.975) rotate(-0.8deg);
+}
+
+.ticket-head {
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 900;
+}
+
+.ticket-head span {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+
+.ticket-head b {
+  font: italic 900 22px/1 "TNG Lettering", Impact, sans-serif;
+}
+
+.ticket-body {
+  padding: 24px;
+  display: grid;
+  gap: 14px;
+}
+
+.ticket-rec-main small {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  color: var(--vermilion-deep);
+}
+
+.ticket-rec-main h4 {
+  font-size: clamp(26px, 2.8vw, 36px);
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  margin-top: 4px;
+}
+
+.ticket-rec-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ticket-rec-tags span {
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--navy);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ticket-rec-tip {
+  font-size: 14px;
+  color: var(--cream-ink);
+  background: rgba(28, 34, 58, 0.07);
+  padding: 12px 14px;
+  border-radius: 12px;
+  line-height: 1.55;
+}
+
+.ticket-tear-line {
+  position: relative;
+  border-top: 2.5px dashed rgba(28, 34, 58, 0.32);
+  margin-inline: 18px;
+}
+
+.ticket-tear-line::before,
+.ticket-tear-line::after {
+  content: "";
+  position: absolute;
+  top: -13px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--navy);
+}
+
+.ticket-tear-line::before { left: -30px; }
+.ticket-tear-line::after { right: -30px; }
+
+.ticket-foot {
+  padding: 18px 24px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* 三大班型 Bento 卡 */
+.tracks {
+  padding-block: clamp(80px, 8.8vw, 148px);
+  background: var(--navy-card);
+  color: var(--cream);
+}
+
+.track-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.track-card {
+  background: var(--navy);
+  border: 1.5px solid var(--rule-dark-strong);
+  border-radius: var(--radius-bento);
+  padding: clamp(24px, 3vw, 38px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.track-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--vermilion);
+}
+
+.track-card--featured {
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  border-color: var(--vermilion);
+}
+
+.track-card--featured .look-label {
+  background: var(--navy-deep);
+  color: var(--cream);
+}
+
+.track-card h3 {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  margin-block: 12px 10px;
+}
+
+.track-card p {
+  font-size: 15px;
+  line-height: 1.62;
+  opacity: 0.92;
+}
+
+.track-card-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1.5px solid currentColor;
+  font-size: 14px;
+  font-weight: 850;
+}
+
+/* =========================================================
+   SECTION 12: 家长常问 6 问手风琴 + 试课装备小贴士 + 三大校区撕票卡
+   ========================================================= */
+.parent-questions {
+  padding-block: clamp(84px, 9vw, 152px);
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.35fr;
+  gap: clamp(28px, 5vw, 76px);
+  align-items: start;
+}
+
+.checklist-card {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: var(--radius-bento);
+  padding: clamp(24px, 3vw, 38px);
+  box-shadow: 10px 10px 0 var(--vermilion);
+}
+
+.checklist-card h3 {
+  font-size: 24px;
+  font-weight: 900;
+  margin-block: 10px 14px;
+}
+
+.checklist-card ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.checklist-card li {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.checklist-card li b {
+  color: var(--vermilion);
+  flex: none;
+}
+
+.faq-accordion {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  background: var(--cream-bright);
+  border: 2px solid var(--navy);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: box-shadow 0.22s ease;
+}
+
+.faq-item[open] {
+  box-shadow: 6px 6px 0 var(--vermilion);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: clamp(18px, 1.9vw, 24px);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-plus {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--cream);
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  font-weight: 700;
+  flex: none;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.faq-item[open] .faq-plus {
+  transform: rotate(45deg);
+  background: var(--vermilion);
+  color: var(--navy-deep);
+}
+
+.faq-body {
+  padding: 0 24px 22px;
+  font-size: 15px;
+  color: var(--cream-ink);
+  line-height: 1.68;
+}
+
+/* 三大郑州校区撕票式预约卡 */
+.campuses {
+  padding-block: clamp(80px, 9vw, 152px);
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.together {
+  margin-bottom: clamp(42px, 6vw, 88px);
+}
+
+.together .image-mask {
+  aspect-ratio: 2.12;
+  border-radius: var(--radius-bento);
+  border: 2.5px solid var(--rule-dark-strong);
+}
+
+.course-focus-banner {
+  margin-bottom: 22px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: rgba(244, 78, 28, 0.18);
+  border: 1.5px solid var(--vermilion);
+  color: var(--cream);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.campus-tickets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.campus-ticket {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  background: var(--cream);
+  color: var(--navy);
+  border-radius: var(--radius-bento);
+  padding: clamp(24px, 3vw, 36px);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.28s cubic-bezier(0.2, 0.9, 0.2, 1), box-shadow 0.28s ease;
+}
+
+.campus-ticket:hover {
+  transform: translateY(-8px) rotate(-0.6deg);
+  box-shadow: 0 22px 48px rgba(244, 78, 28, 0.34);
+}
+
+.campus-ticket:nth-child(2) {
+  background: var(--vermilion);
+  color: var(--navy-deep);
+}
+
+.campus-ticket-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.campus-num {
+  font: 900 clamp(54px, 6vw, 86px)/0.85 "Anton", "TNG Lettering", Impact, sans-serif;
+  color: var(--vermilion);
+}
+
+.campus-ticket:nth-child(2) .campus-num {
+  color: var(--navy-deep);
+}
+
+.campus-city-badge {
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid currentColor;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+
+.campus-ticket h3 {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  margin-bottom: 6px;
+}
+
+.campus-ticket p {
+  font-size: 14px;
+  font-weight: 650;
+  opacity: 0.85;
+}
+
+.campus-cta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 2px dashed rgba(28, 34, 58, 0.35);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.campus-cta-row i {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--cream);
+  display: grid;
+  place-items: center;
+  font-style: normal;
+  font-size: 18px;
+}
+
+/* 页脚 */
+.site-footer {
+  background: var(--navy-deep);
+  color: var(--cream-muted);
+  border-top: 1px solid var(--rule-dark);
+  padding: 28px 0 max(28px, env(safe-area-inset-bottom, 0px));
+}
+
+.site-footer .inset {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* === 滚动入场与暗房冲印遮罩动画 === */
+.motion [data-reveal] {
+  transition: transform 0.54s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.44s ease;
+}
+
+.motion [data-reveal]:not(.in-view):not(:focus-within) {
+  opacity: 0.18;
+  transform: translate3d(0, 28px, 0);
+}
+
+.motion [data-print][data-reveal]:not(.in-view):not(:focus-within) {
+  transform: none;
+  opacity: 1;
+}
+
+.motion [data-print] .image-mask {
+  transition: clip-path 0.92s cubic-bezier(0.16, 1, 0.3, 1), transform 0.92s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.motion [data-print="diagonal"]:not(.in-view) .image-mask {
+  clip-path: polygon(0 0, 18% 0, 48% 100%, 0 100%);
+}
+.motion [data-print="diagonal"].in-view .image-mask {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.motion [data-print="aperture"]:not(.in-view) .image-mask {
+  clip-path: ellipse(14% 18% at 62% 48%);
+}
+.motion [data-print="aperture"].in-view .image-mask {
+  clip-path: ellipse(92% 92% at 55% 50%);
+}
+
+.motion [data-print="panels"] .image-mask::before,
+.motion [data-print="panels"] .image-mask::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  width: 55%;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+  background: var(--vermilion);
+  transition: transform 0.88s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.motion [data-print="panels"] .image-mask::before {
+  left: 0;
+  clip-path: polygon(0 0, 100% 0, 84% 100%, 0 100%);
+}
+.motion [data-print="panels"] .image-mask::after {
+  right: 0;
+  background: var(--cream);
+  clip-path: polygon(17% 0, 100% 0, 100% 100%, 0 100%);
+  transition-delay: 0.1s;
+}
+.motion [data-print="panels"].in-view .image-mask::before { transform: translateX(-106%); }
+.motion [data-print="panels"].in-view .image-mask::after { transform: translateX(106%); }
+
+.motion [data-print="contact"]:not(.in-view) .image-mask {
+  clip-path: inset(0 28% 0 28%);
+}
+.motion [data-print="contact"].in-view .image-mask {
+  clip-path: inset(0);
+}
+
+/* === 升级版校区预约弹窗 === */
+dialog#enrol {
+  width: min(540px, calc(100% - 28px));
+  max-height: calc(100% - 34px);
+  overflow: auto;
+  padding: 0;
+  border: 2px solid var(--vermilion);
+  border-radius: 24px;
+  color: var(--cream);
+  background: var(--navy);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65);
+}
+
+dialog[open] {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+}
+
+dialog::backdrop {
+  background: rgba(12, 15, 28, 0.78);
+  backdrop-filter: blur(8px);
+}
+
+.sheet {
+  padding: 28px 24px 24px;
+  position: relative;
+}
+
+.sheet-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--vermilion);
+  color: var(--navy-deep);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+
+.sheet h2 {
+  font-size: 26px;
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  padding-right: 40px;
+  margin-bottom: 18px;
+}
+
+.close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--rule-dark-strong);
+  background: var(--navy-card);
+  font-size: 22px;
+  display: grid;
+  place-items: center;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 14px;
+  min-width: 0;
+}
+
+legend,
+.sheet-label {
+  display: block;
+  margin: 0 0 7px;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  color: var(--cream-muted);
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.choices label {
+  position: relative;
+  cursor: pointer;
+}
+
+.choices input {
+  position: absolute;
+  opacity: 0;
+}
+
+.choices span {
+  display: grid;
+  place-items: center;
+  min-height: 42px;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1.5px solid var(--rule-dark);
+  background: var(--navy-card);
+  font-size: 13px;
+  font-weight: 780;
+  text-align: center;
+  transition: all 0.18s ease;
+}
+
+.choices input:checked + span {
+  background: var(--vermilion);
+  border-color: var(--vermilion);
+  color: var(--navy-deep);
+  font-weight: 900;
+}
+
+.sheet-quick-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.sheet-quick-inputs input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--rule-dark);
+  background: var(--navy-deep);
+  color: var(--cream);
+  font-size: 14px;
+}
+
+#map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  color: var(--vermilion-bright);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-bottom: 10px;
+}
+
+textarea#inquiry-text {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--rule-dark-strong);
+  min-height: 88px;
+  line-height: 1.55;
+  font-size: 14px;
+  color: var(--cream);
+  background: var(--navy-deep);
+  resize: vertical;
+}
+
+.copy-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  width: 100%;
+  border: none;
+  border-radius: var(--radius-pill);
+  color: var(--navy-deep);
+  background: var(--vermilion);
+  font-size: 15px;
+  font-weight: 900;
+  margin-top: 14px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.copy-button:hover {
+  background: var(--cream);
+  transform: translateY(-2px);
+}
+
+.copy-status {
+  margin-top: 8px;
+  min-height: 20px;
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--vermilion-bright);
+  text-align: center;
+}
+
+/* 全屏实拍暗房灯箱 */
+dialog#lightbox {
+  width: min(1180px, 94vw);
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--cream);
+  overflow: visible;
+}
+
+dialog#lightbox::backdrop {
+  background: rgba(10, 12, 22, 0.92);
+  backdrop-filter: blur(10px);
+}
+
+.lightbox-inner {
+  position: relative;
+  background: var(--navy-deep);
+  border: 2px solid var(--vermilion);
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.lightbox-inner img {
+  width: 100%;
+  max-height: 78svh;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.lightbox-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 6px 2px;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+/* =========================================================
+   响应式适配（平板 & 手机端精致手感）
+   ========================================================= */
+@media (max-width: 1024px) {
+  .chapter-nav {
+    display: none;
+  }
+  .bento-card--navy,
+  .styles-deck,
+  .groove-lab,
+  .matcher-box,
+  .faq-layout {
+    grid-template-columns: 1fr;
+  }
+  .class-timeline,
+  .pathway-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .track-bento-grid,
+  .campus-tickets {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --edge: clamp(18px, 5vw, 28px);
+  }
+  .lockup-text small {
+    display: none;
+  }
+  .masthead-pill {
+    padding: 5px 12px 5px 10px;
+    min-height: 42px;
+  }
+  .audio-switch {
+    min-height: 42px;
+    padding: 4px 12px 4px 6px;
+  }
+  .vinyl-disc {
+    width: 28px;
+    height: 28px;
+  }
+  .hero-rotating-seal {
+    width: 82px;
+    height: 82px;
+    top: 74px;
+    right: 16px;
+  }
+  .hero-shot::after {
+    background:
+      linear-gradient(0deg, #121627 0%, #1c223ade 26%, rgba(28, 34, 58, 0.25) 58%, rgba(18, 22, 39, 0.65) 100%),
+      linear-gradient(90deg, rgba(18, 22, 39, 0.55), transparent 72%);
+  }
+  .hero-inner {
+    padding-bottom: max(76px, 12svh);
+  }
+  .hero-title-h1 {
+    font-size: clamp(56px, 16.5vw, 102px);
+  }
+  .hero-quote-glyph {
+    font-size: 36vw;
+    right: -0.18em;
+  }
+  .bento-poster-grid,
+  .section-lead-grid,
+  .mentor-layout,
+  .growth-layout,
+  .growth-compare-strip,
+  .battle-copy,
+  .backstage-layout,
+  .show-dual-cards,
+  .boarding-passes,
+  .class-timeline,
+  .pathway-bento {
+    grid-template-columns: 1fr;
+  }
+  .bento-metrics-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mpc-pads {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mpc-pad {
+    aspect-ratio: 1.45;
+  }
+  .lesson-sequence {
+    display: block;
+  }
+  .motion .lesson-portrait {
+    top: calc(var(--top) + 54px);
+    z-index: 4;
+    background: var(--cream-soft);
+    padding-block: 6px 12px;
+  }
+  .lesson-mask {
+    aspect-ratio: auto;
+    height: clamp(175px, 28svh, 260px);
+  }
+  .motion .lesson-beats article {
+    min-height: 36svh;
+  }
+  .reel > figure {
+    width: calc(100vw - 2 * var(--edge) - 12px);
+  }
+  .journey-photos {
+    gap: 16px;
+    padding-inline: 0;
+  }
+  .quiz-pills {
+    grid-template-columns: 1fr;
+  }
+  .sheet-quick-inputs {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+  .curtain {
+    display: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+  .reel-window {
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+  .reel {
+    width: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .reel > figure {
+    width: auto;
+  }
+  .fx-layer, #cover-composite, #lesson-exposure {
+    display: none;
+  }
+}

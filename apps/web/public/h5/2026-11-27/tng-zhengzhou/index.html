@@ -1,0 +1,1118 @@
+<!doctype html>
+<html lang="zh-CN" data-beat="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1C223A">
+  <meta name="description" content="给郑州家长的 TNG 新生代少儿街舞全景指南：五大街舞舞种实时鼓点试听、第一堂课观察要点、打破陈规赛事现场、30秒智能选班票根与三大直营校区预约。">
+  <title>TNG 新生代街舞｜孩子的街舞第一拍 · 郑州少儿街舞全景指南</title>
+  <link rel="icon" href="assets/tng.png">
+  <link rel="stylesheet" href="tng.css">
+
+</head>
+<body>
+  <!-- 开场黑胶落针切屏序幕 -->
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain-panel curtain-panel--left"></div>
+    <div class="curtain-panel curtain-panel--right"></div>
+    <div class="curtain-badge">
+      <div class="curtain-badge-inner">
+        <b>TNG · 88.5 BPM</b>
+        <span>ZHENGZHOU STREET DANCE · EST. 2017</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 桌面端复古准星光标 -->
+  <div class="retro-cursor" id="retro-cursor" aria-hidden="true"></div>
+
+  <!-- 顶部阅读进度光轨 -->
+  <div class="progress-rail" aria-hidden="true"><div class="progress-bar"></div></div>
+
+  <!-- 顶部悬浮黑胶调音导航栏 -->
+  <header class="masthead">
+    <a class="masthead-pill lockup" href="#top" aria-label="TNG 新生代街舞，回到封面">
+      <img src="assets/tng.png" alt="TNG Logo" width="45" height="29">
+      <span class="lockup-text">
+        <b>新生代街舞</b>
+        <small>EST. 2017 · ZHENGZHOU</small>
+      </span>
+    </a>
+
+    <nav class="chapter-nav" aria-label="章节快速跳转">
+      <a href="#manifesto">实力</a>
+      <a href="#origin">起源</a>
+      <a href="#styles">五大舞种</a>
+      <a href="#lesson">第一堂课</a>
+      <a href="#battle">打破陈规</a>
+      <a href="#matcher">选班诊断</a>
+      <a href="#campus">三校区</a>
+    </nav>
+
+    <button class="audio-switch" id="beat-toggle" type="button" aria-pressed="false" aria-label="开启 88.5 BPM 街舞原声">
+      <span class="vinyl-disc" aria-hidden="true"></span>
+      <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span data-beat-label>88.5 BPM · 开启原声</span>
+    </button>
+  </header>
+
+  <audio id="soundtrack" preload="auto" loop data-bpm="88.5" data-beat-offset="0.168" src="assets/freestyle-beats.mp3"></audio>
+
+  <main id="top">
+    <!-- ==========================================
+         01. HERO 首屏：五层 3D 抠图景深三明治海报
+         ========================================== -->
+    <section class="hero motion-cover" id="cover" aria-labelledby="cover-title" data-motion="cover">
+      <div class="hero-pin">
+        <div class="hero-shot" aria-hidden="true">
+          <img class="cover-original" src="assets/cover-live.webp" width="1600" height="1068" alt="" fetchpriority="high" decoding="async">
+          <img id="cover-backdrop" src="assets/floor.webp" alt="" decoding="async" hidden>
+          <img id="cover-cutout" src="assets/cover-subject.webp" alt="" decoding="async" hidden>
+          <canvas id="cover-composite"></canvas>
+        </div>
+        <canvas id="cover-particles" class="fx-layer" aria-hidden="true"></canvas>
+
+        <!-- 旋转复古徽章 -->
+        <div class="hero-rotating-seal" aria-hidden="true">
+          <svg viewBox="0 0 160 160">
+            <defs>
+              <path id="sealPath" d="M80,80 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/>
+            </defs>
+            <circle cx="80" cy="80" r="74" fill="rgba(28,34,58,0.72)" stroke="#F44E1C" stroke-width="2"/>
+            <circle cx="80" cy="80" r="24" fill="#F44E1C"/>
+            <text fill="#E5D4B6" font-size="11.4" font-weight="800" letter-spacing="3.2">
+              <textPath href="#sealPath">★ TNG STREET DANCE ★ EST.2017 ZHENGZHOU </textPath>
+            </text>
+            <text x="80" y="85" text-anchor="middle" fill="#121627" font-size="14" font-weight="900">TNG</text>
+          </svg>
+        </div>
+
+        <div class="hero-inner inset">
+          <div class="hero-poster-stack">
+            <p class="eyebrow"><i></i> 郑州少儿街舞 · 给家长的第一份入圈指南</p>
+            <span class="script-signature hero-script-tag" aria-hidden="true">The Next Generation</span>
+            <div class="hero-poster-quote">
+              <span class="hero-quote-glyph" aria-hidden="true">”</span>
+              <h1 class="hero-title-h1" id="cover-title">
+                <span><b>孩子的</b></span>
+                <span><b>第一拍<em>。</em></b></span>
+              </h1>
+            </div>
+            <p class="hero-sub-en">FIRST BEAT · BREAK THE RULES · REAL STREET CULTURE</p>
+            <p class="hero-lead">不只学一套成品动作——在 TNG，孩子先学会听懂音乐里的重拍、练稳身体的框架，再带着自信走进属于自己的舞圈与舞台。</p>
+            <div class="hero-actions">
+              <a class="btn-vermilion" href="#matcher">30秒测测适合哪个班 <span aria-hidden="true">↝</span></a>
+              <button class="btn-cream" type="button" data-hero-play>▶ 试听 88.5 BPM 课堂律动</button>
+            </div>
+          </div>
+
+          <div class="hero-footer">
+            <div class="hero-footer-badges">
+              <span><i>●</i> 2017 创立于郑州</span>
+              <span><i>●</i> 郑密路 / 橄榄城 / 聚源路 三直营店</span>
+              <span><i>●</i> 2025 河南街舞考级指定考试点</span>
+            </div>
+            <a class="scroll-cue" href="#manifesto" id="enter-show">向下滑入片场 <b aria-hidden="true">↓</b></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 随滚动速度倾斜加速的美式烈焰跑马灯 -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>TNG NEW GENERATION <i>★</i> 孩子的街舞第一拍 <i>★</i> BREAKING <i>★</i> HIP-HOP <i>★</i> POPPING <i>★</i> LOCKING <i>★</i> JAZZ <i>★</i> 打破陈规 BATTLE <i>★</i> 以热爱竞未来 <i>★</i></span>
+        <span>TNG NEW GENERATION <i>★</i> 孩子的街舞第一拍 <i>★</i> BREAKING <i>★</i> HIP-HOP <i>★</i> POPPING <i>★</i> LOCKING <i>★</i> JAZZ <i>★</i> 打破陈规 BATTLE <i>★</i> 以热爱竞未来 <i>★</i></span>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         02. 美式复古 BENTO 宣言墙（致敬参考色卡构图）
+         ========================================== -->
+    <section class="manifesto" id="manifesto" aria-labelledby="manifesto-title">
+      <div class="inset">
+        <div class="bento-poster-grid">
+          <!-- 顶部深藏青主海报卡 -->
+          <div class="bento-card bento-card--navy" data-reveal>
+            <div class="quote-headline-wrap">
+              <div class="retro-header-bar" style="margin-bottom:20px;">
+                <div class="dot-pair"><span>少儿街舞标准</span><span>家长透明指南</span></div>
+                <span class="retro-copyright" aria-hidden="true">©</span>
+              </div>
+              <span class="script-signature" aria-hidden="true">Street Soul</span>
+              <span class="giant-quote-mark" aria-hidden="true">”</span>
+              <h2 class="display-h2" id="manifesto-title">基本功练稳，<br>上台才发光<em>。</em></h2>
+              <p style="margin-top:18px;max-width:34em;color:var(--cream-bright);font-size:clamp(15px,1.3vw,18px);">
+                很多家长担心「零基础跟不上」或「只排成品舞没基本功」。我们把 TNG 九年沉淀的课堂逻辑、五大舞种特点、阶段判断方法全部摊开，让你带着答案去试第一堂课。
+              </p>
+            </div>
+            <div class="bento-metrics-row">
+              <div class="metric-tile">
+                <b data-count="2017">2017</b>
+                <span>深耕郑州少儿街舞</span>
+                <small>从 40㎡ 练舞房起步的九年厂牌</small>
+              </div>
+              <div class="metric-tile">
+                <b>3 STORES</b>
+                <span>郑州三大直营校区</span>
+                <small>郑密路 · 橄榄城 · 聚源路就近选</small>
+              </div>
+              <div class="metric-tile">
+                <b>4 LEVELS</b>
+                <span>科学四阶成长课程</span>
+                <small>启蒙 → 基础 → 进阶 → 提高</small>
+              </div>
+              <div class="metric-tile">
+                <b>88.5 BPM</b>
+                <span>黄金律动教学起点</span>
+                <small>先学会听拍子，再拆解发力与框架</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- 左下复古暖米色卡（含手绘回旋箭头） -->
+          <div class="bento-card bento-card--cream" data-reveal>
+            <div class="bento-top-meta">
+              <div class="bento-brand-mark">TNG FOCUS ©<br>CURRICULUM</div>
+              <span class="eyebrow" style="background:var(--navy);color:var(--cream);">九年打磨</span>
+            </div>
+            <div>
+              <h3 style="font-size:clamp(26px,2.8vw,38px);font-weight:950;letter-spacing:-0.04em;margin-top:18px;">不拔苗助长，每一步都算得清进步</h3>
+              <div class="cream-arrow-row">
+                <div>
+                  <div style="font-size:28px;font-weight:950;letter-spacing:-0.04em;">核心闭环</div>
+                  <svg class="hand-arrow-svg" viewBox="0 0 130 44" fill="none" aria-hidden="true">
+                    <path d="M4 34 C 32 10, 66 8, 60 24 C 54 38, 36 28, 52 16 C 72 2, 104 16, 122 28" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+                    <path d="M111 17 L 124 29 L 107 32" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <ul class="bento-cream-list">
+                  <li><i>#01</i> 厂牌导师自研分级教案</li>
+                  <li><i>#02</i> 校区赛 + 年度公演双舞台</li>
+                  <li><i>#03</i> 海外集训视野反哺日常课</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右下烈焰橙红卡（巨型 01 + 五角星徽章） -->
+          <div class="bento-card bento-card--vermilion" data-reveal>
+            <div class="bento-top-meta">
+              <div class="bento-star-label">
+                <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 2l4.3 8.8 9.7 1.4-7 6.8 1.7 9.6L16 24l-8.7 4.6 1.7-9.6-7-6.8 9.7-1.4z"/></svg>
+                <span>OFFICIAL SPOT<br>权威考级认证</span>
+              </div>
+              <a href="https://www.dfjw.top/sys-nd/167.html" target="_blank" rel="noopener noreferrer" style="font-size:12px;font-weight:900;text-decoration:underline;">查验名录 ↗</a>
+            </div>
+            <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:24px;">
+              <div style="max-width:15em;">
+                <strong style="display:block;font-size:clamp(19px,1.9vw,25px);font-weight:950;line-height:1.2;margin-bottom:6px;">中国东方演艺集团<br>河南街舞考级指定考点</strong>
+                <span style="font-size:13px;font-weight:750;opacity:0.9;">2025 年度官方名录在列 · 教学规范可查</span>
+              </div>
+              <div class="bento-giant-num" aria-hidden="true">01</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         03. 品牌起源：3D 郑州二七纪念塔 × 黑胶唱盘可拖拽场景
+         ========================================== -->
+    <section class="origin" id="origin" aria-labelledby="origin-title" data-motion="city">
+      <div class="city-pin">
+        <div class="city-scene">
+          <canvas id="opening-city" aria-label="可拖拽旋转的郑州二七纪念塔 3D 黑胶模型"></canvas>
+          <div class="city-grid" aria-hidden="true"></div>
+          <canvas id="city-particles" class="fx-layer" aria-hidden="true"></canvas>
+          <div class="origin-year" aria-hidden="true">2017</div>
+          <p class="landmark-pill"><i></i> 郑州二七纪念塔 · 3D 黑胶唱盘 <em>⇄ 可左右拖拽旋转</em></p>
+        </div>
+        <div class="origin-copy inset">
+          <div>
+            <p class="eyebrow"><i></i> 2017 · 郑州本土厂牌成长史</p>
+            <h2 id="origin-title">从一间 40㎡<br>练舞房开始<em>。</em></h2>
+          </div>
+          <p>2017 年，TNG 从郑州一间 40 平方米的练舞房起步。九年间，我们从一间教室长成三家郑州直营校区，发起本土赛事「打破陈规」，带着师生远赴阿姆斯特丹与日本交流——不变的是先把每一个孩子的脚下基础练稳。</p>
+          <div class="origin-milestones">
+            <div class="milestone-chip"><b>2017 · 起步</b>40㎡ 初心练舞房在郑州点亮第一拍</div>
+            <div class="milestone-chip"><b>打破陈规 · 赛事</b>发起郑州街头围圈交流赛，让孩子近距离感受真实赛场</div>
+            <div class="milestone-chip"><b>海外研修 · 视野</b>接触荷兰 SDF 与日本集训，同步前沿教学理念</div>
+            <div class="milestone-chip"><b>2025 · 认证</b>列入中国东方演艺集团河南地区街舞考级指定考点</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         04. 全新板块：五大主流街舞舞种图鉴 & Web Audio 实时节拍合成试听
+         ========================================== -->
+    <section class="styles-section paper" id="styles" aria-labelledby="styles-title">
+      <div class="inset">
+        <div class="retro-header-bar">
+          <div class="dot-pair"><span>街舞百科图鉴</span><span>五大主流方向与实时鼓点试听</span></div>
+          <span class="retro-copyright" aria-hidden="true">02</span>
+        </div>
+
+        <div class="section-lead-grid" data-reveal>
+          <div class="quote-headline-wrap">
+            <span class="giant-quote-mark" aria-hidden="true">”</span>
+            <h2 class="display-h2" id="styles-title">街舞不止一种帅，<br>先听他爱哪种拍<em>。</em></h2>
+          </div>
+          <p>很多家长以为街舞只有「地板转圈」。其实不同舞种的音乐性格、发力方式截然不同——点选下方卡片，直接带孩子试听不同舞种的标志性鼓点律动！</p>
+        </div>
+
+        <div class="styles-deck" data-reveal>
+          <div class="style-tabs" role="tablist" aria-label="五大街舞舞种切换">
+            <button class="style-tab is-active" type="button" role="tab" aria-selected="true" data-style-key="hiphop">
+              <div class="style-tab-left">
+                <span class="style-tab-num">01</span>
+                <div class="style-tab-name"><b>HIP-HOP 嘻哈舞</b><small>自由律动 · 零基础入门超友好</small></div>
+              </div>
+              <span class="style-tab-tag">90 BPM · 经典律动</span>
+            </button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-style-key="breaking">
+              <div class="style-tab-left">
+                <span class="style-tab-num">02</span>
+                <div class="style-tab-name"><b>BREAKING 霹雳舞</b><small>力量定格 · 亚运与奥运竞技项目</small></div>
+              </div>
+              <span class="style-tab-tag">116 BPM · 爆发竞技</span>
+            </button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-style-key="popping">
+              <div class="style-tab-left">
+                <span class="style-tab-num">03</span>
+                <div class="style-tab-name"><b>POPPING 震感舞</b><small>肌肉控制 · 超强卡点与机械视觉</small></div>
+              </div>
+              <span class="style-tab-tag">102 BPM · 寸劲卡点</span>
+            </button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-style-key="locking">
+              <div class="style-tab-left">
+                <span class="style-tab-num">04</span>
+                <div class="style-tab-name"><b>LOCKING 锁舞</b><small>欢快放克 · 手腕翻转与鲜活表现力</small></div>
+              </div>
+              <span class="style-tab-tag">112 BPM · 快乐感染</span>
+            </button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-style-key="jazz">
+              <div class="style-tab-left">
+                <span class="style-tab-num">05</span>
+                <div class="style-tab-name"><b>JAZZ 爵士舞</b><small>挺拔线条 · 编舞整齐度与舞台气场</small></div>
+              </div>
+              <span class="style-tab-tag">108 BPM · 舞台表现</span>
+            </button>
+          </div>
+
+          <div class="style-stage-card" id="style-panel" role="tabpanel">
+            <div class="style-stage-watermark" id="style-watermark" aria-hidden="true">HIPHOP</div>
+            <div class="style-stage-head">
+              <div class="badge-row">
+                <span class="style-chip" id="style-badge-age">启蒙/基础皆宜</span>
+                <span class="style-chip style-chip--outline" id="style-badge-trait">核心：上下律动 Bounce & 全身协调</span>
+              </div>
+              <h3 id="style-title">HIP-HOP 嘻哈舞</h3>
+              <p id="style-desc">顺着重拍膝盖自然弹性起伏，强调全身协调与松弛感。动作大开大合、帅气自然，能帮害羞或身体略显僵硬的孩子快速找到「泡在音乐里」的自信状态。</p>
+            </div>
+
+            <div class="style-stats">
+              <div class="stat-meter">
+                <div class="stat-meter-top"><span>音乐律动感</span><b id="stat-v1">96%</b></div>
+                <div class="stat-meter-bar"><i id="stat-b1" style="--val:96%"></i></div>
+              </div>
+              <div class="stat-meter">
+                <div class="stat-meter-top"><span>核心与爆发力</span><b id="stat-v2">78%</b></div>
+                <div class="stat-meter-bar"><i id="stat-b2" style="--val:78%"></i></div>
+              </div>
+              <div class="stat-meter">
+                <div class="stat-meter-top"><span>身体控制与框架</span><b id="stat-v3">84%</b></div>
+                <div class="stat-meter-bar"><i id="stat-b3" style="--val:84%"></i></div>
+              </div>
+              <div class="stat-meter">
+                <div class="stat-meter-top"><span>零基础上手友好度</span><b id="stat-v4">95%</b></div>
+                <div class="stat-meter-bar"><i id="stat-b4" style="--val:95%"></i></div>
+              </div>
+            </div>
+
+            <div class="style-beat-bar">
+              <div>
+                <div style="font-size:11px;font-weight:800;letter-spacing:0.12em;color:var(--cream-muted);margin-bottom:6px;">16-STEP GROOVE SEQUENCER · 鼓点步进器</div>
+                <div class="step-sequencer" id="style-sequencer" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              <button class="btn-vermilion" type="button" id="play-style-groove">▶ 试听该舞种节奏鼓点</button>
+            </div>
+          </div>
+        </div>
+        <p class="styles-footnote">注：以上为少儿街舞常见舞种科普参考；各校区当期具体开设舞种与时段以校区实际课表答复为准，到店可请老师结合孩子性格推荐试课。</p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         05. 第一堂课观察指南 + 60分钟拆解 + 88.5 BPM 互动鼓垫
+         ========================================== -->
+    <section class="lesson paper" id="lesson" aria-labelledby="lesson-title">
+      <div class="inset">
+        <div class="retro-header-bar">
+          <div class="dot-pair"><span>第一次来试课</span><span>家长观察清单与互动节拍台</span></div>
+          <span class="retro-copyright" aria-hidden="true">03</span>
+        </div>
+
+        <div class="section-lead-grid" data-reveal>
+          <div class="quote-headline-wrap">
+            <span class="giant-quote-mark" aria-hidden="true">”</span>
+            <h2 class="display-h2" id="lesson-title">第一堂课，<br>看这三件事<em>。</em></h2>
+          </div>
+          <p>第一次试课不用盯着孩子「跳得像不像老学员」。先看他能不能跟着音乐做一个动作，再看遇到做不顺的时候，愿不愿意跟老师多试一次。</p>
+        </div>
+
+        <!-- 新增：一堂标准体验课 4 步流程拆解 -->
+        <div class="class-timeline" data-reveal>
+          <div class="timeline-card">
+            <span class="timeline-time">PART 01 · 破冰激活</span>
+            <h3>关节热身与听拍游戏</h3>
+            <p>把肩颈膝踝活动开，用点头、拍手和脚步跟着音乐找重拍，消除陌生紧张感。</p>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-time">PART 02 · 元素拆解</span>
+            <h3>慢放拆解核心基本功</h3>
+            <p>不赶进度，把 1–2 个基础律动拆成「往哪走、在哪发力、在哪停住」逐一示范。</p>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-time">PART 03 · 组合串联</span>
+            <h3>合音乐跳出短句组合</h3>
+            <p>从慢速口令过渡到原速音乐，让孩子体验「动作卡在鼓点上」的爽快成就感。</p>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-time">PART 04 · 围圈鼓励</span>
+            <h3>分组展示与课后沟通</h3>
+            <p>同伴互相鼓掌打气，课后老师向家长具体反馈孩子的节奏反应与适合阶段。</p>
+          </div>
+        </div>
+
+        <!-- 经典暗房快门三连拍观察序列 -->
+        <div class="lesson-sequence" data-lesson="0">
+          <figure class="lesson-portrait">
+            <div class="lesson-mask">
+              <img src="assets/studio-circle.webp" alt="一位小舞者在观众围成的圈里跳舞" width="1240" height="827" loading="lazy" decoding="async">
+              <img aria-hidden="true" src="assets/follow-along.webp" alt="舞者在台上示范，台下的小舞者一起跟练" width="1120" height="630" loading="lazy" decoding="async">
+              <img aria-hidden="true" src="assets/duet.webp" alt="两位小舞者在舞圈中面对面跳舞" width="1220" height="813" loading="lazy" decoding="async">
+              <canvas id="lesson-exposure" aria-hidden="true"></canvas>
+            </div>
+            <figcaption>
+              <span>● TNG 课堂与舞圈实拍（点击图片可放大）</span>
+              <span class="lesson-track" aria-hidden="true"><i></i><i></i><i></i></span>
+            </figcaption>
+          </figure>
+
+          <div class="lesson-beats">
+            <article data-lesson-beat>
+              <span class="look-label">观察 01 · 听节拍</span>
+              <h3>脚下跟得上音乐吗？</h3>
+              <p>听一小段音乐，用拍手、点脚或膝盖的弹性律动跟住拍子，再把这个节奏带进动作里。</p>
+              <p class="look-note">家长看点：看孩子能不能连续几拍落在鼓点上，就算中间跟丢了，愿不愿意笑着接上下一拍。</p>
+            </article>
+            <article data-lesson-beat>
+              <span class="look-label">观察 02 · 练动作</span>
+              <h3>起和停清楚干净吗？</h3>
+              <p>把一个动作放慢拆开：先看手脚路线往哪儿走，再体会在哪一拍发力、在哪一拍稳稳收住。</p>
+              <p class="look-note">家长看点：同一个动作再来第二次时，脚站得更稳一点、收尾更利落一点，都是肉眼可见的进步。</p>
+            </article>
+            <article data-lesson-beat>
+              <span class="look-label">观察 03 · 试表达</span>
+              <h3>愿意自己试着跳一遍吗？</h3>
+              <p>把两个熟悉的动作连起来，留出几拍空间，鼓励孩子脱离镜像领跳，按自己的理解试一遍。</p>
+              <p class="look-note">回家怎么聊：别问「今天学会没」，试着问孩子「哪一步你觉得最酷、最想再跳给我看一次？」</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- 新增互动：第一拍 MPC 街头节拍垫 -->
+        <div class="groove-lab" data-reveal>
+          <div class="groove-lab-copy">
+            <span class="eyebrow"><i></i> INTERACTIVE BEAT PAD · 亲子节拍实验室</span>
+            <h3>现在就和孩子敲响「第一拍」！</h3>
+            <p>街舞的灵魂是「One, Two, Boom, Bap」。点击右侧复古打击垫（或按键盘 1–4 键），实时合成街头鼓点，测测孩子手指和耳朵的卡点反应！</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn-vermilion" type="button" id="auto-demo-beat" style="min-height:44px;padding:0 18px;font-size:13px;">▶ 播放 Boom-Bap 示范律动</button>
+              <button class="btn-cream" type="button" data-hero-play style="min-height:44px;padding:0 18px;font-size:13px;">切换 88.5 BPM 完整背景原声</button>
+            </div>
+          </div>
+          <div class="mpc-pads" role="group" aria-label="街舞互动鼓机打击垫">
+            <button class="mpc-pad" type="button" data-pad="kick">
+              <kbd>1</kbd>
+              <b>BOOM</b>
+              <span>底鼓重拍 Kick</span>
+            </button>
+            <button class="mpc-pad" type="button" data-pad="snare">
+              <kbd>2</kbd>
+              <b>BAP!</b>
+              <span>清脆军鼓 Snare</span>
+            </button>
+            <button class="mpc-pad" type="button" data-pad="clap">
+              <kbd>3</kbd>
+              <b>CLAP</b>
+              <span>围圈击掌 Clap</span>
+            </button>
+            <button class="mpc-pad" type="button" data-pad="hey">
+              <kbd>4</kbd>
+              <b>FREEZE</b>
+              <span>定格重音 Hit</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         06. TNG 厂牌导师：教学方法与官方考点认证
+         ========================================== -->
+    <section class="mentors" id="mentors" aria-labelledby="mentor-title">
+      <div class="inset mentor-layout">
+        <div class="mentor-copy" data-reveal>
+          <p class="eyebrow"><i></i> TNG CREW MENTORS · 厂牌导师团</p>
+          <h2 class="display-h2" id="mentor-title" style="margin-block:16px;">老师怎么<br>带着练<em>。</em></h2>
+          <p style="color:var(--cream-bright);font-size:clamp(15px,1.35vw,19px);">
+            好老师既自己跳得专业，更懂得怎么把复杂动作翻译成孩子听得懂的语言。TNG 厂牌导师采用自研分级教案授课，让不同性格的孩子都能跟得住、练得扎实。
+          </p>
+
+          <div class="mentor-pillars">
+            <div class="mentor-pillar">
+              <b>01</b>
+              <div><strong>动作拆解到发力点</strong><p>不让孩子盲目模仿外形，而是拆成路线、重心和呼吸，保护少儿骨骼关节安全。</p></div>
+            </div>
+            <div class="mentor-pillar">
+              <b>02</b>
+              <div><strong>同班分层放慢或加深</strong><p>新学员先把框架做正，学得快的孩子叠加律动细节与质感变化，各有收获。</p></div>
+            </div>
+            <div class="mentor-pillar">
+              <b>03</b>
+              <div><strong>家长听得懂的阶段目标</strong><p>随时可以问清老师：现阶段重点抓哪一项基本功、达到什么标准适合升阶。</p></div>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <strong>★ 官方考级指定考试点认证</strong>
+              <span>2025 年列入中国东方演艺集团河南地区街舞考级指定考试点名单</span>
+            </div>
+            <a href="https://www.dfjw.top/sys-nd/167.html" target="_blank" rel="noopener noreferrer">查看官方名录 ↗</a>
+          </div>
+        </div>
+
+        <figure class="mentor-photo" data-reveal data-print="panels" data-drift="28">
+          <div class="image-mask">
+            <img src="assets/mentor-crew.webp" alt="TNG 厂牌导师靠墙同步做出倾斜造型" width="1550" height="1034" loading="lazy" decoding="async">
+          </div>
+          <figcaption>● TNG 厂牌导师团队实拍 · 以热爱与专业陪伴每一堂课</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 暖米底跑马灯过渡 -->
+    <div class="marquee-band marquee-band--cream marquee-band--reverse" aria-hidden="true">
+      <div class="marquee-track">
+        <span>STEP BY STEP <i>◆</i> 隔几次课再看同一个动作 <i>◆</i> GROOVE &amp; FOUNDATION <i>◆</i> 看得见的身体控制与眼神自信 <i>◆</i></span>
+        <span>STEP BY STEP <i>◆</i> 隔几次课再看同一个动作 <i>◆</i> GROOVE &amp; FOUNDATION <i>◆</i> 看得见的身体控制与眼神自信 <i>◆</i></span>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         07. 看得见的成长：隔几次课再看同一个动作
+         ========================================== -->
+    <section class="growth paper" id="growth" aria-labelledby="growth-title">
+      <div class="inset">
+        <div class="retro-header-bar">
+          <div class="dot-pair"><span>长期主义训练</span><span>如何科学判断孩子的进步</span></div>
+          <span class="retro-copyright" aria-hidden="true">04</span>
+        </div>
+
+        <div class="section-lead-grid" data-reveal>
+          <div class="quote-headline-wrap">
+            <span class="giant-quote-mark" aria-hidden="true">”</span>
+            <h2 class="display-h2" id="growth-title">隔几次课，<br>再看同一个动作<em>。</em></h2>
+          </div>
+          <p>用手机录下孩子第一节课的一个基础律动，隔八到十节课再拍一次对比。真正的街舞进步，藏在这三个越来越稳的细节里。</p>
+        </div>
+
+        <div class="growth-layout">
+          <figure class="growth-photo" data-reveal data-print="diagonal" data-drift="34">
+            <div class="image-mask">
+              <img src="assets/exchange.webp" alt="TNG 小舞者在观众围成的舞圈中交流动作" width="1100" height="733" loading="lazy" decoding="async">
+            </div>
+            <figcaption>● 跟同伴进同一个舞圈交流动作 · TNG 实拍</figcaption>
+          </figure>
+
+          <div class="growth-steps">
+            <article data-reveal>
+              <i aria-hidden="true"></i>
+              <h3>换一首新歌，身体还能接得住。</h3>
+              <p>不再死记硬背口令，而是听懂鼓点——用熟悉的动作应对陌生音乐，就算慢了半拍也能从下一拍自然接回来。</p>
+            </article>
+            <article data-reveal>
+              <i aria-hidden="true"></i>
+              <h3>自己能说出「要改哪一步」。</h3>
+              <p>当孩子主动说出「这里我抢拍了」或「下盘还没扎稳」，说明身体觉知已经建立，每次练习都有了清晰靶心。</p>
+            </article>
+            <article data-reveal>
+              <i aria-hidden="true"></i>
+              <h3>和同伴配合时，眼神与走位更笃定。</h3>
+              <p>不仅记住自己的动作，还能余光留意队友什么时候切入、什么时候一起定格收尾，团队气场自然生长。</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="growth-compare-strip" data-reveal>
+          <div class="compare-box">
+            <span>WEEK 01 · 初次进班</span>
+            <strong>眼睛紧盯镜子与老师</strong>
+            <p>手脚同手同脚很正常，重点是敢伸展肢体、愿意跟着节拍动起来。</p>
+          </div>
+          <div class="compare-box">
+            <span>MONTH 01–02 · 找到律动</span>
+            <strong>动作有了明显的「起」与「停」</strong>
+            <p>脖子、胸口与膝盖出现街舞特有的弹性，回家听到喜欢的歌会不自觉点头卡拍。</p>
+          </div>
+          <div class="compare-box">
+            <span>STAGE UP · 自信进圈</span>
+            <strong>敢站到圈中央跳出自己的味道</strong>
+            <p>眼神不再躲闪，能完成完整片段展示，开始享受掌声与舞台灯光。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         08. 街舞赛事「打破陈规」：35mm 复古胶片横轴画廊
+         ========================================== -->
+    <section class="battle" id="battle" aria-labelledby="battle-title" data-motion="reel">
+      <div class="battle-pin">
+        <div class="battle-bg-word" aria-hidden="true">BREAK THE RULES · CYPHER</div>
+
+        <div class="battle-copy inset" data-reveal>
+          <div>
+            <p class="eyebrow"><i></i> ZHENGZHOU BATTLE · TNG 自主赛事 IP</p>
+            <h2 id="battle-title">打破陈规<em>。</em></h2>
+          </div>
+          <div class="battle-copy-right">
+            <p>Battle 里没有固定剧本——DJ 随机放歌，舞者轮流进圈即兴回应。TNG 在郑州发起「打破陈规」街舞赛事，让孩子在家门口就能近距离感受高水平舞圈能量，把练舞房里的汗水变成赛场上的胆量。</p>
+            <div class="cypher-tags">
+              <span>● Cypher 围圈：全员平等鼓掌助威</span>
+              <span>● Freestyle 即兴：听懂音乐当场表达</span>
+              <span>● Respect 文化：赢了自信、输了鼓掌</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reel-window">
+          <div class="reel">
+            <figure>
+              <div class="film-sprockets" aria-hidden="true"><span>◀ TNG FILM 400TX</span><span>FRAME 01A · BATTLE</span></div>
+              <div class="reel-picture">
+                <img src="assets/cover-floor.webp" alt="「打破陈规」现场一位舞者在围圈中向前伸脚" width="1840" height="1036" loading="lazy" decoding="async">
+              </div>
+              <figcaption><span>「打破陈规」赛场 · 一人进圈，全场聚焦</span><b>01 / 03</b></figcaption>
+            </figure>
+            <figure>
+              <div class="film-sprockets" aria-hidden="true"><span>◀ TNG FILM 400TX</span><span>FRAME 02A · CYPHER</span></div>
+              <div class="reel-picture">
+                <img src="assets/battle-floor.webp" alt="场边观众围着「打破陈规」舞池" width="1450" height="816" loading="lazy" decoding="async">
+              </div>
+              <figcaption><span>「打破陈规」围圈 · 近距离感受真实街舞氛围</span><b>02 / 03</b></figcaption>
+            </figure>
+            <figure>
+              <div class="film-sprockets" aria-hidden="true"><span>◀ TNG FILM 400TX</span><span>FRAME 03A · CREW SHOW</span></div>
+              <div class="reel-picture">
+                <img src="assets/battle.webp" alt="TNG 素材中的少年舞者在全国赛场齐舞" width="1440" height="960" loading="lazy" decoding="async">
+              </div>
+              <figcaption><span>少年舞者 · 走向更大全国赛场的齐舞时刻</span><b>03 / 03</b></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="reel-line inset" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         09. 后台仪式感 × 郑州公演双开门聚光灯舞台
+         ========================================== -->
+    <section class="backstage" aria-labelledby="backstage-title">
+      <div class="inset backstage-layout">
+        <div class="backstage-copy" data-reveal>
+          <p class="eyebrow"><i></i> BACKSTAGE RITUAL · 上场前一刻</p>
+          <span class="script-signature" style="margin-top:8px;" aria-hidden="true">Team Spirit</span>
+          <h2 class="display-h2" id="backstage-title" style="margin-block:8px 18px;">把 TNG<br>写在脸上<em>。</em></h2>
+          <p style="font-size:clamp(16px,1.4vw,20px);color:var(--cream-bright);max-width:25em;">
+            上台前闭上眼让老师画上队标的那一刻，少年心里的使命感就亮了。记住从哪侧登场、站在哪个点位、哪一拍和队友同时定格——台上的几十秒高光，来自台下千百遍磨过的每一拍。
+          </p>
+          <div class="backstage-notes">
+            <span><i>★</i> 队形走位默契确认</span>
+            <span><i>★</i> 伙伴互相整理护具队服</span>
+            <span><i>★</i> 把紧张转化为舞台兴奋感</span>
+          </div>
+        </div>
+
+        <figure class="backstage-photo" data-reveal data-print="aperture" data-drift="32">
+          <div class="image-mask">
+            <img src="assets/closeup.webp" alt="一位孩子闭着眼，脸颊上正被写下 TNG" width="1450" height="1086" loading="lazy" decoding="async">
+          </div>
+          <figcaption>● 上场准备把 TNG 写在脸颊 · TNG 实拍</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="show stage-chapter" id="show" aria-labelledby="show-title" data-motion="show">
+      <div class="show-pin">
+        <div class="show-image">
+          <img src="assets/stage-close.webp" alt="TNG 小舞者在蓝紫色灯光下演出齐舞" width="1550" height="1034" loading="lazy" decoding="async">
+          <div class="stage-shutter shutter-left" aria-hidden="true"></div>
+          <div class="stage-shutter shutter-right" aria-hidden="true"></div>
+        </div>
+        <canvas id="stage-particles" class="fx-layer" aria-hidden="true"></canvas>
+
+        <div class="show-copy inset" data-reveal>
+          <p class="eyebrow"><i></i> TNG STAGE &amp; JAM · 双轨展示舞台</p>
+          <h2 class="display-h2" id="show-title" style="margin-block:14px 16px;">聚光灯亮，<br>一起上场<em>。</em></h2>
+          <p style="max-width:30em;color:var(--cream-bright);font-size:clamp(15px,1.4vw,20px);">
+            孩子学舞需要仪式感与正反馈。TNG 提供两种不同性质的展示出口，家长可以先看孩子更享受哪一种，再和老师规划参与节奏：
+          </p>
+          <div class="show-dual-cards">
+            <div class="show-mini-card">
+              <b>01 · TNG 郑州大型公演（练作品与团队）</b>
+              <p>专业剧场灯光音响，打磨队形变换、齐舞默契与完整舞台表现力，留下一家人难忘的成长影像。</p>
+            </div>
+            <div class="show-mini-card">
+              <b>02 · 校区交流赛与围圈（练胆量与反应）</b>
+              <p>轻松友好的实战氛围，练习轮流进圈、听随机音乐临场发挥，让孩子敢于在众人目光下自信表达。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         10. 海外交流：从郑州出发去世界看别人怎么跳
+         ========================================== -->
+    <section class="journey paper" id="journey" aria-labelledby="journey-title">
+      <div class="inset">
+        <div class="retro-header-bar">
+          <div class="dot-pair"><span>国际街舞视野</span><span>从郑州走向世界街舞现场</span></div>
+          <span class="retro-copyright" aria-hidden="true">05</span>
+        </div>
+
+        <div class="section-lead-grid" data-reveal>
+          <div class="quote-headline-wrap">
+            <span class="giant-quote-mark" aria-hidden="true">”</span>
+            <h2 class="display-h2" id="journey-title">去外面，<br>看看别人怎么跳<em>。</em></h2>
+          </div>
+          <p>眼界决定审美。TNG 的师生曾远赴荷兰阿姆斯特丹接触全球传奇盛会 Summer Dance Forever，也有赴日本集训研学的经历——把前沿的音乐理解与训练方式，带回郑州的每一间教室。</p>
+        </div>
+
+        <div class="boarding-passes" data-reveal>
+          <div class="boarding-pass">
+            <div class="pass-route">
+              <div class="pass-code"><b>CGO</b><span>郑州出发</span></div>
+              <span class="pass-plane" aria-hidden="true">✈</span>
+              <div class="pass-code"><b>AMS</b><span>阿姆斯特丹</span></div>
+            </div>
+            <div class="pass-meta">
+              <strong>SUMMER DANCE FOREVER</strong>
+              <small>国际街舞盛会现场交流视野</small>
+            </div>
+          </div>
+          <div class="boarding-pass">
+            <div class="pass-route">
+              <div class="pass-code"><b>CGO</b><span>郑州出发</span></div>
+              <span class="pass-plane" aria-hidden="true">✈</span>
+              <div class="pass-code"><b>TYO</b><span>日本集训</span></div>
+            </div>
+            <div class="pass-meta">
+              <strong>JAPAN INTENSIVE CAMP</strong>
+              <small>海外大师课堂与训练体系汲取</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="journey-photos">
+          <figure data-reveal data-print="contact" data-drift="26">
+            <div class="image-mask">
+              <img src="assets/travel-crew.webp" alt="几位 TNG 师生在出行途中合照" width="750" height="1000" loading="lazy" decoding="async">
+            </div>
+            <figcaption>● TNG 师生海外研学同行留影</figcaption>
+          </figure>
+          <figure data-reveal data-print="contact" data-drift="-26">
+            <div class="image-mask">
+              <img src="assets/travel-departure.webp" alt="TNG 一行带着行李在机场出发" width="697" height="930" loading="lazy" decoding="async">
+            </div>
+            <figcaption>● 带着热爱从机场出发 · TNG 出行实拍</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         11. 四阶课程体系 × 30秒智能选班复古入场券
+         ========================================== -->
+    <section class="classes paper" id="classes" aria-labelledby="class-title">
+      <div class="inset">
+        <div class="retro-header-bar">
+          <div class="dot-pair"><span>四阶成长地图</span><span>30秒互动选班诊断</span></div>
+          <span class="retro-copyright" aria-hidden="true">06</span>
+        </div>
+
+        <div class="section-lead-grid" data-reveal>
+          <div class="quote-headline-wrap">
+            <span class="giant-quote-mark" aria-hidden="true">”</span>
+            <h2 class="display-h2" id="class-title">现在该从<br>哪一级开始<em>？</em></h2>
+          </div>
+          <p>TNG 课程划分为「启蒙、基础、进阶、提高」四个清晰台阶。不按年龄一刀切，而是结合孩子的身体协调度、过往基础与兴趣方向精准入班。</p>
+        </div>
+
+        <ol class="pathway-bento" data-reveal>
+          <li>
+            <div class="pathway-num"><span>01</span><small>STAGE 1</small></div>
+            <div>
+              <h3>启蒙阶</h3>
+              <p>熟悉街舞音乐与趣味指令，敢于开口和伸展四肢，建立跟拍意识与课堂快乐归属感。</p>
+            </div>
+          </li>
+          <li>
+            <div class="pathway-num"><span>02</span><small>STAGE 2</small></div>
+            <div>
+              <h3>基础阶</h3>
+              <p>系统打磨核心律动、动作标准框架、发力起停与重拍卡点，把街舞地基扎稳扎牢。</p>
+            </div>
+          </li>
+          <li>
+            <div class="pathway-num"><span>03</span><small>STAGE 3</small></div>
+            <div>
+              <h3>进阶阶</h3>
+              <p>将单一基本功串联成丰富组合，适应不同快慢曲风变化，提升质感细节与个人风格。</p>
+            </div>
+          </li>
+          <li>
+            <div class="pathway-num"><span>04</span><small>STAGE 4</small></div>
+            <div>
+              <h3>提高阶</h3>
+              <p>具备扎实功底后，向大型舞台编舞呈现、Battle 即兴竞技或考级高阶方向专项强化。</p>
+            </div>
+          </li>
+        </ol>
+
+        <!-- 全新交互：30秒智能选班诊断器 × 专属复古撕票入场券 -->
+        <div class="matcher-box" id="matcher" data-reveal>
+          <div class="matcher-controls">
+            <span class="eyebrow"><i></i> SMART CLASS MATCHER · 30秒选班诊断</span>
+            <h3>点选三项，生成孩子的试课建议票根</h3>
+            <p>不知道报启蒙还是基础、日常班还是集训？点选下方实际情况，系统自动生成试课观察建议，并可一键带入校区预约单：</p>
+
+            <div class="quiz-group" data-quiz="age">
+              <label class="quiz-title">01 / 孩子目前年龄段</label>
+              <div class="quiz-pills">
+                <button type="button" class="quiz-pill" data-val="4-6岁">4–6岁 幼儿期</button>
+                <button type="button" class="quiz-pill is-selected" data-val="7-9岁">7–9岁 黄金期</button>
+                <button type="button" class="quiz-pill" data-val="10-15岁">10–15岁 少儿/青少</button>
+              </div>
+            </div>
+
+            <div class="quiz-group" data-quiz="exp">
+              <label class="quiz-title">02 / 街舞或舞蹈基础</label>
+              <div class="quiz-pills">
+                <button type="button" class="quiz-pill is-selected" data-val="零基础">零基础第一次学</button>
+                <button type="button" class="quiz-pill" data-val="学过半年-1年">学过半年–1年</button>
+                <button type="button" class="quiz-pill" data-val="1年以上有基础">1年以上/想拔高</button>
+              </div>
+            </div>
+
+            <div class="quiz-group" data-quiz="goal">
+              <label class="quiz-title">03 / 现阶段最期待的收获</label>
+              <div class="quiz-pills">
+                <button type="button" class="quiz-pill is-selected" data-val="培养自信与协调体态">自信放电·协调体态</button>
+                <button type="button" class="quiz-pill" data-val="假期集中突破一段作品">假期集中突破提高</button>
+                <button type="button" class="quiz-pill" data-val="登台公演或冲击赛事考级">舞台公演·赛事竞技</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右侧实时生成的复古撕票入场券 -->
+          <div class="retro-ticket" id="matcher-ticket" aria-live="polite">
+            <div>
+              <div class="ticket-head">
+                <span>★ TNG ADMISSION PASS · 专属诊断单</span>
+                <b>NO.885</b>
+              </div>
+              <div class="ticket-body">
+                <div class="ticket-rec-main">
+                  <small>RECOMMENDED PATHWAY · 建议试课起点</small>
+                  <h4 id="ticket-stage-title">基础阶 · 日常班</h4>
+                </div>
+                <div class="ticket-rec-tags" id="ticket-tags">
+                  <span>7-9岁</span>
+                  <span>零基础</span>
+                  <span>培养自信与协调体态</span>
+                </div>
+                <div class="ticket-rec-tip" id="ticket-tip">
+                  7–9 岁是身体协调与节奏感爆发的黄金期！建议从「基础阶 · 日常班」预约体验，第一堂课重点观察孩子跟拍的专注度与发力起停意识。
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="ticket-tear-line" aria-hidden="true"></div>
+              <div class="ticket-foot">
+                <span style="font-size:12px;font-weight:850;color:var(--cream-ink);">凭此意向直连三校区排课老师</span>
+                <button class="btn-vermilion" type="button" id="apply-ticket-btn" style="min-height:44px;padding:0 18px;font-size:13px;">带着诊断去选校区 ↝</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         12. 三大班型对比卡
+         ========================================== -->
+    <section class="tracks" id="tracks" aria-labelledby="tracks-title">
+      <div class="inset">
+        <div class="retro-header-bar" style="border-color:var(--rule-dark-strong);">
+          <div class="dot-pair"><span>三种班型设计</span><span>匹配一家人的时间与目标</span></div>
+          <span class="retro-copyright" aria-hidden="true">07</span>
+        </div>
+
+        <div class="section-lead-grid" data-reveal>
+          <h2 class="display-h2" id="tracks-title">三种班，<br>怎么选<em>？</em></h2>
+          <p style="color:var(--cream-bright);">学习阶段看孩子当下的基础，班型则配合家里的平时接送节奏、寒暑假空闲以及孩子想练到什么程度。</p>
+        </div>
+
+        <div class="track-bento-grid" data-reveal>
+          <article class="track-card track-card--featured">
+            <div>
+              <span class="look-label">平时持续练 · 最多家庭首选</span>
+              <h3>日常班</h3>
+              <p>适合想培养长期兴趣、把律动与体态训练融入每周生活的孩子。循序渐进扎实基本功，咨询时带上每周方便的放学或周末时段即可。</p>
+            </div>
+            <a class="track-card-link" data-course-interest="日常班" href="#campus"><span>带着「日常班」选就近校区</span><span aria-hidden="true">↓</span></a>
+          </article>
+
+          <article class="track-card">
+            <div>
+              <span class="look-label" style="background:var(--vermilion);color:var(--navy-deep);">寒暑假集中练 · 快速蜕变</span>
+              <h3>假期集训班</h3>
+              <p>寒暑假拥有连续整块时间，围绕特定舞种基本功或完整作品高密度打磨，短时间内突破肢体协调度与动作质感。</p>
+            </div>
+            <a class="track-card-link" data-course-interest="假期集训班" href="#campus"><span>带着「假期集训班」选校区</span><span aria-hidden="true">↓</span></a>
+          </article>
+
+          <article class="track-card">
+            <div>
+              <span class="look-label" style="background:var(--cream);color:var(--navy);">目标进赛场 · 专项拔高</span>
+              <h3>专业竞技班</h3>
+              <p>面向已有一定基础、主动渴望站上 Battle 赛场或大型赛事舞台的少年舞者，强化体能、即兴听歌反应与高阶技术储备。</p>
+            </div>
+            <a class="track-card-link" data-course-interest="专业竞技班" href="#campus"><span>带着「专业竞技班」选校区</span><span aria-hidden="true">↓</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         13. 家长到店前 6 问全解答 + 第一次试课装备清单
+         ========================================== -->
+    <section class="parent-questions paper" id="faq" aria-labelledby="parent-title">
+      <div class="inset">
+        <div class="retro-header-bar">
+          <div class="dot-pair"><span>家长高频问答</span><span>第一次到店前透明解答</span></div>
+          <span class="retro-copyright" aria-hidden="true">08</span>
+        </div>
+
+        <h2 class="display-h2" id="parent-title" data-reveal style="margin-bottom:clamp(32px,4.5vw,60px);">先问清楚，<br>再约时间<em>。</em></h2>
+
+        <div class="faq-layout">
+          <aside class="checklist-card" data-reveal>
+            <span class="eyebrow"><i></i> FIRST CLASS KIT</span>
+            <h3>第一次来试课，给孩子带什么？</h3>
+            <ul>
+              <li><b>01</b><span><strong>宽松舒适的运动衣裤：</strong>方便蹲起、伸展手臂和观察膝盖律动，避免紧身牛仔裤或裙装。</span></li>
+              <li><b>02</b><span><strong>干净平底运动鞋/板鞋：</strong>鞋底抓地稳、轻便护脚踝即可，无需提前购买专业装备。</span></li>
+              <li><b>03</b><span><strong>水杯、吸汗巾与干爽替衣：</strong>一堂课下来出汗量充足，课后及时擦汗换衣防着凉。</span></li>
+              <li><b>04</b><span><strong>提前 10 分钟到店：</strong>让孩子先熟悉教室环境、听听音乐，轻松进入状态。</span></li>
+            </ul>
+          </aside>
+
+          <div class="faq-accordion" data-reveal>
+            <details class="faq-item" open>
+              <summary><span>孩子完全零基础、有点同手同脚，跟得上吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">完全不用担心！几乎所有学员都是从同手同脚开始的。提前告诉老师孩子的年龄和日常听歌反应，老师会对比「启蒙」与「基础」阶段，安排节奏匹配的班级，把每个动作拆慢教清。</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>孩子性格比较内向害羞，不敢站到前面怎么办？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">街舞课堂从不强迫孩子第一天就单独表演。前期先在集体律动和分组互动里建立安全感，当孩子把一个动作练熟、听到同伴的掌声后，往往会自然迈出走进舞圈的第一步。</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>学少儿街舞一定要参加比赛或考级吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">完全取决于家庭与孩子的意愿。如果只想放电锻炼体态、培养一门酷炫爱好，上好日常班就足够充实；如果孩子后来想挑战公演、考级或「打破陈规」等赛事，校区也有完整的通道支持。</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>几岁开始学街舞比较合适？男孩女孩都能跳吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">一般 4 岁以上具备基本课堂指令理解力即可从启蒙趣味律动开始；7–15 岁则是力量、协调与风格成型的黄金阶段。街舞不分男女，女孩跳 Hip-Hop、Breaking 同样飒爽有力量！</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>想先带孩子看看课、体验一节，怎么预约最省心？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">点击下方任一郑州校区，复制自动生成的咨询文字发给招生老师，附上两个家里方便的时间段，即可确认近期合适班次、授课导师与体验课预约安排。</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>正式报名前，建议向校区确认清楚哪些细节？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="faq-body">建议当面或线上确认清：每周上课频次与单节时长、课时费用计算方式、日常请假与补课规则，以及三校区之间的转班协调政策（具体细则以所选校区最新答复为准）。</div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         14. 郑州三家直营校区：美式复古撕票预约卡
+         ========================================== -->
+    <section class="campuses" id="campus" aria-labelledby="campus-title">
+      <div class="inset">
+        <figure class="together" data-reveal>
+          <div class="image-mask">
+            <img src="assets/together.webp" alt="公演台上，TNG 学员和导师集体留影" width="1600" height="1067" loading="lazy" decoding="async">
+          </div>
+          <figcaption>● TNG 新生代街舞公演舞台师生全家福 · 期待你的孩子加入下一张合照</figcaption>
+        </figure>
+
+        <div class="retro-header-bar" style="border-color:var(--rule-dark-strong);">
+          <div class="dot-pair"><span>郑州三大直营校区</span><span>一键生成微信排课咨询单</span></div>
+          <span class="retro-copyright" aria-hidden="true">09</span>
+        </div>
+
+        <div class="section-lead-grid" data-reveal>
+          <h2 class="display-h2" id="campus-title">三家校区，<br>就近选<em>。</em></h2>
+          <p style="color:var(--cream-bright);">先看哪家离家或学校更顺路，点击下方任意校区票根，即可自动填入您的选班偏好并生成发给老师的咨询话术，也可直接唤起高德地图导航。</p>
+        </div>
+
+        <p class="course-focus-banner" id="course-focus" hidden></p>
+
+        <div class="campus-tickets" aria-label="三家郑州校区" data-reveal>
+          <a class="campus-ticket" href="https://uri.amap.com/search?keyword=TNG新生代街舞%20郑密路店&amp;city=郑州&amp;view=list" data-campus="郑密路店">
+            <div class="campus-ticket-top">
+              <span class="campus-num">01</span>
+              <span class="campus-city-badge">ZHENGZHOU · 直营店</span>
+            </div>
+            <div>
+              <h3>郑密路店</h3>
+              <p>二七区郑密路周边家庭顺路优选 · 启蒙至竞技全阶段排课</p>
+            </div>
+            <div class="campus-cta-row">
+              <span>点击定制课程咨询 &amp; 地图定位</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+          </a>
+
+          <a class="campus-ticket" href="https://uri.amap.com/search?keyword=TNG新生代街舞%20橄榄城店&amp;city=郑州&amp;view=list" data-campus="橄榄城店">
+            <div class="campus-ticket-top">
+              <span class="campus-num">02</span>
+              <span class="campus-city-badge">ZHENGZHOU · 直营店</span>
+            </div>
+            <div>
+              <h3>橄榄城店</h3>
+              <p>佛岗/橄榄城商圈核心辐射 · 放学及周末接送便捷省心</p>
+            </div>
+            <div class="campus-cta-row">
+              <span>点击定制课程咨询 &amp; 地图定位</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+          </a>
+
+          <a class="campus-ticket" href="https://uri.amap.com/search?keyword=TNG新生代街舞%20聚源路店&amp;city=郑州&amp;view=list" data-campus="聚源路店">
+            <div class="campus-ticket-top">
+              <span class="campus-num">03</span>
+              <span class="campus-city-badge">ZHENGZHOU · 直营店</span>
+            </div>
+            <div>
+              <h3>聚源路店</h3>
+              <p>郑东新区聚源路周边覆盖 · 宽敞明亮镜面练舞空间</p>
+            </div>
+            <div class="campus-cta-row">
+              <span>点击定制课程咨询 &amp; 地图定位</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inset">
+      <a class="lockup" href="#top" style="display:inline-flex;align-items:center;gap:12px;">
+        <img src="assets/tng.png" alt="TNG Logo" width="45" height="29">
+        <span style="font-weight:800;color:var(--cream);">TNG 新生代街舞 · 以热爱，竞未来。</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:20px;font-size:13px;">
+        <span>EST. 2017 · 郑州少儿街舞厂牌</span>
+        <a href="#top" style="color:var(--vermilion-bright);font-weight:850;">回到封面 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 升级版：可实时填写年龄与时间的校区预约弹窗 -->
+  <dialog id="enrol" aria-labelledby="enrol-title">
+    <div class="sheet">
+      <button id="enrol-close" class="close" type="button" aria-label="关闭咨询">×</button>
+      <span class="sheet-badge">★ TNG BOOKING SHEET · 预约咨询卡</span>
+      <h2 id="enrol-title" tabindex="-1">生成发给老师的咨询卡</h2>
+
+      <fieldset>
+        <legend>01 / 选择就近校区</legend>
+        <div class="choices">
+          <label><input type="radio" name="campus" value="郑密路店" checked><span>郑密路店</span></label>
+          <label><input type="radio" name="campus" value="橄榄城店"><span>橄榄城店</span></label>
+          <label><input type="radio" name="campus" value="聚源路店"><span>聚源路店</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>02 / 感兴趣的班型</legend>
+        <div class="choices">
+          <label><input type="radio" name="course" value="日常班" checked><span>日常班</span></label>
+          <label><input type="radio" name="course" value="假期集训班"><span>假期集训班</span></label>
+          <label><input type="radio" name="course" value="专业竞技班"><span>专业竞技班</span></label>
+        </div>
+      </fieldset>
+
+      <div class="sheet-quick-inputs">
+        <div>
+          <label class="sheet-label" for="kid-age-input">03 / 孩子年龄与基础（选填）</label>
+          <input id="kid-age-input" type="text" placeholder="如：7岁半，零基础" value="7-9岁，零基础">
+        </div>
+        <div>
+          <label class="sheet-label" for="kid-time-input">04 / 方便试课时间（选填）</label>
+          <input id="kid-time-input" type="text" placeholder="如：周六上午 / 周五晚" value="周末或周中放学后">
+        </div>
+      </div>
+
+      <a id="map-link" href="https://uri.amap.com/search?keyword=TNG新生代街舞%20郑密路店&amp;city=郑州&amp;view=list" target="_blank" rel="noopener noreferrer">📍 在高德地图查看「郑密路店」位置 ↗</a>
+
+      <label class="sheet-label" for="inquiry-text">自动生成的咨询文字（可直接修改并一键复制）</label>
+      <textarea id="inquiry-text" rows="4">老师好，想咨询 TNG 郑密路店的日常班。孩子情况：7-9岁，零基础；方便上课的时间：周末或周中放学后。请问适合从哪个阶段开始、近期怎么排课、能否先预约一节体验课？</textarea>
+
+      <button class="copy-button" type="button" id="copy-inquiry">📋 一键复制咨询文字，发给招生老师</button>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <!-- 实拍照片高清检视灯箱 -->
+  <dialog id="lightbox" aria-label="高清实拍大图预览">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="close" type="button" aria-label="关闭大图" style="top:22px;right:22px;z-index:3;">×</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption">
+        <span id="lightbox-text">TNG 实拍瞬间</span>
+        <span style="color:var(--vermilion-bright);font-size:12px;">ESC 或点击空白处关闭</span>
+      </div>
+    </div>
+  </dialog>
+
+<script src="city.js"></script>
+<script src="tng.js"></script>
+</body>
+</html>
